@@ -331,4 +331,222 @@ export const comparisons: Comparison[] = [
       "Omni C28 sales position comes from public bestseller roundups as of November 22, 2026; cleaning, navigation, dock, camera, and obstacle notes are summarized from The Verge's November 20, 2026 review. Shark notes describe the Lift-Away design sold across several model numbers. Guidevale did not test either vacuum.",
     guide: "apartment-robot-vacuum",
   },
+  {
+    slug: "levoit-core-300-p-vs-coway-mighty",
+    title: "Levoit Core 300-P vs Coway Mighty: small bedroom or medium room?",
+    description:
+      "Levoit Core 300-P or Coway Airmega Mighty AP-1512HH? Certified room size, CADR, noise, sensor, filters, and footprint side by side, with the room each one belongs in.",
+    dek: "One is a quiet cylinder for a bedroom. The other is a box with a sensor for the room everyone uses. The square footage decides this before the features do.",
+    updated: "2026-11-29",
+    minutes: 6,
+    products: ["levoit-core-300-p", "coway-mighty-ap-1512hh"],
+    pickIf: [
+      [
+        "The room is a bedroom around 150 to 220 square feet",
+        "You want a 24 dB sleep mode and a display that goes dark",
+        "You would rather pick the fan speed yourself than trust a sensor",
+        "Space is tight: it is a cylinder under 9 inches across and under 8 pounds",
+        "You want the lower purchase and running cost of the two",
+      ],
+      [
+        "The room is a living room or open area around 300 to 360 square feet",
+        "You want the fan to speed up on its own when someone cooks or the dog comes in",
+        "Nobody in the house will remember to change fan speeds",
+        "The room gets odor as well as dust, and you will keep up with the deodorizing filter",
+        "You have floor space for a box about 17 by 18 inches",
+      ],
+    ],
+    bottomLine:
+      "These two are not rivals for the same room. The Coway is certified for about 1.6 times the space the Levoit is, and it has the particle sensor the Levoit lacks. Put the Levoit in a bedroom and the Coway in the room the household shares. If you are choosing one machine for a bedroom under about 220 square feet, the Levoit is the right size and the cheaper one to run.",
+    table: [
+      ["Certified room", "About 222 sq ft", "361 sq ft"],
+      ["CADR smoke · dust · pollen", "143 · 153 · 167 CFM", "233 · 246 · 240 CFM"],
+      ["Published noise", "24 dB sleep to about 54.5 dB", "About 24–53 dB"],
+      ["Air-quality sensor", "None. Manual speeds and timer", "Particle sensor, auto and eco modes"],
+      ["Filters", "Pre-filter, HEPA-grade main filter, carbon in one cartridge", "Washable pre-filter, deodorizing filter, HEPA, bipolar ionizer"],
+      ["Ionizer stage", "None", "Bipolar stage; confirm in the manual whether it disables"],
+      ["Power", "56 W", "77 W"],
+      ["Shape and size", "Cylinder, about 8.7 × 8.7 × 14.2 in, 7.9 lb", "Box, about 16.8 × 18.3 × 9.6 in, 12.3 lb"],
+      ["Guidevale tier", "Everyday", "Step-up"],
+    ],
+    blocks: [
+      { type: "h2", text: "Start with the room, not the features" },
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is rated for about 222 square feet. The [Coway Mighty](/products/coway-mighty-ap-1512hh) is certified for 361. Both figures assume several air changes an hour under an 8-foot ceiling, which is what you want for allergies or smoke. That gap is the whole decision for most buyers. A 12-by-14-foot bedroom is about 170 square feet and suits the Levoit. A 16-by-20-foot living room is 320 square feet and needs the Coway.",
+      },
+      {
+        type: "p",
+        text: "The CADR numbers say the same thing in different units. The Coway moves roughly 60 percent more cleaned air for smoke and dust. Put the Levoit in a living room and it has to run near its top speed to keep up, which is exactly where it is loudest. Put the Coway in a small bedroom and you pay for capacity, floor space, and a second filter you do not need.",
+      },
+      {
+        type: "callout",
+        title: "Measure before you compare",
+        text: "Multiply the room's length by its width in feet. If the answer is under about 220, read the Levoit. If it is between about 250 and 360, read the Coway. If it is well past 400, neither one is the honest answer.",
+      },
+      { type: "h2", text: "The sensor is the real feature difference" },
+      {
+        type: "p",
+        text: "The Coway has a particle sensor. In auto mode it speeds up when the air gets worse and slows down when it clears, and eco mode can stop the fan entirely when the room is already clean. In a shared room where someone cooks, a pet walks through, or a window opens onto a street, that behavior is the reason to buy it.",
+      },
+      {
+        type: "p",
+        text: "The Levoit has no sensor and no auto mode. You choose a speed, set a timer if you want one, and turn the display off. In a bedroom that is often an advantage: nothing changes the fan at 3 a.m. because someone rolled over and stirred the dust.",
+      },
+      { type: "h2", text: "Noise at night" },
+      {
+        type: "p",
+        text: "On paper the two are close. Levoit publishes 24 dB for sleep mode and about 54.5 dB at the top. Coway publishes roughly 24 dB on low and about 53 dB on high. The difference in a bedroom is that the Levoit is built to run on its lowest setting in a small room, while the Coway in auto mode may step up on its own. We wrote a longer note on [whether the Core 300-P is quiet enough to sleep with](/guides/levoit-core-300-p-noise).",
+      },
+      { type: "h2", text: "Filters and running cost" },
+      {
+        type: "p",
+        text: "The Levoit uses one cylindrical cartridge that combines the pre-filter, the main filter, and carbon. The Coway splits its stack: a deodorizing filter Coway suggests changing about every six months and a HEPA filter about every year. Two schedules give the Coway more odor capacity and give you two dates to remember.",
+      },
+      {
+        type: "p",
+        text: "Electricity is a small part of either bill. At top speed the Levoit draws 56 watts and the Coway 77. Filters are the real running cost, so price the replacements for both on the day you compare the machines.",
+      },
+      { type: "h2", text: "Where each one belongs" },
+      {
+        type: "ul",
+        items: [
+          "A bedroom up to about 220 square feet, someone who wants it dark and quiet at night: the Levoit Core 300-P.",
+          "A living room around 300 to 360 square feet with cooking, pets, or a busy street: the Coway Mighty.",
+          "A larger bedroom near 400 square feet where you want an app: the [Winix 5530](/products/winix-5530). See [Winix 5530 vs Coway Mighty](/compare/winix-5530-vs-coway-mighty).",
+          "A home with both rooms to cover: one of each usually beats one oversized machine in the hallway.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The sizing lesson behind all of this is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+    faqs: [
+      {
+        q: "Can the Levoit Core 300-P clean a living room?",
+        a: "Only a small one. Its rated room is about 222 square feet. In a 300-square-foot living room it would need to run near top speed to keep a useful air-change rate, which is loud and still falls short. The Coway is the better fit there.",
+      },
+      {
+        q: "Is the Coway Mighty too big for a bedroom?",
+        a: "It works in a large bedroom, and its low setting is quiet. In a bedroom under about 200 square feet it is more machine, footprint, and filter cost than the room needs. The Levoit is the right size there.",
+      },
+      {
+        q: "Which is better for pet dander?",
+        a: "Both capture dander with their main filter. Pick by room size first. In a shared room where pets come and go, the Coway's sensor responds to bursts of dander and dust on its own. In a bedroom the pet sleeps in, the Levoit sized to that room does the job.",
+      },
+      {
+        q: "Do either of them have an ionizer?",
+        a: "The Levoit Core 300-P does not. The Coway Mighty includes a bipolar ionizer stage. If you want mechanical filtration only, check the current Coway manual to confirm whether that stage can be switched off before you buy.",
+      },
+    ],
+    sources:
+      "Room ratings, CADR, noise, power, dimensions, and filter details come from Levoit's Core 300-P user manual and Coway's published ratings for the AP-1512HH, as summarized on each Guidevale product note. Guidevale did not test either unit.",
+    guide: "air-purifier-room-size",
+  },
+  {
+    slug: "levoit-core-300-p-vs-winix-5530",
+    title: "Levoit Core 300-P vs Winix 5530: which air purifier for a bedroom?",
+    description:
+      "Levoit Core 300-P or Winix 5530 for a bedroom? Certified room size, CADR, filters, app, ionizer, and footprint side by side, with the bedroom size where each one makes sense.",
+    dek: "Both get bought for bedrooms. One is sized for a small one. The other is sized for a big bedroom or a modest living room, and brings an app and a 22-inch tower with it.",
+    updated: "2026-11-29",
+    minutes: 6,
+    products: ["levoit-core-300-p", "winix-5530"],
+    pickIf: [
+      [
+        "The bedroom is about 150 to 220 square feet",
+        "It has to fit on a nightstand, a dresser, or a narrow strip of floor",
+        "You want simple buttons, a sleep mode, and no account to set up",
+        "You do not want any ionizer stage in the machine at all",
+        "You want the cheaper machine to buy and to run",
+      ],
+      [
+        "The bedroom is large, closer to 300 to 400 square feet, or it doubles as a living space",
+        "You want an app, scheduling, and an auto mode",
+        "You would like more cleaning headroom for smoke or a heavy pollen season",
+        "You have floor space for a tower about 22 inches tall",
+        "You are fine with a PlasmaWave stage you can switch off",
+      ],
+    ],
+    bottomLine:
+      "Measure the bedroom. Under about 220 square feet, the Levoit is the right size, quieter to live with on low, and simpler. From about 300 square feet up, or if the room also serves as a living space, the Winix earns its size with about 1.8 times the certified room and higher CADR. In between, the Winix running on a low speed is the safer choice for allergies or smoke.",
+    table: [
+      ["Certified room", "About 222 sq ft", "392 sq ft"],
+      ["CADR smoke · dust · pollen", "143 · 153 · 167 CFM", "253 · 252 · 247 CFM"],
+      ["Published noise", "24 dB sleep to about 54.5 dB", "Read the current listing"],
+      ["Smart features", "None. Manual speeds, timer, display off", "Wi-Fi app and auto mode"],
+      ["Filters", "Pre-filter, HEPA-grade main filter, carbon in one cartridge", "Washable pre-filter, carbon, True HEPA (Filter Q)"],
+      ["Ionizer stage", "None", "PlasmaWave, can be switched off"],
+      ["Replacement", "One cartridge, per the filter indicator", "Filter Q, about yearly"],
+      ["Power", "56 W", "65 W"],
+      ["Shape and size", "Cylinder, about 8.7 × 8.7 × 14.2 in, 7.9 lb", "Tower, about 13.6 × 8.3 × 22.2 in, 12.6 lb"],
+      ["Guidevale tier", "Everyday", "Step-up"],
+    ],
+    blocks: [
+      { type: "h2", text: "How big is the bedroom?" },
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is rated for about 222 square feet. The [Winix 5530](/products/winix-5530) is certified for 392. A typical secondary bedroom of 10 by 12 feet is 120 square feet. A typical primary bedroom of 12 by 16 feet is about 190. Both are Levoit rooms. A large primary suite of 16 by 20 feet is 320 square feet, and that is where the Winix starts to make sense.",
+      },
+      {
+        type: "p",
+        text: "Oversizing is not free. A bigger machine on its lowest speed can be quiet, but you still pay for the tower, the floor space, and a larger yearly filter. Undersizing is worse: a small purifier in a big room has to run fast and loud to keep up, and most people turn it down at night, which is when they wanted it working.",
+      },
+      {
+        type: "callout",
+        title: "The in-between bedroom",
+        text: "If your room is between about 220 and 300 square feet and you bought the purifier for allergies or smoke, lean toward the Winix and run it low. Headroom matters more than footprint when the air is bad.",
+      },
+      { type: "h2", text: "What the extra size buys you" },
+      {
+        type: "p",
+        text: "The Winix publishes CADR of 253 for smoke, 252 for dust, and 247 for pollen. The Levoit's manual lists 143, 153, and 167. On smoke, the Winix delivers about 75 percent more cleaned air. That matters on a wildfire day or in peak pollen season, when you want several air changes an hour and still want to sleep.",
+      },
+      { type: "h2", text: "Simple machine or connected one" },
+      {
+        type: "p",
+        text: "The Levoit is deliberately plain: manual fan speeds, a timer, a sleep mode, a display you can turn off, and a filter light. There is no app and no sensor. The Winix has Wi-Fi, an app, and an auto mode. If you want to schedule the fan or check air quality from bed, that is the Winix. If you never open device apps, it is a feature you will pay for and forget.",
+      },
+      { type: "h2", text: "The ionizer question" },
+      {
+        type: "p",
+        text: "The Levoit Core 300-P has no ionizer stage. The Winix includes PlasmaWave, which can be switched off while the carbon and True HEPA keep working. If you would rather not have an ionizer in the house at all, even a switchable one, the Levoit settles it.",
+      },
+      { type: "h2", text: "Where each one belongs" },
+      {
+        type: "ul",
+        items: [
+          "A kid's room, guest room, or primary bedroom up to about 220 square feet: the Levoit Core 300-P.",
+          "A large primary suite, a bedroom that is also an office or sitting room, or a studio: the Winix 5530.",
+          "A medium living room where you want a sensor instead of an app: the [Coway Mighty](/products/coway-mighty-ap-1512hh). See [Levoit Core 300-P vs Coway Mighty](/compare/levoit-core-300-p-vs-coway-mighty).",
+        ],
+      },
+      {
+        type: "p",
+        text: "If noise is your main worry, read [whether the Core 300-P is quiet enough to sleep with](/guides/levoit-core-300-p-noise). The full sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is the Winix 5530 too big for a bedroom?",
+        a: "Not for a large one. It is certified for 392 square feet, so in a bedroom around 300 square feet or more it is a sensible fit and can run on a low speed. In a 150-square-foot bedroom it is more tower and filter than the room needs.",
+      },
+      {
+        q: "Which one is quieter for sleeping?",
+        a: "Levoit publishes 24 dB for the Core 300-P's sleep mode. Our Winix note does not quote a noise figure, so check the current listing. In practice, the quieter machine is the one sized for your room, because it can stay on a low speed all night.",
+      },
+      {
+        q: "Which one has cheaper filters?",
+        a: "Prices change, so compare today's listings for the Levoit Core 300-P replacement cartridge and the Winix Filter Q. The Levoit's smaller cartridge usually costs less, but check both on the same day before deciding.",
+      },
+      {
+        q: "Can I use the Levoit in a 300-square-foot bedroom?",
+        a: "It will move air, but it is rated for about 222 square feet. In 300 square feet it would need to run on high to approach a useful air-change rate. For allergies or smoke in a room that size, the Winix is the better match.",
+      },
+    ],
+    sources:
+      "Room ratings, CADR, noise, power, dimensions, and filter details come from Levoit's Core 300-P user manual and Winix's published figures for the 5530, as summarized on each Guidevale product note. Guidevale did not test either unit.",
+    guide: "air-purifier-room-size",
+  },
 ];

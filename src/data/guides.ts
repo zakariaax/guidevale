@@ -2,6 +2,92 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "levoit-core-300-p-noise",
+    title: "Is the Levoit Core 300-P quiet enough to sleep with?",
+    description:
+      "How loud the Levoit Core 300-P is on sleep mode and on high, what 24 dB means in a real bedroom, and how to run it overnight without hearing it.",
+    dek: "Levoit prints 24 dB for sleep mode. That number is real, and it is also the quietest the machine gets. Whether you hear it at night depends on room size and the speed you need.",
+    updated: "2026-11-29",
+    minutes: 5,
+    faqs: [
+      {
+        q: "How loud is the Levoit Core 300-P on sleep mode?",
+        a: "Levoit publishes 24 dB for sleep mode and about 54.5 dB at the top speed. Independent testers who measure at a set distance often report the low setting in the low 30s dBA for Core 300 units, which is still a soft, steady hum.",
+      },
+      {
+        q: "Can I leave it running all night?",
+        a: "Yes. It is designed to run continuously, and a purifier only cleans the air while the fan is moving. Use sleep mode or the lowest speed, turn the display off, and keep it a few feet from the bed with space around the intake.",
+      },
+      {
+        q: "Is 24 dB actually quiet?",
+        a: "Yes. It is below the level of a whisper and close to the background hush of a quiet bedroom at night. Remember it is the lowest setting measured in the maker's conditions. The speed your room needs is the number that matters.",
+      },
+      {
+        q: "Is sleep mode enough to clean the room?",
+        a: "In a small bedroom, sleep mode keeps the air moving gently. For allergy season or smoke, run a higher speed for an hour before bed with the door closed, then drop to sleep mode when you lie down.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is the purifier people buy for bedrooms, and the most common question about it is whether it will keep them awake. Short answer: on sleep mode, in a bedroom it is sized for, most people stop noticing it within a night or two. On its top speed it is a fan you will hear across the room.",
+      },
+      { type: "h2", text: "The numbers Levoit publishes" },
+      {
+        type: "table",
+        caption: "Levoit Core 300-P published figures",
+        headers: ["Setting", "Published noise", "What it is for"],
+        rows: [
+          ["Sleep mode", "24 dB", "Overnight in a small bedroom"],
+          ["Low and medium", "Between the two", "Everyday running, reading, working"],
+          ["High", "About 54.5 dB", "Clearing the room fast, smoke days"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Makers measure in quiet labs, at a distance they choose. Independent testers often get a few decibels more on the lowest setting. RTINGS, for example, measured about 33 dBA on the lowest speed of the Core 300. Either way, the bottom of the range is in the territory of a quiet bedroom at night, and the top is closer to a normal conversation.",
+      },
+      {
+        type: "callout",
+        title: "Every 10 dB sounds about twice as loud",
+        text: "Decibels are a log scale. The jump from 24 to 54 dB is not double the noise. It is closer to eight times as loud to your ear. That is why the speed you can live with matters more than the lowest number on the box.",
+      },
+      { type: "h2", text: "Why room size decides the noise" },
+      {
+        type: "p",
+        text: "The Core 300-P is rated for about 222 square feet. In a 150-square-foot bedroom it can stay on sleep mode or low and still change the air several times an hour. In a 300-square-foot room it has to run on high to keep up, and that is the setting people end up turning off at midnight.",
+      },
+      {
+        type: "p",
+        text: "So the honest way to buy a quiet purifier is to buy one sized for the room. If your bedroom is past about 250 square feet, a larger machine on a low speed, like the [Winix 5530](/products/winix-5530), will usually be quieter at night than a small one straining. The side-by-side is [Levoit Core 300-P vs Winix 5530](/compare/levoit-core-300-p-vs-winix-5530).",
+      },
+      { type: "h2", text: "How to run it at night without hearing it" },
+      {
+        type: "ul",
+        items: [
+          "Run it on high for 30 to 60 minutes before bed with the door shut, then switch to sleep mode when you lie down.",
+          "Turn the display off. Light keeps more people awake than a steady fan sound.",
+          "Put it a few feet from the bed, not on the nightstand by your head, with a foot of clear space around the intake.",
+          "Set it on a hard, level surface. A rattle usually means it is rocking or the cartridge is not seated.",
+          "Keep the pre-filter clean. A clogged filter makes the fan work harder for the same airflow.",
+        ],
+      },
+      { type: "h2", text: "Who should pick something else" },
+      {
+        type: "ul",
+        items: [
+          "Light sleepers who need near silence: a purifier will always make some fan noise. Try it for a few nights inside the return window.",
+          "People who want the machine to react on its own: the Core 300-P has no sensor. The [Coway Mighty](/products/coway-mighty-ap-1512hh) speeds up and slows down by itself, and its eco mode can stop the fan.",
+          "Large bedrooms: size up rather than run a small unit on high all night.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For the full sizing method, read [Match an air purifier to the room](/guides/air-purifier-room-size). For the room-by-room choice against the Coway, read [Levoit Core 300-P vs Coway Mighty](/compare/levoit-core-300-p-vs-coway-mighty).",
+      },
+    ],
+  },
+  {
     slug: "read-a-discount",
     title: "How to read an Amazon discount",
     description:
