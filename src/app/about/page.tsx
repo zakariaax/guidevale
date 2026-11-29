@@ -47,9 +47,9 @@ export default function AboutPage() {
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">Who writes it</h2>
         <p>
-          Guidevale is written and maintained by {siteAuthor.name}. Every
-          guide, comparison, and product note on the site carries that byline,
-          and every page shows the date it was last updated.
+          {siteAuthor.name} writes and maintains Guidevale. Every guide,
+          comparison, and product note on the site carries that byline, and
+          every page shows the date it was last updated.
         </p>
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">How the desk works</h2>
