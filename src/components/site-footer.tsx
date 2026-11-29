@@ -51,6 +51,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/about" className="hover:underline">
+                About Guidevale
+              </Link>
+            </li>
+            <li>
               <Link href="/method" className="hover:underline">
                 How a product gets here
               </Link>

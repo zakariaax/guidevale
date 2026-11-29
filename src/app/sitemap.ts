@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     dated("/", "2026-11-26"),
     dated("/desk", "2026-11-22"),
     dated("/guides", "2026-11-22"),
+    dated("/about", "2026-11-29"),
     dated("/method", "2026-11-22"),
     dated("/disclosure", "2026-11-22"),
     dated("/privacy", "2026-11-22"),

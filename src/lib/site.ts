@@ -50,3 +50,9 @@ export const deskUpdated = "2026-11-22";
 
 export const associateDisclosure =
   "As an Amazon Associate I earn from qualifying purchases.";
+
+/** The person who writes and maintains Guidevale. Shown as the byline on every article. */
+export const siteAuthor = {
+  name: "Zakaria Z.",
+  path: "/about",
+} as const;

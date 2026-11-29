@@ -10,7 +10,8 @@ import { JsonLd } from "@/components/json-ld";
 import { ProductImage } from "@/components/product-image";
 import { comparisons } from "@/data/comparisons";
 import { getComparison, getGuide, relatedProducts } from "@/lib/catalog";
-import { abs, formatDeskDate, siteOrigin } from "@/lib/site";
+import { abs, formatDeskDate, siteAuthor, siteOrigin } from "@/lib/site";
+import { Byline } from "@/components/byline";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -56,7 +57,7 @@ export default async function ComparisonPage({ params }: Props) {
             description: comparison.description,
             dateModified: comparison.updated,
             datePublished: comparison.updated,
-            author: { "@type": "Organization", name: "Guidevale" },
+            author: { "@type": "Person", name: siteAuthor.name, url: abs(siteAuthor.path) },
             publisher: { "@type": "Organization", name: "Guidevale" },
             mainEntityOfPage: abs(path),
             about: pair.map((product) => product.name),
@@ -95,6 +96,7 @@ export default async function ComparisonPage({ params }: Props) {
         {comparison.title}
       </h1>
       <p className="mt-4 max-w-3xl text-lg leading-8 text-muted-foreground">{comparison.dek}</p>
+      <Byline className="mt-4" />
 
       <div className="relative mt-8 grid gap-4 md:grid-cols-2">
         {pair.map((product, index) => (

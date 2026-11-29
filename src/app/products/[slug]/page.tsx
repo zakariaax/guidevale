@@ -17,6 +17,7 @@ import {
   relatedProducts,
 } from "@/lib/catalog";
 import { abs, formatDeskDate, siteOrigin } from "@/lib/site";
+import { Byline } from "@/components/byline";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -116,6 +117,7 @@ export default async function ProductPage({ params }: Props) {
           </h1>
           <p className="mt-4 max-w-xl text-xl leading-8">{product.verdict}</p>
           <p className="mt-3 max-w-xl text-muted-foreground">{product.dek}</p>
+          <Byline className="mt-3" />
           <div className="mt-6">
             <AmazonButton query={product.searchQuery} />
           </div>

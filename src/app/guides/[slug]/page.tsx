@@ -6,7 +6,8 @@ import { GuideBody } from "@/components/guide-body";
 import { JsonLd } from "@/components/json-ld";
 import { guides } from "@/data/guides";
 import { getGuide } from "@/lib/catalog";
-import { abs, formatDeskDate, siteOrigin } from "@/lib/site";
+import { abs, formatDeskDate, siteAuthor, siteOrigin } from "@/lib/site";
+import { Byline } from "@/components/byline";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -46,7 +47,7 @@ export default async function GuidePage({ params }: Props) {
             description: guide.description,
             dateModified: guide.updated,
             datePublished: guide.updated,
-            author: { "@type": "Organization", name: "Guidevale" },
+            author: { "@type": "Person", name: siteAuthor.name, url: abs(siteAuthor.path) },
             publisher: { "@type": "Organization", name: "Guidevale" },
             mainEntityOfPage: abs(`/guides/${guide.slug}`),
           },
@@ -87,6 +88,7 @@ export default async function GuidePage({ params }: Props) {
         {guide.title}
       </h1>
       <p className="mt-4 text-lg leading-8 text-muted-foreground">{guide.dek}</p>
+      <Byline className="mt-4" />
       <div className="mt-8">
         <GuideBody blocks={guide.blocks} />
       </div>
