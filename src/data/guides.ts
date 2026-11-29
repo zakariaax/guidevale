@@ -32,6 +32,11 @@ export const guides: Guide[] = [
         type: "p",
         text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is the purifier people buy for bedrooms, and the most common question about it is whether it will keep them awake. Short answer: on sleep mode, in a bedroom it is sized for, most people stop noticing it within a night or two. On its top speed it is a fan you will hear across the room.",
       },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p"],
+        note: "Check that the box says Core 300-P. Levoit sells several Core 300 variants.",
+      },
       { type: "h2", text: "The numbers Levoit publishes" },
       {
         type: "table",
@@ -84,6 +89,11 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "For the full sizing method, read [Match an air purifier to the room](/guides/air-purifier-room-size). For the room-by-room choice against the Coway, read [Levoit Core 300-P vs Coway Mighty](/compare/levoit-core-300-p-vs-coway-mighty).",
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530", "coway-mighty-ap-1512hh"],
+        note: "For a bigger bedroom, or a machine that adjusts itself.",
       },
     ],
   },
