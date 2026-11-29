@@ -24,6 +24,9 @@ export const productImageSubjects: Record<string, string> = {
 export const guideImage: Record<string, string> = {
   "read-a-discount": "guide-read-a-discount",
   "air-purifier-room-size": "coway-mighty-ap-1512hh",
+  "levoit-core-300-p-noise": "levoit-core-300-p",
+  "levoit-core-300-models": "levoit-core-300-p",
+  "best-air-purifier-small-bedroom": "levoit-core-300-p",
   "apartment-robot-vacuum": "eufy-omni-c28",
   "headphones-you-keep": "bose-quietcomfort",
   "kitchen-counter-space": "ninja-air-fryer-pro",

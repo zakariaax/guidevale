@@ -53,7 +53,7 @@ export const airProducts: Product[] = [
         a: "Only if the apartment is small and the doors are open enough for air to reach the intake. A certified 392 square feet is the planning number. Hallways and closed bedrooms need their own air changes, which one tower in the living room will not provide.",
       },
     ],
-    related: ["coway-mighty-ap-1512hh", "levoit-core-300-p"],
+    related: ["winix-5500-2", "coway-mighty-ap-1512hh", "levoit-core-300-p"],
     sources:
       "CADR, room size, power, and dimensions are Winix's published figures for the 5530, including AHAM Verifide ratings repeated in retailer spec sheets and the user manual. Sales rank is from public bestseller roundups current as of November 22, 2026. Guidevale did not test this unit in a lab.",
   },
@@ -165,8 +165,128 @@ export const airProducts: Product[] = [
         a: "In a small closed bedroom, run it on a higher speed and keep windows shut. The carbon stage is limited. Smoke that fills a whole apartment is a bigger CADR conversation, and a single Core 300-P in the living room will not clean the back room.",
       },
     ],
-    related: ["coway-mighty-ap-1512hh", "winix-5530"],
+    related: ["levoit-vital-200s", "coway-mighty-ap-1512hh", "winix-5530"],
     sources:
       "CADR, power, noise, room size, and dimensions are taken from Levoit's Core 300-P user manual and from the maker's published air-change figures. Guidevale did not test this unit.",
+  },
+  {
+    slug: "winix-5500-2",
+    name: "Winix 5500-2",
+    brand: "Winix",
+    category: "air",
+    tier: "step-up",
+    spotlight: false,
+    hero: false,
+    plate: "purifier",
+    updated: "2026-11-29",
+    searchQuery: "Winix 5500-2 air purifier",
+    verdict: "The black tower that made Winix's name, sized for 360 square feet. No app, a remote instead, and getting harder to find new.",
+    dek: "AHAM Verifide at 360 square feet, True HEPA, a carbon layer, and a PlasmaWave stage you can switch off. The older sibling of the Winix 5530.",
+    why: [
+      "For years the 5500-2 was the purifier review desks and Reddit threads pointed people to first. Winix rates it AHAM Verifide at 360 square feet, at about five air changes an hour. Its published CADR is 243 for dust, 246 for pollen, and 232 for smoke. That is a large bedroom or a medium living room.",
+      "The box also mentions 1,740 square feet. That figure is one air change in an hour, which is a slow refresh, not allergy season. Plan by the 360.",
+      "Filtration is a washable pre-filter, Winix's AOC carbon layer, True HEPA, and PlasmaWave. PlasmaWave is an ionizer stage, and you can turn it off while the mechanical filters keep working. Control is a panel and a remote, with an auto mode driven by an air-quality sensor. There is no Wi-Fi and no app.",
+      "The newer [Winix 5530](/products/winix-5530) has a slightly larger certified room, an app, and a lighter white housing. The 5500-2 is the same idea in an older black shell. The differences, and which one to buy, are in [Winix 5530 vs Winix 5500-2](/compare/winix-5530-vs-winix-5500-2).",
+    ],
+    bestFor: [
+      "A bedroom or living room around 300 to 360 square feet",
+      "People who want an auto mode and a remote, without setting up an app",
+      "Dust and pollen, where the True HEPA stage does the work",
+    ],
+    skipIf: [
+      "The room is a small bedroom. The Levoit Core 300-P is sized for it and takes far less floor.",
+      "You want scheduling and air-quality readings on your phone. Read the Winix 5530.",
+      "The only listing you can find is a third-party seller at a price above the 5530. At that point the newer model is the better buy.",
+    ],
+    watchouts: [
+      "Some big retailers list the 5500-2 as no longer available new. Check who is selling it, and that the filter set is still easy to buy, before you order.",
+      "The 5500-2 uses a different replacement filter set from the 5530's Filter Q. Buy filters by the model name on your unit.",
+      "Guidevale has not tested this unit. Room size, CADR, noise, and dimensions are Winix's published figures and retailer spec sheets.",
+    ],
+    specs: [
+      { label: "AHAM room", value: "360 sq ft at about 5 air changes/hour" },
+      { label: "CADR", value: "Smoke 232 · dust 243 · pollen 246 CFM" },
+      { label: "Filtration", value: "Washable pre-filter, AOC carbon, True HEPA, PlasmaWave" },
+      { label: "Controls", value: "Panel and remote, auto mode, sleep mode. No Wi-Fi." },
+      { label: "Lowest noise", value: "27 dB (Winix)" },
+      { label: "Size", value: "About 15 × 8.2 × 23.6 in, 14.8 lb" },
+    ],
+    faqs: [
+      {
+        q: "Is the Winix 5500-2 still worth buying?",
+        a: "Yes, if you find it new from a reliable seller at a fair price and the filters are in stock. It cleans a 360-square-foot room at a real air-change rate. If it costs the same as or more than the Winix 5530, buy the 5530 for the slightly larger room rating and the app.",
+      },
+      {
+        q: "Does the Winix 5500-2 have Wi-Fi?",
+        a: "No. It has a control panel, a remote, and an auto mode that follows its air-quality sensor. The Wi-Fi app is one of the things the 5530 adds.",
+      },
+      {
+        q: "Can I turn off PlasmaWave on the 5500-2?",
+        a: "Yes. PlasmaWave has its own button. With it off, the pre-filter, carbon, and True HEPA keep cleaning the air.",
+      },
+    ],
+    related: ["winix-5530", "coway-mighty-ap-1512hh", "levoit-vital-200s"],
+    sources:
+      "Room size, CADR, air changes, lowest noise, and certifications are Winix's published figures for the 5500-2. Dimensions and weight are from retailer spec sheets. Availability note reflects retailer listings in November 2026. Guidevale did not test this unit.",
+  },
+  {
+    slug: "levoit-vital-200s",
+    name: "Levoit Vital 200S",
+    brand: "Levoit",
+    category: "air",
+    tier: "step-up",
+    spotlight: false,
+    hero: false,
+    plate: "purifier",
+    updated: "2026-11-29",
+    searchQuery: "Levoit Vital 200S-P air purifier",
+    verdict: "The step up from the Core 300-P: a sensor, an app, and a pet mode, for a bedroom or living room up to about 388 square feet.",
+    dek: "A slim rectangular purifier rated for 388 square feet at 4.8 air changes an hour, drawing 50 watts, with a U-shaped intake meant to catch pet fur.",
+    why: [
+      "The Vital 200S is what Levoit sells to people who outgrew the Core 300. Levoit rates the current Vital 200S-P for 388 square feet at 4.8 air changes an hour, with a CADR of 250 CFM. That puts it in the same room class as the Winix 5530 and the Coway Mighty, at a lower power draw: 50 watts.",
+      "It has a particle sensor and an auto mode, so the fan speeds up when the room gets worse. There is also a sleep mode, a pet mode, and the VeSync app for scheduling and air-quality readings. Levoit publishes noise from 23 to 54 dB.",
+      "The filter is a single cartridge: a washable pre-filter, a particle filter, and a layer of pelleted activated carbon. Levoit adds a U-shaped air inlet aimed at pet fur. It is a flat box about 15.6 by 8.5 by 19.8 inches, around 13 pounds, so it sits on the floor rather than a nightstand.",
+      "For a bedroom under about 220 square feet, the [Levoit Core 300-P](/products/levoit-core-300-p) is smaller and simpler. For a room past about 400 square feet, look for more CADR. The sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+    ],
+    bestFor: [
+      "A large bedroom or a living room around 250 to 390 square feet",
+      "Homes with a cat or dog, where fur and dander load the pre-filter fast",
+      "People who want the fan to react on its own and also like an app",
+    ],
+    skipIf: [
+      "The room is a small bedroom. You are paying for capacity and floor space you will not use.",
+      "You do not want another app or a device on your Wi-Fi. The sensor and auto mode work without it, but the full feature set lives in the app.",
+      "You need one machine for an open-plan space well past 400 square feet.",
+    ],
+    watchouts: [
+      "Levoit's box also prints a room size near 1,900 square feet. That is one air change an hour. Plan by the 388.",
+      "Vacuum or rinse the pre-filter often in a pet home. A matted pre-filter makes the fan work harder for the same airflow.",
+      "Guidevale has not tested this unit. Room size, CADR, power, noise, and dimensions are Levoit's published figures for the Vital 200S-P.",
+    ],
+    specs: [
+      { label: "Rated room", value: "388 sq ft at 4.8 air changes/hour" },
+      { label: "CADR", value: "250 CFM (Levoit)" },
+      { label: "Noise", value: "23–54 dB" },
+      { label: "Power", value: "50 W" },
+      { label: "Controls", value: "Particle sensor, auto, sleep and pet modes, VeSync app" },
+      { label: "Size", value: "About 15.6 × 8.5 × 19.8 in, 13.2 lb" },
+    ],
+    faqs: [
+      {
+        q: "Vital 200S or Core 300-P?",
+        a: "Pick by the room. The Core 300-P is rated for about 222 square feet and has no sensor. The Vital 200S-P is rated for 388 and adds a sensor, auto mode, pet mode, and an app. A small bedroom wants the Core 300-P. A large bedroom, a living room, or a home with pets is the Vital's job.",
+      },
+      {
+        q: "Is the Vital 200S good for pet hair?",
+        a: "It is built for it. The U-shaped intake and the washable pre-filter catch fur before it reaches the main filter, and pet mode changes how the fan runs. Clean the pre-filter often, because fur is what clogs it first.",
+      },
+      {
+        q: "What is the difference between the Vital 200S and the 200S-P?",
+        a: "Levoit sells the current version as the Vital 200S-P. Shop by the specifications on the listing you open, and buy the replacement filter that names your model.",
+      },
+    ],
+    related: ["levoit-core-300-p", "winix-5530", "coway-mighty-ap-1512hh"],
+    sources:
+      "Rated room, CADR, power, noise, and dimensions are Levoit's published specifications for the Vital 200S-P. Filter construction is from the maker's description and independent reviews. Guidevale did not test this unit.",
   },
 ];

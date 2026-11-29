@@ -2,6 +2,186 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "best-air-purifier-small-bedroom",
+    title: "The best air purifier for a small bedroom (150–250 sq ft)",
+    description:
+      "How to size an air purifier for a small bedroom, which models fit 150 to 250 square feet, and how to run one at night without hearing it.",
+    dek: "A small bedroom needs less machine than the listings suggest, and more than a desk gadget. Measure the floor, match it to the certified room size, and the choice gets short.",
+    updated: "2026-11-29",
+    minutes: 7,
+    faqs: [
+      {
+        q: "What size air purifier do I need for a 12 by 12 bedroom?",
+        a: "A 12 by 12 room is 144 square feet. Look for a certified room size of at least that, or a smoke CADR of about 100 CFM or more. The Levoit Core 300-P, rated for about 222 square feet, covers it with room to spare and can run on a low, quiet speed.",
+      },
+      {
+        q: "Is a bigger air purifier better for a small bedroom?",
+        a: "Up to a point. A machine with some headroom can run on a lower, quieter speed. Past that, you pay for floor space, power, and larger filters you do not need. A purifier rated for one to one and a half times your room is the comfortable range.",
+      },
+      {
+        q: "Should the bedroom door be open or closed?",
+        a: "Closed, if you can. A purifier rated for your bedroom is sized for that room, not for the hallway and the rest of the home. With the door shut it keeps changing the same air several times an hour.",
+      },
+      {
+        q: "Where should I put it?",
+        a: "On the floor or a low, hard surface a few feet from the bed, with about a foot of clear space around the intake. Not behind a dresser and not in a corner where it pulls the same pocket of air.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Most bedrooms in apartments and family homes fall between 100 and 250 square feet. That is a small job for an air purifier, and it is the job most listings oversell. A box that promises a thousand square feet is quoting one air change an hour. A bedroom wants four or five.",
+      },
+      { type: "h2", text: "Measure first" },
+      {
+        type: "p",
+        text: "Multiply the length by the width in feet. A 10 by 12 room is 120 square feet. A 12 by 14 room is 168. A 14 by 16 room is 224. If your ceiling is higher than 8 feet, size up, because there is more air to clean than the floor suggests.",
+      },
+      {
+        type: "callout",
+        title: "The two-thirds rule",
+        text: "AHAM's rule of thumb is a smoke CADR of at least two-thirds of the room's area. A 150-square-foot bedroom wants about 100 CFM of smoke CADR. A 220-square-foot room wants about 147.",
+      },
+      { type: "h2", text: "What fits which bedroom" },
+      {
+        type: "table",
+        caption: "Bedroom size and the purifier class that fits it",
+        headers: ["Bedroom", "Example", "What fits"],
+        rows: [
+          ["Under 140 sq ft", "A 10 by 12 kid's room", "A compact unit like Levoit's Core 200S class, or the Core 300-P on low"],
+          ["140 to 220 sq ft", "A 12 by 14 primary bedroom", "Levoit Core 300-P"],
+          ["220 to 390 sq ft", "A large primary suite, or a bedroom with a cat", "Levoit Vital 200S"],
+          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
+        ],
+      },
+      { type: "h2", text: "Our pick for most small bedrooms: Levoit Core 300-P" },
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is rated for about 222 square feet, with a CADR of 143 for smoke, 153 for dust, and 167 for pollen. That covers the 150 to 220 square-foot range with the headroom to run on a low speed. It is a cylinder under 9 inches across, it has a 24 dB sleep mode, and the display turns off. There is no sensor and no app, which in a bedroom is often a relief.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p"],
+        note: "The simple choice for a bedroom up to about 220 square feet.",
+      },
+      { type: "h2", text: "For a larger bedroom or a pet: Levoit Vital 200S" },
+      {
+        type: "p",
+        text: "Once the room passes about 220 square feet, or a cat or dog sleeps there, step up to the [Levoit Vital 200S](/products/levoit-vital-200s). Levoit rates it for 388 square feet at 4.8 air changes an hour, with a particle sensor, an auto mode, a pet mode, and an app. It is a flat box about 20 inches tall, so it belongs on the floor.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-vital-200s"],
+        note: "More room, a sensor, and a pet mode.",
+      },
+      { type: "h2", text: "When a bigger tower makes sense" },
+      {
+        type: "p",
+        text: "If the bedroom is close to 400 square feet, or it is also where you work, the [Winix 5530](/products/winix-5530) is certified for 392 square feet and adds an app and auto mode. In a true small bedroom it is more machine than you need. The side-by-side is [Levoit Core 300-P vs Winix 5530](/compare/levoit-core-300-p-vs-winix-5530).",
+      },
+      { type: "h2", text: "Running it at night" },
+      {
+        type: "ul",
+        items: [
+          "Run it on a high speed for 30 to 60 minutes before bed with the door shut, then drop to sleep mode.",
+          "Turn the display off. Light keeps more people awake than a steady fan.",
+          "Leave a foot of space around the intake and keep it a few feet from the bed.",
+          "Clean the pre-filter every few weeks, more often with a pet.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If noise is the worry, read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise). If you are not sure which Core 300 you are looking at, read [Levoit Core 300 vs 300S vs 300-P](/guides/levoit-core-300-models). The full sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+  },
+  {
+    slug: "levoit-core-300-models",
+    title: "Levoit Core 300 vs 300S vs 300-P: which model is which?",
+    description:
+      "The difference between the Levoit Core 300, Core 300S, and Core 300-P: sensor, app, auto mode, power, filters, and which one to buy for a bedroom.",
+    dek: "Three names, one body. The S adds a sensor and an app. The P is the version on the shelf now. The filters fit across the family, and the room size barely moves.",
+    updated: "2026-11-29",
+    minutes: 5,
+    faqs: [
+      {
+        q: "What does the S mean on the Levoit Core 300S?",
+        a: "Smart. The Core 300S adds the VeSync app, an air-quality sensor, and an auto mode that changes the fan speed on its own. The plain Core 300 and the Core 300-P are controlled with buttons only.",
+      },
+      {
+        q: "What does the P mean on the Levoit Core 300-P?",
+        a: "It marks the current version Levoit sells. Levoit uses the same suffix on other models, such as the Core 200S-P, and the replacement filters are sold for the P versions. Read the model on the box and shop the filter that names it.",
+      },
+      {
+        q: "Do the Core 300, 300S, and 300-P use the same filter?",
+        a: "The Core 300 and Core 300S use the same filter family, and Levoit's replacement filters are labeled for the 300-P and 300S-P. Levoit sells several versions: the standard filter plus pet allergy, toxin absorber, and smoke remover options.",
+      },
+      {
+        q: "Which Core 300 is quietest?",
+        a: "They are close. Testers who measured both found the Core 300S up to about 2 dB louder at the same settings. Levoit publishes a 24 dB sleep mode for the Core 300-P. In a bedroom, the speed you run matters more than the model.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Levoit's small cylinder purifier comes in enough versions that shoppers often compare two listings that are the same machine. Here is what actually differs, so you can open the right one.",
+      },
+      { type: "h2", text: "The short version" },
+      {
+        type: "table",
+        caption: "Levoit Core 300 family",
+        headers: ["Model", "Sensor and auto mode", "App", "Best for"],
+        rows: [
+          ["Core 300", "No", "No", "The original. Fine if you already own one"],
+          ["Core 300-P", "No", "No", "A bedroom, buttons only, the current simple version"],
+          ["Core 300S", "Yes", "Yes, VeSync", "A bedroom where you want the fan to react, or scheduling"],
+        ],
+      },
+      {
+        type: "p",
+        text: "All three are the same compact cylinder in the same size class: a room of about 220 square feet at a real air-change rate. The [Levoit Core 300-P](/products/levoit-core-300-p) is rated for about 222 square feet, with a CADR of 143 for smoke, 153 for dust, and 167 for pollen.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p"],
+        note: "The version we cover. Check the model line on the box.",
+      },
+      { type: "h2", text: "Core 300 and Core 300-P: the simple ones" },
+      {
+        type: "p",
+        text: "The original Core 300 and the current Core 300-P are the button-only versions. You pick a fan speed, set a timer if you want, use sleep mode, and turn the display off. There is no air-quality sensor and no auto mode, so the fan does whatever you last told it. For a bedroom that is often what people want: nothing changes speed at 3 a.m.",
+      },
+      { type: "h2", text: "Core 300S: the smart one" },
+      {
+        type: "p",
+        text: "The Core 300S adds an air-quality sensor, an auto mode that speeds the fan up when the room gets worse, and the VeSync app for schedules and readings on your phone. Reviewers note it usually costs noticeably more than the plain Core 300, and that it can be slightly louder at the same speed. One detail in its favor: ENERGY STAR listings show the 300S drawing far less power for about the same cleaning rate, which suggests a more efficient motor.",
+      },
+      {
+        type: "callout",
+        title: "Pick the feature, not the letter",
+        text: "If you want the fan to react on its own or you want a schedule on your phone, buy the S. If you will set a speed and forget it, buy the P and keep the difference.",
+      },
+      { type: "h2", text: "Filters across the family" },
+      {
+        type: "p",
+        text: "The Core 300 and Core 300S share a filter family, and current replacement filters are labeled for the 300-P and 300S-P. Levoit sells a standard filter and specialty versions for pet allergy, toxins, and smoke. Use Levoit's own filters. A cheap cartridge that does not seal well lets air go around the filter instead of through it.",
+      },
+      { type: "h2", text: "When none of the Core 300s is right" },
+      {
+        type: "ul",
+        items: [
+          "A very small room under about 140 square feet: Levoit's Core 200S class is rated for 140 square feet at 4.8 air changes an hour and draws less power.",
+          "A large bedroom, a living room, or a pet home: the [Levoit Vital 200S](/products/levoit-vital-200s) is rated for 388 square feet and adds a pet mode.",
+          "A room near 400 square feet where you want an app: the [Winix 5530](/products/winix-5530).",
+        ],
+      },
+      {
+        type: "p",
+        text: "Still deciding on room size? Read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom). Worried about noise? Read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise).",
+      },
+    ],
+  },
+  {
     slug: "levoit-core-300-p-noise",
     title: "Is the Levoit Core 300-P quiet enough to sleep with?",
     description:

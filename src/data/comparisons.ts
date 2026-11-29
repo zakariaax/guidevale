@@ -2,6 +2,117 @@ import type { Comparison } from "@/data/types";
 
 export const comparisons: Comparison[] = [
   {
+    slug: "winix-5530-vs-winix-5500-2",
+    title: "Winix 5530 vs Winix 5500-2: what actually changed?",
+    description:
+      "Winix 5530 or the older Winix 5500-2? Certified room size, CADR, app, filters, size, and availability side by side, with which one to buy today.",
+    dek: "Same family, same idea: True HEPA, carbon, and a PlasmaWave stage you can switch off. The newer one adds an app and a little more room. The older one may be the cheaper find, if you can still find it new.",
+    updated: "2026-11-29",
+    minutes: 5,
+    products: ["winix-5530", "winix-5500-2"],
+    pickIf: [
+      [
+        "You want the Wi-Fi app for scheduling and air-quality readings",
+        "The room is closer to 400 square feet",
+        "You want the lighter, slightly smaller tower",
+        "You prefer a white housing",
+        "You want the model that is easiest to buy new, with filters on the shelf",
+      ],
+      [
+        "You find it new from a reliable seller for clearly less than the 5530",
+        "The room is 360 square feet or a little under",
+        "You would rather use a remote than an app",
+        "You already own one and want a matching second unit",
+        "You prefer the black housing",
+      ],
+    ],
+    bottomLine:
+      "These are close relatives, not rivals. The 5530 is certified for a slightly larger room, adds the app, and is the one retailers are stocking now. The 5500-2 does the same job in a 360-square-foot room with a remote instead of an app. Buy the 5500-2 only when it is new, from a seller you trust, and clearly cheaper. Otherwise buy the 5530.",
+    table: [
+      ["Certified room (AHAM)", "392 sq ft", "360 sq ft"],
+      ["CADR smoke · dust · pollen", "253 · 252 · 247 CFM", "232 · 243 · 246 CFM"],
+      ["Filtration", "Washable pre-filter, carbon, True HEPA, PlasmaWave", "Washable pre-filter, AOC carbon, True HEPA, PlasmaWave"],
+      ["Replacement filter", "Filter Q, about yearly", "The 5500-2 set. Not the same as Filter Q"],
+      ["Ionizer stage", "PlasmaWave, can be switched off", "PlasmaWave, can be switched off"],
+      ["Controls", "Wi-Fi app, auto mode", "Panel and remote, auto mode. No Wi-Fi"],
+      ["Published lowest noise", "Read the current listing", "27 dB"],
+      ["Shape and size", "Tower, about 13.6 × 8.3 × 22.2 in, 12.6 lb", "Tower, about 15 × 8.2 × 23.6 in, 14.8 lb"],
+      ["Color", "White", "Black"],
+      ["Availability, Nov 2026", "Widely stocked", "Some retailers list it as no longer available new"],
+    ],
+    blocks: [
+      { type: "h2", text: "The cleaning is nearly the same" },
+      {
+        type: "p",
+        text: "Both towers use the same recipe: a washable pre-filter, a carbon layer for odor, a True HEPA filter for particles, and PlasmaWave on top. The [Winix 5530](/products/winix-5530) is certified for 392 square feet, with published CADR of 253 for smoke, 252 for dust, and 247 for pollen. The [Winix 5500-2](/products/winix-5500-2) is certified for 360 square feet, at 232, 243, and 246.",
+      },
+      {
+        type: "p",
+        text: "That is about 30 more square feet for the 5530 and roughly 9 percent more smoke CADR. In a 300-square-foot bedroom you would not notice the difference. In a room near 400 square feet, the 5530 is the honest fit and the 5500-2 is slightly undersized.",
+      },
+      { type: "h2", text: "What the 5530 adds" },
+      {
+        type: "ul",
+        items: [
+          "Wi-Fi and an app, for schedules, remote control, and air-quality readings from your phone.",
+          "A slightly lighter and smaller body: about 2 pounds lighter and an inch and a half shorter.",
+          "A white housing that suits a bedroom better than the 5500-2's black tower, if that matters to you.",
+          "Current stock. It is the model retailers are selling new in late 2026.",
+        ],
+      },
+      { type: "h2", text: "What the 5500-2 still has going for it" },
+      {
+        type: "p",
+        text: "A remote control and no app. Plenty of people want a purifier they can adjust from the couch without an account or a Wi-Fi password. The 5500-2 has an auto mode driven by its air-quality sensor, a sleep mode, and a remote. If you never planned to open the app, the 5530's main addition is one you will not use.",
+      },
+      {
+        type: "callout",
+        title: "Filters are not interchangeable",
+        text: "The 5530 takes Winix's Filter Q. The 5500-2 takes its own replacement set. Buy filters by the model name printed on your unit, and price a year of filters before you buy the machine.",
+      },
+      { type: "h2", text: "Can you still buy the 5500-2 new?" },
+      {
+        type: "p",
+        text: "Sometimes. In November 2026 some large retailers list it as no longer available new, while other listings still carry it. If you find it, check three things: that the seller is Winix or a retailer you trust, that the price is clearly below the 5530's, and that replacement filters are in stock. If any of the three fails, the 5530 is the safer purchase.",
+      },
+      { type: "h2", text: "Where each one belongs" },
+      {
+        type: "ul",
+        items: [
+          "A primary bedroom or living room near 400 square feet, with someone who likes an app: the Winix 5530.",
+          "A room around 300 to 360 square feet, a household that wants a remote, and a good price on a new unit: the Winix 5500-2.",
+          "A bedroom under about 220 square feet: neither. The [Levoit Core 300-P](/products/levoit-core-300-p) is sized for it. See [Levoit Core 300-P vs Winix 5530](/compare/levoit-core-300-p-vs-winix-5530).",
+          "A pet home that wants a sensor and an app in a lower-power box: read the [Levoit Vital 200S](/products/levoit-vital-200s).",
+        ],
+      },
+      {
+        type: "p",
+        text: "For the room-size method behind these picks, read [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is the Winix 5530 just a new version of the 5500-2?",
+        a: "It is the current member of the same family. The cleaning recipe is the same: pre-filter, carbon, True HEPA, and PlasmaWave. The 5530 adds Wi-Fi and an app, a white housing, a slightly smaller body, and a slightly higher certified room size.",
+      },
+      {
+        q: "Do the 5530 and 5500-2 use the same filter?",
+        a: "No. The 5530 uses Filter Q. The 5500-2 uses its own replacement set. Buy by the model name on your unit.",
+      },
+      {
+        q: "Which one is quieter?",
+        a: "Winix publishes 27 dB as the 5500-2's lowest noise. Independent testers measured about 32 dBA on its lowest speed and about 59 dBA on its highest. We do not have a matching published figure for the 5530, so read its current listing. In practice, both are quiet on low and clearly audible on top speed.",
+      },
+      {
+        q: "Should I buy a used 5500-2?",
+        a: "Only if it is cheap and you budget a new filter set on day one. A used purifier's filters have loaded with someone else's dust and odor, and the carbon is the first thing to go.",
+      },
+    ],
+    sources:
+      "Room ratings, CADR, filtration, and lowest noise come from Winix's published figures for each model. Dimensions and weight are from retailer spec sheets. Independent noise measurements for the 5500-2 are from RTINGS. Availability reflects retailer listings in November 2026. Guidevale did not test either unit.",
+    guide: "air-purifier-room-size",
+  },
+  {
     slug: "winix-5530-vs-coway-mighty",
     title: "Winix 5530 vs Coway Mighty: which air purifier fits your room?",
     description:
