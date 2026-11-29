@@ -23,7 +23,12 @@ export default function AboutPage() {
             "@type": "Person",
             name: siteAuthor.name,
             url: abs(siteAuthor.path),
-            worksFor: { "@type": "Organization", name: "Guidevale", url: abs("/") },
+            worksFor: {
+              "@type": "Organization",
+              name: "Guidevale",
+              url: abs("/"),
+              email: "contact@guidevale.com",
+            },
           },
         }}
       />
@@ -96,10 +101,17 @@ export default function AboutPage() {
           .
         </p>
 
-        <h2 className="font-heading pt-4 text-3xl tracking-tight">Corrections</h2>
+        <h2 className="font-heading pt-4 text-3xl tracking-tight">Corrections and contact</h2>
         <p>
-          Specs change and listings get revised. When a page is corrected, its
-          updated date changes with it.
+          Specs change and listings get revised. If you spot a mistake, a
+          spec that has changed, or a product we should look at, write to{" "}
+          <a
+            href="mailto:contact@guidevale.com"
+            className="font-medium text-signal-deep underline"
+          >
+            contact@guidevale.com
+          </a>
+          . When a page is corrected, its updated date changes with it.
         </p>
       </div>
     </div>
