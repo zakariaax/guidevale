@@ -4,6 +4,7 @@ import { Byline } from "@/components/byline";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
 import { PurifierCalculator, type CalculatorPurifier } from "@/components/purifier-calculator";
+import { SuggestionForm } from "@/components/suggestion-form";
 import type { Faq } from "@/data/types";
 import { purifierSizing } from "@/data/purifier-sizing";
 import { getProduct } from "@/lib/catalog";
@@ -116,6 +117,13 @@ export default function AirPurifierCalculatorPage() {
 
       <div className="mt-8">
         <PurifierCalculator purifiers={purifiers} />
+        <SuggestionForm
+          origin={siteOrigin() || "https://guidevale.com"}
+          subject="Calculator suggestion from guidevale.com"
+          redirectPath={`${PATH}/thanks`}
+          title="Missing something in the calculator? Tell us"
+          intro="We built this calculator for readers, and we would like it to answer your real question. Tell us what you hoped to find, and we will consider adding it."
+        />
       </div>
 
       <div className="mt-12 space-y-5 text-[1.05rem] leading-8">

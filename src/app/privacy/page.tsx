@@ -54,7 +54,7 @@ export default function PrivacyPage() {
           operating the site, not for building an advertising profile here.
         </p>
         <p>
-          If you use the contact form, your name, email address, and message
+          If you use the contact form or a suggestion box, your name, email address, and message
           are sent through Web3Forms, a form delivery service, to the
           Guidevale inbox. If you write to contact@guidevale.com directly, the
           message is forwarded by Cloudflare to the same inbox. We use your
