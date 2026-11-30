@@ -111,6 +111,10 @@ export default function AboutPage() {
           >
             contact@guidevale.com
           </a>
+          {" "}or use the{" "}
+          <Link href="/contact" className="font-medium text-signal-deep underline">
+            contact form
+          </Link>
           . When a page is corrected, its updated date changes with it.
         </p>
       </div>

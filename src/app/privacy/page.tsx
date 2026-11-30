@@ -53,7 +53,14 @@ export default function PrivacyPage() {
           include an IP address and the page requested. Those logs are for
           operating the site, not for building an advertising profile here.
         </p>
-        <p>Updated November 26, 2026.</p>
+        <p>
+          If you use the contact form, your name, email address, and message
+          are sent through Web3Forms, a form delivery service, to the
+          Guidevale inbox. If you write to contact@guidevale.com directly, the
+          message is forwarded by Cloudflare to the same inbox. We use your
+          address only to reply, and we do not add it to any list.
+        </p>
+        <p>Updated November 30, 2026.</p>
       </div>
     </div>
   );

@@ -56,6 +56,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/contact" className="hover:underline">
+                Contact
+              </Link>
+            </li>
+            <li>
               <Link href="/method" className="hover:underline">
                 How a product gets here
               </Link>
