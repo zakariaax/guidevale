@@ -2,6 +2,329 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "best-air-purifier-living-room",
+    title: "The best air purifier for a living room (300–400 sq ft)",
+    description:
+      "How to size an air purifier for a 300 to 400 square-foot living room, which models fit, and when one machine is not enough for an open plan.",
+    dek: "A living room is where the cooking, the pets, the open window, and the most hours happen. It needs a machine certified for the room, not one that promises the whole house.",
+    updated: "2026-11-30",
+    minutes: 7,
+    faqs: [
+      {
+        q: "What size air purifier do I need for a 350 square-foot living room?",
+        a: "Look for a certified room size of at least 350 square feet, or a smoke CADR of about 233 CFM or more. That is the two-thirds rule: CADR of at least two-thirds of the floor area. The Winix 5530, the Levoit Vital 200S, and the Coway Mighty are all in that class.",
+      },
+      {
+        q: "Can one air purifier clean an open-plan living room and kitchen?",
+        a: "Only if the combined floor area is within the machine's certified room. Measure the whole open space, not just the sofa end. If it adds up to 500 square feet or more, you need a larger machine or two units.",
+      },
+      {
+        q: "Where should it go in the living room?",
+        a: "On the floor, in the part of the room where people actually sit, with a foot or two of clear space around it. Keep it out of corners and away from behind furniture, so it is not pulling the same pocket of air.",
+      },
+      {
+        q: "Should I run it all day?",
+        a: "Yes, on a low or auto setting. Purifiers work by changing the room's air several times an hour. Switching one on only when the room smells means it is always catching up.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "The living room is the hardest room for a purifier. It is usually the biggest closed space, it opens onto the kitchen, the dog sleeps there, and someone opens a window. A machine sized for a bedroom will run flat out and still fall behind. A box that promises 1,500 square feet is quoting one air change an hour, which is a slow background refresh, not a room you can breathe easier in.",
+      },
+      { type: "h2", text: "Size it first" },
+      {
+        type: "p",
+        text: "Multiply the length by the width in feet. A 15 by 20 room is 300 square feet. An 18 by 22 room is about 400. If the living room is open to the kitchen or dining area with no wall between them, include that floor too. If the ceiling is higher than 8 feet, size up.",
+      },
+      {
+        type: "callout",
+        title: "The two-thirds rule",
+        text: "AHAM's rule of thumb is a smoke CADR of at least two-thirds of the room's area. A 300-square-foot room wants about 200 CFM of smoke CADR. A 400-square-foot room wants about 267.",
+      },
+      { type: "h2", text: "The three that fit a 300–400 square-foot room" },
+      {
+        type: "table",
+        caption: "Living-room purifiers on the Guidevale shelf",
+        headers: ["Model", "Certified room", "Smoke CADR", "What sets it apart"],
+        rows: [
+          ["Winix 5530", "392 sq ft", "253 CFM", "Wi-Fi app, auto mode, one yearly filter set"],
+          ["Levoit Vital 200S", "388 sq ft", "250 CFM (single figure)", "Sensor, pet mode, 50 W draw"],
+          ["Coway Mighty AP-1512HH", "361 sq ft", "233 CFM", "Sensor whose eco mode can stop the fan"],
+        ],
+      },
+      {
+        type: "p",
+        text: "All three clean nearly the same room. The choice comes down to how you want to live with the machine, not raw power.",
+      },
+      { type: "h2", text: "Pick by how the room is used" },
+      {
+        type: "ul",
+        items: [
+          "A room near 400 square feet, a household that likes an app, and one filter set a year: the [Winix 5530](/products/winix-5530).",
+          "A cat or dog on the sofa, and a lower power draw for a machine that runs all day: the [Levoit Vital 200S](/products/levoit-vital-200s).",
+          "People who will never touch the controls, and a room of 300 to 360 square feet: the [Coway Mighty](/products/coway-mighty-ap-1512hh). Its sensor speeds the fan up when someone cooks and can stop it when the air is clean.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530", "levoit-vital-200s", "coway-mighty-ap-1512hh"],
+        note: "Each one is certified for a room in the 360 to 390 square-foot range.",
+      },
+      { type: "h2", text: "When one machine is not enough" },
+      {
+        type: "p",
+        text: "If your living space is one open room well past 400 square feet, none of these three is the honest answer on its own. Two smaller machines at opposite ends of the space often beat one large one in the middle, because each one cleans the air near the people instead of one corner. The same is true when the kitchen is part of the room: one unit near the cooking and one near the sofa.",
+      },
+      { type: "h2", text: "Running cost matters more than price" },
+      {
+        type: "p",
+        text: "A living-room purifier should run most of the day, so filters and power are the real cost. The Winix uses one Filter Q set a year. The Coway needs a deodorizing filter about every six months and a HEPA filter about every year. Price a year of filters for each on the same day you compare the machines. Our filter notes: [Winix 5530 filters](/guides/winix-5530-filter-replacement) and [Coway Mighty filters](/guides/coway-mighty-filter-replacement).",
+      },
+      {
+        type: "p",
+        text: "Comparing two of these head to head? Read [Winix 5530 vs Coway Mighty](/compare/winix-5530-vs-coway-mighty). For a bedroom instead, read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom). The full sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+  },
+  {
+    slug: "winix-plasmawave-on-or-off",
+    title: "Winix PlasmaWave: should you leave it on or turn it off?",
+    description:
+      "What PlasmaWave does on the Winix 5530 and 5500-2, what Winix and California's air board say about ozone, and how to run the purifier with it off.",
+    dek: "PlasmaWave is Winix's ionizer stage. It is certified under California's ozone limit and it has its own off button. Whether to use it is a judgment call, and the purifier still cleans without it.",
+    updated: "2026-11-30",
+    minutes: 5,
+    faqs: [
+      {
+        q: "Does the Winix 5530 still work with PlasmaWave off?",
+        a: "Yes. The pre-filter, carbon, and True HEPA keep working with PlasmaWave off. Those mechanical stages are what the published CADR and room size describe.",
+      },
+      {
+        q: "Does PlasmaWave produce ozone?",
+        a: "Ionizer stages can produce small amounts of ozone as a by-product. Winix's PlasmaWave purifiers are certified by the California Air Resources Board, which caps ozone from indoor air cleaners at 0.050 parts per million, and Winix says its products stay below 0.01 ppm.",
+      },
+      {
+        q: "Does PlasmaWave stay off after I turn it off?",
+        a: "Check after a power cut or after unplugging the unit. Some owners report that their Winix switches PlasmaWave back on when it powers up. If you want it off, look at the indicator whenever the purifier restarts.",
+      },
+      {
+        q: "Should I turn PlasmaWave off around pets or a baby?",
+        a: "If you are unsure, turn it off. The purifier's particle and odor cleaning does not depend on it, and turning it off removes the one stage people worry about. People with asthma or other breathing conditions can ask their doctor.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Every Winix tower on the Guidevale shelf, the [Winix 5530](/products/winix-5530) and the older [Winix 5500-2](/products/winix-5500-2), has a button marked PlasmaWave. It is the question owners ask most after setup: what is it, is it safe, and does the purifier work without it?",
+      },
+      { type: "h2", text: "What PlasmaWave is" },
+      {
+        type: "p",
+        text: "PlasmaWave is Winix's name for an ionization stage that sits after the mechanical filters. It charges molecules in the air, and Winix says this helps break down some pollutants. It is an extra, layered on top of the pre-filter, carbon, and True HEPA that do the measured cleaning.",
+      },
+      { type: "h2", text: "What the ozone rules say" },
+      {
+        type: "p",
+        text: "The concern with any ionizer is ozone, a lung irritant. California's Air Resources Board limits indoor air cleaners to 0.050 parts per million of ozone and certifies models that pass. Winix's PlasmaWave purifiers are on that list, and Winix states its products stay below 0.01 ppm. The U.S. EPA still treats bipolar ionization as an emerging technology, which means the long-term evidence is thinner than for HEPA filtration.",
+      },
+      {
+        type: "callout",
+        title: "The part that is not in question",
+        text: "The CADR and room size on the box describe the mechanical filters. You do not need PlasmaWave on to get the cleaning the purifier is rated for.",
+      },
+      { type: "h2", text: "How to decide" },
+      {
+        type: "ul",
+        items: [
+          "Turn it off if anyone in the home has asthma or is sensitive to ozone, if there is a pet bird, or if you simply would rather not run an ionizer.",
+          "Leaving it on is reasonable if you are comfortable with a CARB-certified stage and want the extra odor help Winix describes.",
+          "Either way, check the button after the purifier loses power. Some owners report it comes back on.",
+        ],
+      },
+      { type: "h2", text: "If you want no ionizer at all" },
+      {
+        type: "p",
+        text: "Some people would rather own a machine that never had the stage. The [Levoit Core 300-P](/products/levoit-core-300-p) has no ionizer and suits a bedroom. For a living room, check the current manual of whichever model you open. The Coway Mighty, for example, includes a bipolar stage, and whether it can be disabled is worth confirming before you buy.",
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530", "levoit-core-300-p"],
+        note: "A Winix with a switchable PlasmaWave stage, and a Levoit with no ionizer at all.",
+      },
+      {
+        type: "p",
+        text: "Comparing the two Winix towers? Read [Winix 5530 vs Winix 5500-2](/compare/winix-5530-vs-winix-5500-2). Changing filters? Read [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement).",
+      },
+    ],
+  },
+  {
+    slug: "coway-mighty-filter-replacement",
+    title: "Coway Mighty filters: what to replace, and when",
+    description:
+      "The Coway Airmega Mighty AP-1512HH filter schedule: washable pre-filter, carbon deodorizing filter every 6 months, True HEPA every 12 months, and how to keep it running well.",
+    dek: "The Mighty runs on three layers with three different schedules. Knowing which is which saves you from replacing a filter early, or running one long after it stopped working.",
+    updated: "2026-11-30",
+    minutes: 5,
+    faqs: [
+      {
+        q: "How often do you change the Coway AP-1512HH filters?",
+        a: "Coway's schedule is to clean the pre-filter every 2 to 4 weeks, replace the carbon deodorizing filter about every 6 months, and replace the True HEPA filter about every 12 months. Heavy smoke, pets, or cooking can shorten both.",
+      },
+      {
+        q: "Can I wash the HEPA or carbon filter?",
+        a: "No. Only the pre-filter is washable. Water damages HEPA media and soaks the carbon, so both have to be replaced.",
+      },
+      {
+        q: "Do the AP-1512HH filters fit the Airmega 200M?",
+        a: "Yes. Coway sells one replacement set for both the Airmega Mighty AP-1512HH and the Airmega 200M.",
+      },
+      {
+        q: "What is in the Coway one-year filter set?",
+        a: "One True HEPA filter and two carbon deodorizing filters: enough for a year at Coway's 12-month and 6-month intervals. The washable pre-filter is not included, because it is permanent.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "The [Coway Airmega Mighty AP-1512HH](/products/coway-mighty-ap-1512hh) stacks a washable pre-filter, a carbon deodorizing filter, and a True HEPA filter, plus a bipolar ionizer stage. The carbon and the HEPA wear out at different speeds, which is why the Mighty asks for more attention than a one-cartridge purifier.",
+      },
+      { type: "h2", text: "The schedule" },
+      {
+        type: "table",
+        caption: "Coway AP-1512HH filter care, per Coway",
+        headers: ["Layer", "What it catches", "What to do", "How often"],
+        rows: [
+          ["Pre-filter", "Hair, fur, lint, large dust", "Vacuum or rinse, dry fully", "Every 2 to 4 weeks"],
+          ["Carbon deodorizing filter", "Cooking smells, pets, some gases", "Replace", "About every 6 months"],
+          ["True HEPA filter", "Fine dust, pollen, smoke particles", "Replace", "About every 12 months"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Coway sells a one-year set for the Mighty and the Airmega 200M: one True HEPA filter and two carbon filters. That matches the schedule exactly, so one set a year is the normal running cost.",
+      },
+      {
+        type: "callout",
+        title: "Odor is the carbon's job",
+        text: "The particle sensor and its colored light watch particles, not smells. If the room starts smelling stale while the light still shows good air, the carbon is likely spent even though the HEPA is fine.",
+      },
+      { type: "h2", text: "Changing the filters" },
+      {
+        type: "ul",
+        items: [
+          "Unplug the purifier and take off the front panel.",
+          "Pull out the pre-filter, then the carbon filter, then the HEPA filter behind it.",
+          "Fit the new HEPA first, with its front side facing out, then the new carbon filter over it.",
+          "Put the clean, dry pre-filter back and close the panel.",
+          "Reset the filter indicator with the button sequence described in your manual, so the timer starts again.",
+        ],
+      },
+      { type: "h2", text: "Keep the sensor honest" },
+      {
+        type: "p",
+        text: "The Mighty's auto and eco modes depend on its particle sensor. Dust on the sensor makes it misread the room, and the fan slows down when it should not. Each time you clean the pre-filter, vacuum the sensor opening too. The manual shows where it sits on your unit.",
+      },
+      { type: "h2", text: "Genuine or third-party filters?" },
+      {
+        type: "p",
+        text: "Third-party sets are cheaper, and some list shorter replacement intervals than Coway does. Fit matters most: a HEPA filter that does not seal lets air go around it instead of through it. If you try one, check that it seats as snugly as the original and that the indicator resets.",
+      },
+      {
+        type: "products",
+        slugs: ["coway-mighty-ap-1512hh"],
+        note: "Price a year of filters on the same day you price the machine.",
+      },
+      {
+        type: "p",
+        text: "Comparing running costs? Read [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement) and [Winix 5530 vs Coway Mighty](/compare/winix-5530-vs-coway-mighty).",
+      },
+    ],
+  },
+  {
+    slug: "winix-5530-filter-replacement",
+    title: "Winix 5530 filter replacement: which filter, how often, and what to clean",
+    description:
+      "The Winix 5530 uses Filter Q (1712-0123-00), the same set as the 5510 and 5520. When to replace it, how often to clean the pre-filter, and how to reset the light.",
+    dek: "One part number, one yearly change, and a pre-filter that wants a quick clean every two weeks. Get those three right and the 5530 keeps cleaning at its rated speed.",
+    updated: "2026-11-30",
+    minutes: 5,
+    faqs: [
+      {
+        q: "What filter does the Winix 5530 use?",
+        a: "Filter Q, part number 1712-0123-00. It is the same filter set as the Winix 5510 and 5520. The older Winix 5500-2 uses a different set, Filter H.",
+      },
+      {
+        q: "How often should I replace the Winix 5530 filter?",
+        a: "Winix's guidance is to replace the True HEPA and the AOC carbon filter about once every 12 months. Clean the washable pre-filter about every 14 days. Smoke, pets, or heavy cooking can shorten the yearly change.",
+      },
+      {
+        q: "Can I wash the Winix HEPA filter?",
+        a: "No. Only the pre-filter is meant to be cleaned. Water ruins HEPA media, so the HEPA has to be replaced.",
+      },
+      {
+        q: "Does Filter H fit the 5530?",
+        a: "No. Filter H is for the 5500-2 and is a different size. Buy filters by the model number printed on your unit.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "The [Winix 5530](/products/winix-5530) is a four-stage tower: a washable pre-filter, an AOC carbon filter, a True HEPA filter, and PlasmaWave. Only two of those are consumables, and Winix sells them together as Filter Q.",
+      },
+      { type: "h2", text: "The filter and the schedule" },
+      {
+        type: "table",
+        caption: "Winix 5530 filter care, per Winix",
+        headers: ["Layer", "Part", "What to do", "How often"],
+        rows: [
+          ["Pre-filter", "Built in", "Vacuum or brush clean", "About every 14 days"],
+          ["AOC carbon filter", "Filter Q (1712-0123-00)", "Replace", "About every 12 months"],
+          ["True HEPA filter", "Filter Q (1712-0123-00)", "Replace", "About every 12 months"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Filter Q fits the 5510, 5520, and 5530. Winix describes it as a complete one-year set and recommends changing the HEPA and carbon together about every 12 months. Some retailer listings describe the pack contents and carbon interval differently, so read what the set includes on the listing you open.",
+      },
+      {
+        type: "callout",
+        title: "The 5500-2 is different",
+        text: "The older Winix 5500-2 uses Filter H, not Filter Q, and the two are not the same size. If you own both towers, keep the part numbers on a note near the machines.",
+      },
+      { type: "h2", text: "Clean the pre-filter, save the HEPA" },
+      {
+        type: "p",
+        text: "The pre-filter is the cheapest way to make the expensive layers last. It catches hair, lint, and large dust before they reach the HEPA. Winix suggests vacuuming it or brushing it clean about every two weeks. Do it more often with pets. A matted pre-filter makes the fan work harder for the same airflow.",
+      },
+      { type: "h2", text: "Changing the filters" },
+      {
+        type: "ul",
+        items: [
+          "Unplug the purifier and open the front panel.",
+          "Remove the pre-filter, then take out the old carbon and HEPA filters.",
+          "Take the new filters out of their plastic bags. A filter left in its bag blocks the airflow.",
+          "Fit the new HEPA and carbon filters in the order shown in the manual, then put the pre-filter back.",
+          "Close the panel, plug in, and reset the filter light the way the manual describes. On Winix towers this is a long press of the reset button until the unit beeps.",
+        ],
+      },
+      { type: "h2", text: "When to change early" },
+      {
+        type: "p",
+        text: "The filter light runs on time, not on how dirty the filter is. Change early if the room starts to smell stale after cooking, if the airflow from the top feels weaker on the same fan speed, or after a smoke event like a wildfire week. Carbon in particular loads up quickly in smoky or smelly homes.",
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530"],
+        note: "Budget a Filter Q set each year when you buy the machine.",
+      },
+      {
+        type: "p",
+        text: "Wondering about the PlasmaWave button? Read [Winix PlasmaWave: on or off?](/guides/winix-plasmawave-on-or-off). Comparing running costs? Read [Coway Mighty filters](/guides/coway-mighty-filter-replacement).",
+      },
+    ],
+  },
+  {
     slug: "best-air-purifier-small-bedroom",
     title: "The best air purifier for a small bedroom (150–250 sq ft)",
     description:
