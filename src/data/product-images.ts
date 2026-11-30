@@ -27,6 +27,7 @@ export const guideImage: Record<string, string> = {
   "are-air-purifiers-safe-for-cats-and-birds": "levoit-core-300-p",
   "air-purifier-dog-hair-apartment": "winix-5530",
   "air-purifier-bedroom-with-cat": "levoit-core-300-p",
+  "how-to-choose-an-air-purifier": "winix-5530",
   "air-purifier-litter-box-smell": "winix-5530",
   "air-purifier-wildfire-smoke": "coway-mighty-ap-1512hh",
   "air-purifier-nursery": "levoit-core-300-p",

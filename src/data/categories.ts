@@ -6,10 +6,10 @@ export const categories: Category[] = [
     name: "Air",
     kicker: "Purifiers",
     plate: "purifier",
-    lede: "Three machines that keep showing up in real rooms, sized by the certified number rather than the one painted on the box.",
+    lede: "Eight purifiers that keep showing up in real rooms, from a nursery to an open plan, sized by the certified number rather than the one painted on the box.",
     body: [
       "An air purifier is a fan and a filter with a marketing department. The number that should decide the purchase is the AHAM suggested room size, built around several air changes an hour, not the much larger figure that assumes the air is turned over once.",
-      "Guidevale keeps three models on the shelf because they cover the actual decision: a large bedroom or modest living room with a sensor and an app, a medium room that can run itself, and a small bedroom that should stay quiet. A bigger open plan needs a bigger CADR than any of these, and we say so on the pages.",
+      "The shelf runs from a 140-square-foot nursery to a 635-square-foot open plan: small Levoits for bedrooms and offices, the Winix and Coway Mighty for medium rooms, and the Blueair 211i Max and Coway Airmega 400 for big ones. New to this? Start with [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       "Filters are the second price. A unit that looks friendly on day one and then asks for an expensive annual cartridge is a different purchase from the one in the cart. Each note below says what gets replaced.",
     ],
   },

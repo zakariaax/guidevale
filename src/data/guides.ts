@@ -2,6 +2,157 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "how-to-choose-an-air-purifier",
+    title: "How to choose an air purifier: room size, filters, noise, pets, and smoke",
+    description:
+      "A plain guide to choosing an air purifier: size it by the room, read CADR, understand HEPA, carbon and ionizers, plan for noise and filter costs, and match it to pets, allergies, smoke, or a nursery.",
+    dek: "Most purifier mistakes come from one number on the box. Size the machine by the room, check what it does besides filtering, and count the filters as part of the price. This page walks through each decision and points to the detailed guide for it.",
+    updated: "2026-11-30",
+    minutes: 10,
+    faqs: [
+      {
+        q: "What is the most important thing when choosing an air purifier?",
+        a: "The room size it is certified for, at about 4.8 air changes an hour. Measure the room's floor area, then choose a purifier rated for at least that much. The bigger coverage figure printed on many boxes assumes far fewer air changes an hour.",
+      },
+      {
+        q: "What does CADR mean?",
+        a: "Clean air delivery rate: how many cubic feet of cleaned air a purifier delivers per minute, measured separately for smoke, dust, and pollen. Higher is better. For wildfire smoke, the EPA suggests a smoke CADR of at least two-thirds of the room's floor area in square feet.",
+      },
+      {
+        q: "Do I need a HEPA filter?",
+        a: "For dust, pollen, pet dander, and smoke particles, yes. HEPA is the layer that catches fine particles. It does nothing for smells, which need an activated carbon layer.",
+      },
+      {
+        q: "Are ionizers in air purifiers safe?",
+        a: "Certified units meet California's ozone limit, and most homes run them without trouble. If you keep pet birds, or you are buying for a nursery, a filters-only purifier, or one whose ionizer you can switch off, is the cautious choice. Never use an ozone generator in an occupied room.",
+      },
+      {
+        q: "Should I run an air purifier all the time?",
+        a: "Yes, for the best results. A purifier works by changing the room's air several times an hour, so it should run all day on auto or a low speed, with sleep mode at night. Turning it on only when the air feels bad leaves it always catching up.",
+      },
+      {
+        q: "How often do air purifier filters need replacing?",
+        a: "It depends on the model and your air. Main filters on the purifiers we cover are rated at about 6 to 12 months. Smoke, pets, and running all day shorten that. Clean the pre-filter every week or two, and check the replacement price before you buy the machine.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "An air purifier is a fan pushing air through filters. The differences that matter are how much air it can clean, what the filters catch, what else the machine does to the air, how loud it is, and what it costs to keep running. Get those right for your room and almost any well-made purifier will do its job.",
+      },
+      { type: "h2", text: "1. Size it by the room, not the box" },
+      {
+        type: "p",
+        text: "Measure the floor and multiply length by width. A 12 by 14 bedroom is 168 square feet. Then look for the room size the purifier is certified for at about 4.8 air changes an hour, which is the figure AHAM uses. Many boxes also print a much larger number, often four or five times bigger, which assumes the air is cleaned only once an hour. That number is why so many purifiers end up too small for the room. The full method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+      {
+        type: "table",
+        caption: "The purifiers on our shelf, by the room they are rated for",
+        headers: ["Room size", "Typical room", "Purifier"],
+        rows: [
+          ["Up to about 140 sq ft", "Nursery, small office", "Levoit Core 200S"],
+          ["Up to about 220 sq ft", "Most bedrooms", "Levoit Core 300-P"],
+          ["About 360 sq ft", "Large bedroom, medium living room", "Coway Mighty, Winix 5500-2"],
+          ["About 390 sq ft", "Large bedroom, living room", "Winix 5530, Levoit Vital 200S"],
+          ["About 550 sq ft", "Large living room", "Coway Airmega 400"],
+          ["About 635 sq ft", "Open kitchen and living area", "Blueair Blue Pure 211i Max"],
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are between two sizes, go up. A bigger purifier on a low speed is quieter than a small one running flat out. For specific rooms, read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom) and [The best air purifier for a living room](/guides/best-air-purifier-living-room).",
+      },
+      { type: "h2", text: "2. Read the CADR" },
+      {
+        type: "p",
+        text: "CADR, the clean air delivery rate, tells you how much cleaned air the machine delivers per minute, measured separately for smoke, dust, and pollen. Smoke is the hardest test, because the particles are smallest. Two purifiers for the same room can differ a lot here, and the higher one keeps up better on bad days. For wildfire smoke, the EPA's rule is a smoke CADR of at least two-thirds of the room's floor area. See [Air purifier for wildfire smoke](/guides/air-purifier-wildfire-smoke).",
+      },
+      { type: "h2", text: "3. Know what each filter does" },
+      {
+        type: "table",
+        caption: "The three filter layers, and what they are for",
+        headers: ["Layer", "Catches", "Good for"],
+        rows: [
+          ["Pre-filter", "Hair, fur, and large dust", "Protecting the main filter; clean it every week or two"],
+          ["HEPA", "Fine particles", "Dust, pollen, dander, smoke particles"],
+          ["Activated carbon", "Odor gases", "Cooking, pets, litter boxes, smoke smell"],
+        ],
+      },
+      {
+        type: "p",
+        text: "HEPA does nothing for smells, and carbon does nothing for dust. If odor is your main problem, look for a real carbon layer, ideally pellets rather than a coated sheet. Our example is [Air purifier for litter box smell](/guides/air-purifier-litter-box-smell).",
+      },
+      { type: "h2", text: "4. Check what else it does to the air" },
+      {
+        type: "p",
+        text: "Some purifiers add an ionizer or a similar charging stage on top of the filters. Certified units meet California's ozone limit, and most homes run them without trouble. Pet birds and babies are the cases where we prefer filters only. Never buy an ozone generator for a room people or pets are in.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Filters only: the [Levoit Core 200S](/products/levoit-core-200s), [Levoit Core 300-P](/products/levoit-core-300-p), and [Coway Airmega 400](/products/coway-airmega-400).",
+          "Ionizer you can switch off: the [Winix 5530](/products/winix-5530) and [Winix 5500-2](/products/winix-5500-2). Read [Winix PlasmaWave: on or off?](/guides/winix-plasmawave-on-or-off).",
+          "A charging stage built in: the [Coway Mighty](/products/coway-mighty-ap-1512hh) has a bipolar ionizer, and the [Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max) has an electrostatic stage that cannot be turned off.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The details are in [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds).",
+      },
+      { type: "h2", text: "5. Plan for noise" },
+      {
+        type: "p",
+        text: "Look at the lowest published noise level, the one you will hear at night, and remember the purifier only stays that quiet if it is sized for the room. Small Levoits list 24 to 27 dB in sleep mode, about as loud as a soft whisper. Read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise).",
+      },
+      { type: "h2", text: "6. Count the filters as part of the price" },
+      {
+        type: "p",
+        text: "The purchase price is only the start. Main filters on our shelf are rated at about 6 to 12 months, and some machines take two at once. Smoke and pets shorten that. Check the replacement filter's price on the same day you buy the purifier, and buy the filter that names your exact model. Our filter guides cover the [Winix 5530](/guides/winix-5530-filter-replacement) and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
+      },
+      { type: "h2", text: "7. Smart features: useful or not" },
+      {
+        type: "p",
+        text: "A particle sensor with an auto mode is the most useful extra: the purifier speeds up when you cook or when pollen comes in, then quiets down. An app adds schedules and remote control. Plain buttons are fine if you will run it all day anyway. The [Levoit Core 300 vs 300S vs 300-P](/guides/levoit-core-300-models) guide shows how one model family splits along exactly this line.",
+      },
+      { type: "h2", text: "8. Match it to your situation" },
+      {
+        type: "ul",
+        items: [
+          "A cat in the bedroom: [Air purifier for a bedroom with a cat](/guides/air-purifier-bedroom-with-cat).",
+          "A dog in a small apartment: [Air purifier for dog hair and dander](/guides/air-purifier-dog-hair-apartment).",
+          "Litter box smell: [why carbon matters more than HEPA](/guides/air-purifier-litter-box-smell).",
+          "Wildfire smoke: [sizing for bad-air days](/guides/air-purifier-wildfire-smoke).",
+          "A baby's room: [Air purifier for a nursery](/guides/air-purifier-nursery).",
+          "Pet birds or ionizer worries: [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds)",
+        ],
+      },
+      { type: "h2", text: "9. Narrow it to two, then compare" },
+      {
+        type: "ul",
+        items: [
+          "Small rooms: [Levoit Core 200S vs Core 300-P](/compare/levoit-core-200s-vs-core-300-p).",
+          "Bedrooms: [Levoit Core 300-P vs Winix 5530](/compare/levoit-core-300-p-vs-winix-5530) and [Levoit Core 300-P vs Coway Mighty](/compare/levoit-core-300-p-vs-coway-mighty).",
+          "Medium rooms: [Winix 5530 vs Coway Mighty](/compare/winix-5530-vs-coway-mighty) and [Winix 5530 vs Winix 5500-2](/compare/winix-5530-vs-winix-5500-2).",
+          "Big rooms: [Blueair 211i Max vs Coway Airmega 400](/compare/blueair-211i-max-vs-coway-airmega-400).",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "winix-5530", "blueair-blue-pure-211i-max"],
+        note: "One purifier for a bedroom, one for a living room, and one for an open plan.",
+      },
+      {
+        type: "callout",
+        title: "Where to put it, and how to run it",
+        text: "Put the purifier on the floor with about a foot of clear space around the intake, away from curtains and behind no furniture. Close the door to the room you are cleaning. Run it all day on auto or a low speed, and use sleep mode at night.",
+      },
+      {
+        type: "p",
+        text: "A purifier helps with allergies and smoke, but it does not replace medical advice. If someone at home has asthma or a heart or lung condition, ask their doctor what will help most.",
+      },
+    ],
+  },
+  {
     slug: "air-purifier-nursery",
     title: "Air purifier for a nursery: small, quiet, and filters only",
     description:
@@ -1304,6 +1455,10 @@ export const guides: Guide[] = [
         type: "callout",
         title: "A purifier is not a medical device",
         text: "These machines reduce particles in a room. They do not treat asthma, and they do not make a smoky apartment safe to ignore. If breathing is a medical problem, that problem belongs to a clinician. The machine belongs in the right-sized room.",
+      },
+      {
+        type: "p",
+        text: "Sizing is the first decision. For filters, noise, ionizers, pets, and smoke, start with [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
   },
