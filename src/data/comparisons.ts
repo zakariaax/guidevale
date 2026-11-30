@@ -2,6 +2,193 @@ import type { Comparison } from "@/data/types";
 
 export const comparisons: Comparison[] = [
   {
+    slug: "blueair-211i-max-vs-coway-airmega-400",
+    title: "Blueair Blue Pure 211i Max vs Coway Airmega 400: which big-room purifier?",
+    description:
+      "Blueair 211i Max or Coway Airmega 400 for a large living room or open plan? Room size, CADR, noise, power, filters, app, and the ionizer question side by side.",
+    dek: "Both are built for the rooms small purifiers can't handle. The Blueair moves more air for less power and has an app. The Coway cleans with filters only and has twice the filter area.",
+    updated: "2026-11-30",
+    minutes: 6,
+    products: ["blueair-blue-pure-211i-max", "coway-airmega-400"],
+    pickIf: [
+      [
+        "The room is about 550 to 650 square feet, or an open kitchen and living area",
+        "You want the most cleaning per watt, and a low running noise",
+        "You want an app, schedules, and Alexa or Google Home",
+        "You prefer one filter to change, not two",
+        "No pet birds live in the room",
+      ],
+      [
+        "The room is about 450 to 550 square feet",
+        "You want filters only, with no ionizer or charging stage",
+        "You keep pet birds, or the purifier is going near a nursery",
+        "You are happy with buttons and an auto mode, without an app",
+        "You have floor space for a heavier square tower",
+      ],
+    ],
+    bottomLine:
+      "For the biggest rooms and the most air per watt, the Blueair 211i Max is the stronger machine, with an app and one filter to change. If you want a filters-only purifier, especially around pet birds or a baby, the Coway Airmega 400 is the safer pick and still covers a large living room. Size by the room first: around 600 square feet points to the Blueair, around 500 to either.",
+    table: [
+      ["Rated room at 4.8 air changes/hour", "635 sq ft", "About 550 sq ft (1,560 at 2 per hour)"],
+      ["CADR", "410 CFM for smoke, dust, and pollen", "About 350 CFM (older Coway sheet: 328 smoke and dust)"],
+      ["Published noise", "23–53 dB", "22–52 dB"],
+      ["Power at most", "46 W", "66 W"],
+      ["Filters", "One particle + carbon cylinder, about 6–9 months; washable fabric pre-filter", "Two washable pre-filters and two Max2 (carbon + True HEPA), about 6–12 months"],
+      ["Ionizer or charging stage", "Electrostatic charging, cannot be switched off; CARB certified", "None listed"],
+      ["Smart features", "Sensor, auto and night modes, Blueair app, Alexa, Google Home", "Sensor, auto, sleep and eco modes; no Wi-Fi (the 400S adds the app)"],
+      ["Shape and weight", "Round, about 22.7 × 14.4 × 14.4 in, 16.2 lb", "Square tower, about 14.8 × 14.8 × 22.8 in, about 25 lb"],
+      ["Guidevale tier", "Step-up", "Splurge"],
+    ],
+    blocks: [
+      { type: "h2", text: "Start with the room size" },
+      {
+        type: "p",
+        text: "Both makers print larger coverage numbers on the box, at fewer air changes an hour. At the 4.8 air changes we use across Guidevale, the [Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max) covers about 635 square feet and the [Coway Airmega 400](/products/coway-airmega-400) about 550. An open kitchen and living room of 20 by 30 feet is 600 square feet, which is Blueair territory. A large living room of 20 by 25 feet is 500, and either one fits.",
+      },
+      {
+        type: "p",
+        text: "If your room is under about 400 square feet, neither is the right buy. The [Winix 5530](/products/winix-5530) or the [Coway Mighty](/products/coway-mighty-ap-1512hh) covers it for less money and less floor space. The method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+      { type: "h2", text: "Air moved, noise, and power" },
+      {
+        type: "p",
+        text: "On paper the Blueair moves more air, with a CADR of 410 against about 350 for the Coway, and it does it on 46 watts against 66. Both publish a similar noise range, from about 22 or 23 dB on the lowest setting to about 52 or 53 dB on high. In practice the machine with more headroom can run a speed lower for the same cleaning, which is quieter in the room.",
+      },
+      { type: "h2", text: "The ionizer question" },
+      {
+        type: "p",
+        text: "This is the clearest difference. Blueair's HEPASilent design charges particles electrostatically before the filter catches them, and it cannot be turned off. Blueair says the unit is CARB certified and meets Intertek's zero-ozone standard. The Coway cleans with pre-filters and Max2 filters only. For most homes either is fine. For pet birds or a nursery, filters only is the cautious choice, and our reasoning is in [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds).",
+      },
+      {
+        type: "callout",
+        title: "Smoke season",
+        text: "Both are strong picks for wildfire smoke in a large room. By the EPA's rule of a smoke CADR at least two-thirds of the floor area, the Blueair covers about 615 square feet and the Coway about 490. See [Air purifier for wildfire smoke](/guides/air-purifier-wildfire-smoke).",
+      },
+      { type: "h2", text: "Filters and running costs" },
+      {
+        type: "p",
+        text: "The Blueair takes one cylinder filter that Blueair rates at 6 to 9 months, plus a fabric sleeve you can wash. The Coway takes two Max2 filters, one per side, rated at 6 to 12 months. More filter area lets the Coway last longer between changes, but you buy two at a time. Prices move, so compare today's filter listings for both before you decide.",
+      },
+      {
+        type: "products",
+        slugs: ["blueair-blue-pure-211i-max", "coway-airmega-400"],
+        note: "The two big-room purifiers on our shelf.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Which is better for a large living room, Blueair 211i Max or Coway Airmega 400?",
+        a: "For a room around 600 square feet, the Blueair 211i Max, which is rated for about 635 square feet at 4.8 air changes an hour. For a room around 500 square feet, either works, and the Coway Airmega 400 is the filters-only option.",
+      },
+      {
+        q: "Does the Coway Airmega 400 have an ionizer like the Blueair?",
+        a: "No ionizer is listed for the Airmega 400. It cleans with washable pre-filters and Max2 filters of activated carbon and True HEPA. The Blueair 211i Max has an electrostatic charging stage that cannot be switched off.",
+      },
+      {
+        q: "Which one is quieter?",
+        a: "Their published ranges are almost the same: about 22 to 52 dB for the Coway and 23 to 53 dB for the Blueair. The quieter one in your home will be the one with more capacity for your room, because it can run on a lower speed.",
+      },
+      {
+        q: "Which uses less electricity?",
+        a: "The Blueair lists 46 watts at most and the Coway 66 watts at most. Both draw much less on their lower settings, where they spend most of the day.",
+      },
+    ],
+    sources:
+      "Room ratings, CADR, noise, power, dimensions, and filter life are Blueair's and Coway's published figures, as summarized on each Guidevale product note. Guidevale did not test either unit.",
+    guide: "air-purifier-room-size",
+  },
+  {
+    slug: "levoit-core-200s-vs-core-300-p",
+    title: "Levoit Core 200S vs Core 300-P: which small purifier?",
+    description:
+      "Levoit Core 200S or Core 300-P for a small bedroom, nursery, or office? Room size, CADR, noise, app, night light, and size side by side, with the room where each one fits.",
+    dek: "Two small Levoit cylinders that look alike and get confused. The Core 200S is smaller and smarter, with an app and a night light. The Core 300-P cleans about 60 percent more air and is quieter on its lowest setting.",
+    updated: "2026-11-30",
+    minutes: 5,
+    products: ["levoit-core-200s", "levoit-core-300-p"],
+    pickIf: [
+      [
+        "The room is about 100 to 150 square feet: a nursery, small office, or box bedroom",
+        "You want app schedules, voice control, or a built-in night light",
+        "It has to fit on a shelf or dresser",
+        "You want the lowest power draw",
+      ],
+      [
+        "The room is about 150 to 220 square feet: most bedrooms",
+        "You want the quietest sleep mode of the two",
+        "You prefer plain buttons and no account to set up",
+        "You bought it for allergies and want more cleaning headroom",
+      ],
+    ],
+    bottomLine:
+      "Measure the room. Under about 150 square feet, the Core 200S is the right size, and its app and night light make it the nursery and office pick. From about 150 square feet up, which is most bedrooms, the Core 300-P is the better buy: it cleans more air and has the quieter sleep mode. If you are unsure, the Core 300-P has more headroom.",
+    table: [
+      ["Rated room at 4.8 air changes/hour", "140 sq ft", "About 222 sq ft"],
+      ["CADR", "90 CFM (Levoit, Core 200S-P)", "143 smoke · 153 dust · 167 pollen CFM"],
+      ["Published noise", "27–48 dB", "24–54.5 dB"],
+      ["Power", "37 W", "56 W"],
+      ["Smart features", "VeSync app, schedules, Alexa and Google Assistant", "None. Manual speeds, timer, display off"],
+      ["Night light", "Yes", "No"],
+      ["Air-quality sensor", "No", "No"],
+      ["Ionizer stage", "None", "None"],
+      ["Size and weight", "About 8.1 × 8.1 × 12.6 in, 6.6 lb", "About 8.7 × 8.7 × 14.2 in, 7.9 lb"],
+      ["Guidevale tier", "Everyday", "Everyday"],
+    ],
+    blocks: [
+      { type: "h2", text: "The room decides" },
+      {
+        type: "p",
+        text: "The [Levoit Core 200S](/products/levoit-core-200s) is rated for 140 square feet. The [Levoit Core 300-P](/products/levoit-core-300-p) is rated for about 222. A 10 by 12 nursery or office is 120 square feet, a 200S room. A 12 by 15 bedroom is 180 square feet, a 300-P room. A small purifier in a room too big for it has to run on high to keep up, and that is the setting most people turn down at night.",
+      },
+      { type: "h2", text: "Cleaning power" },
+      {
+        type: "p",
+        text: "Levoit lists a CADR of 90 for the current Core 200S-P. The Core 300-P's manual lists 143 for smoke, 153 for dust, and 167 for pollen. That is roughly 60 percent more cleaned air from the 300-P, which matters most for allergies, smoke, or a pet in the room.",
+      },
+      { type: "h2", text: "Smart features against simplicity" },
+      {
+        type: "p",
+        text: "The Core 200S connects to Levoit's VeSync app, so you can set schedules, use the timer from your phone, and control it by voice. It also has a night light, which is why parents look at it for a nursery. The Core 300-P has none of that: manual speeds, a timer, a sleep mode, and a display you can turn off. Neither has an air-quality sensor, so neither adjusts itself.",
+      },
+      { type: "h2", text: "Noise at night" },
+      {
+        type: "p",
+        text: "Levoit publishes 24 dB for the Core 300-P's sleep mode and 27 dB for the Core 200S. Both are quiet, but in a bedroom of normal size the 300-P has the edge, because it can stay on sleep mode and still keep up. Our longer note is [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise).",
+      },
+      {
+        type: "callout",
+        title: "Buying for a nursery",
+        text: "Both clean with filters only and have no ionizer, which is the cautious choice for a baby's room. Pick by size, then read [Air purifier for a nursery](/guides/air-purifier-nursery) for where to place it.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-200s", "levoit-core-300-p"],
+        note: "The two small Levoits, side by side.",
+      },
+    ],
+    faqs: [
+      {
+        q: "Is the Levoit Core 200S or Core 300-P better for a bedroom?",
+        a: "For most bedrooms, which are 150 to 220 square feet, the Core 300-P. It is rated for about 222 square feet and has the quieter sleep mode. The Core 200S suits smaller rooms of up to about 140 square feet.",
+      },
+      {
+        q: "Does the Levoit Core 300-P have an app?",
+        a: "No. The Core 300-P has manual speeds, a timer, a sleep mode, and a display you can turn off. Levoit's smart version of that size is the Core 300S. The Core 200S has the app at the smaller size.",
+      },
+      {
+        q: "Do the Core 200S and Core 300-P use the same filter?",
+        a: "No. Each uses its own replacement filter. Buy the one that names your exact model on the listing.",
+      },
+      {
+        q: "Which one is better for a nursery?",
+        a: "In a small nursery of up to about 140 square feet, the Core 200S, because of its size, night light, and app schedules. In a larger nursery, the Core 300-P. Both are filters only, with no ionizer.",
+      },
+    ],
+    sources:
+      "Room ratings, CADR, noise, power, dimensions, and features are Levoit's published figures for the Core 200S-P and the Core 300-P user manual, as summarized on each Guidevale product note. Guidevale did not test either unit.",
+    guide: "air-purifier-room-size",
+  },
+  {
     slug: "winix-5530-vs-winix-5500-2",
     title: "Winix 5530 vs Winix 5500-2: what actually changed?",
     description:
