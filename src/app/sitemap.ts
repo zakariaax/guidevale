@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     dated("/method", "2026-11-22"),
     dated("/disclosure", "2026-11-22"),
     dated("/privacy", "2026-11-30"),
+    dated("/tools/air-purifier-size-calculator", "2026-11-30"),
     ...categories.map((category) => dated(`/categories/${category.slug}`, "2026-11-22")),
     ...products.map((product) => dated(`/products/${product.slug}`, product.updated)),
     ...guides.map((guide) => dated(`/guides/${guide.slug}`, guide.updated)),

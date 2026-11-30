@@ -60,7 +60,7 @@ export const guides: Guide[] = [
       },
       {
         type: "p",
-        text: "If you are between two sizes, go up. A bigger purifier on a low speed is quieter than a small one running flat out. For specific rooms, read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom) and [The best air purifier for a living room](/guides/best-air-purifier-living-room).",
+        text: "Want the math done for you? Use the [air purifier size calculator](/tools/air-purifier-size-calculator). If you are between two sizes, go up. A bigger purifier on a low speed is quieter than a small one running flat out. For specific rooms, read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom) and [The best air purifier for a living room](/guides/best-air-purifier-living-room).",
       },
       { type: "h2", text: "2. Read the CADR" },
       {
@@ -295,7 +295,7 @@ export const guides: Guide[] = [
       },
       {
         type: "p",
-        text: "The figures are the makers' published CADRs. Where a maker gives one CADR rather than a smoke figure, we used that number and marked it. For heavy smoke, pick a model whose figure is comfortably above your room size.",
+        text: "To size your own room, including ceiling height, use the [air purifier size calculator](/tools/air-purifier-size-calculator). The figures are the makers' published CADRs. Where a maker gives one CADR rather than a smoke figure, we used that number and marked it. For heavy smoke, pick a model whose figure is comfortably above your room size.",
       },
       { type: "h2", text: "Set up a cleaner-air room" },
       {
@@ -1458,7 +1458,7 @@ export const guides: Guide[] = [
       },
       {
         type: "p",
-        text: "Sizing is the first decision. For filters, noise, ionizers, pets, and smoke, start with [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
+        text: "To do the math for your own room, use the [air purifier size calculator](/tools/air-purifier-size-calculator). Sizing is the first decision. For filters, noise, ionizers, pets, and smoke, start with [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
   },
