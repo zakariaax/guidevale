@@ -1,0 +1,73 @@
+name: IndexNow ping
+
+# After each push to main, Cloudflare Builds deploys the site. This job waits for
+# that deploy, then tells IndexNow (Bing, Yandex, Seznam, Naver and others) which
+# pages changed recently, using the dates in the live sitemap.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Submit sitemap URLs updated in the last N days (use a large number to resubmit everything)"
+        required: false
+        default: "2"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: true
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      SITE: https://guidevale.com
+      INDEXNOW_KEY: a1f9f048953a1b3db3e853ecdc6dc41e
+      DAYS: ${{ github.event.inputs.days || '2' }}
+    steps:
+      - name: Wait for the Cloudflare deploy
+        if: github.event_name == 'push'
+        run: sleep 240
+
+      - name: Submit recently updated URLs
+        run: |
+          node --input-type=module <<'EOF'
+          const { SITE, INDEXNOW_KEY: key, DAYS } = process.env;
+          const keyLocation = `${SITE}/${key}.txt`;
+
+          const keyRes = await fetch(keyLocation);
+          const keyText = (await keyRes.text()).trim();
+          if (!keyRes.ok || keyText !== key) {
+            console.log(`Key file not live yet (${keyRes.status}); skipping this run.`);
+            process.exit(0);
+          }
+
+          const xml = await (await fetch(`${SITE}/sitemap.xml`)).text();
+          const cutoff = new Date(Date.now() - Number(DAYS) * 86400000).toISOString().slice(0, 10);
+          const urls = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+            .map(([, block]) => ({
+              loc: block.match(/<loc>([^<]+)<\/loc>/)?.[1]?.trim(),
+              lastmod: block.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1]?.slice(0, 10) ?? "",
+            }))
+            .filter((u) => u.loc && u.lastmod >= cutoff)
+            .map((u) => u.loc);
+
+          if (urls.length === 0) {
+            console.log(`No sitemap URLs updated since ${cutoff}.`);
+            process.exit(0);
+          }
+
+          const res = await fetch("https://api.indexnow.org/indexnow", {
+            method: "POST",
+            headers: { "Content-Type": "application/json; charset=utf-8" },
+            body: JSON.stringify({ host: new URL(SITE).host, key, keyLocation, urlList: urls }),
+          });
+          console.log(`IndexNow responded ${res.status} for ${urls.length} URLs:`);
+          for (const u of urls) console.log(`  ${u}`);
+          if (res.status >= 400) process.exit(1);
+          EOF
