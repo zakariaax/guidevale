@@ -12,6 +12,7 @@ export const homeProducts: Product[] = [
     plate: "speaker",
     updated: "2026-11-22",
     searchQuery: "Echo Dot 5th generation",
+    asin: "B09B8V1LZ3",
     verdict: "The small speaker that still leads the category. Buy it for timers and a voice in the kitchen, not for music you care about.",
     dek: "A compact Alexa speaker. Useful on a counter. The wrong object if the point was listening.",
     why: [
@@ -66,6 +67,7 @@ export const homeProducts: Product[] = [
     plate: "speaker",
     updated: "2026-11-22",
     searchQuery: "Blink Outdoor 4 security camera",
+    asin: "B0DHLQT3CG",
     verdict: "A simple battery camera for a yard. The plan, not the camera, decides whether it is cheap.",
     dek: "Weatherproof, battery-powered, with person detection and a wider view than the Outdoor before it. Read the current Blink plan before you buy a second one.",
     why: [
@@ -120,6 +122,7 @@ export const homeProducts: Product[] = [
     plate: "speaker",
     updated: "2026-11-22",
     searchQuery: "eufy Video Doorbell E340",
+    asin: "B0CD7NT4Y9",
     verdict: "The dual-camera doorbell people have been buying. Power and where the video lives matter more than the second lens.",
     dek: "A doorbell sold with two views, one for the person and one toward the package. Confirm power and storage on the kit before you drill.",
     why: [

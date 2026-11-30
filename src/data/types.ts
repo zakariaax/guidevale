@@ -25,6 +25,8 @@ export type Product = {
   verdict: string;
   dek: string;
   searchQuery: string;
+  /** Amazon product code for a direct link. Without it, the button opens an Amazon search. */
+  asin?: string;
   updated: string;
   plate: PlateId;
   why: string[];

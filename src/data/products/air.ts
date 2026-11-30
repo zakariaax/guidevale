@@ -12,6 +12,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-22",
     searchQuery: "Winix 5530 air purifier",
+    asin: "B0GVLNG9DZ",
     verdict: "The large-room purifier people keep buying, if you size it by 392 square feet and not by the billboard number.",
     dek: "A white 2026 refresh of Winix's long-running 5500-2 line: True HEPA, carbon, a washable pre-filter, and a PlasmaWave stage you can switch off.",
     why: [
@@ -68,6 +69,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-22",
     searchQuery: "Coway Airmega AP-1512HH Mighty air purifier",
+    asin: "B01728NLRG",
     verdict: "The square purifier that runs itself, for a medium room where you want the fan to notice the air.",
     dek: "A particle sensor, an auto mode, and an eco mode that can stop the fan. Sized for about 361 square feet at a real air-change rate.",
     why: [
@@ -124,6 +126,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-22",
     searchQuery: "Levoit Core 300-P air purifier",
+    asin: "B07VVK39F7",
     verdict: "The small-bedroom purifier. Quiet enough to sleep beside, and honest only if you ignore the thousand-square-foot line.",
     dek: "A compact cylinder rated for 222 square feet at 4.8 air changes an hour, with a 24 dB sleep mode and no air-quality sensor.",
     why: [
@@ -240,6 +243,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-29",
     searchQuery: "Levoit Vital 200S-P air purifier",
+    asin: "B0BGPF71Q6",
     verdict: "The step up from the Core 300-P: a sensor, an app, and a pet mode, for a bedroom or living room up to about 388 square feet.",
     dek: "A slim rectangular purifier rated for 388 square feet at 4.8 air changes an hour, drawing 50 watts, with a U-shaped intake meant to catch pet fur.",
     why: [
@@ -300,6 +304,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-30",
     searchQuery: "Blueair Blue Pure 211i Max air purifier",
+    asin: "B0BN2MGV5H",
     verdict: "The big-room purifier that stays quiet: 410 CFM for a living room or open plan around 600 square feet, with one filter to change.",
     dek: "A round purifier with a washable fabric pre-filter, rated by Blueair for 635 square feet at 4.8 air changes an hour, drawing 46 watts at most.",
     why: [
@@ -365,6 +370,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-30",
     searchQuery: "Coway Airmega 400 air purifier",
+    asin: "B01C9RIACG",
     verdict: "The large-room Coway, built to run all day in an open plan, with double filters and a five-year warranty.",
     dek: "A square tower that pulls air in from both sides through two sets of filters, rated by Coway for 1,560 square feet at two air changes an hour, or roughly 550 at the usual 4.8.",
     why: [
@@ -430,6 +436,7 @@ export const airProducts: Product[] = [
     plate: "purifier",
     updated: "2026-11-30",
     searchQuery: "Levoit Core 200S-P smart air purifier",
+    asin: "B08FJ678YK",
     verdict: "The little Levoit for a nursery, a home office, or a small bedroom around 140 square feet, with an app and a night light.",
     dek: "A small cylinder about the size of a large vase, rated by Levoit for 140 square feet at 4.8 air changes an hour, drawing 37 watts.",
     why: [

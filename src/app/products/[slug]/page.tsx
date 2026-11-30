@@ -119,7 +119,7 @@ export default async function ProductPage({ params }: Props) {
           <p className="mt-3 max-w-xl text-muted-foreground">{product.dek}</p>
           <Byline className="mt-3" />
           <div className="mt-6">
-            <AmazonButton query={product.searchQuery} />
+            <AmazonButton query={product.searchQuery} asin={product.asin} />
           </div>
           {versus.map((comparison) => {
             const other = getProduct(

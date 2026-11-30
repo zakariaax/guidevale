@@ -12,6 +12,7 @@ export const kitchenProducts: Product[] = [
     plate: "skillet",
     updated: "2026-11-22",
     searchQuery: "Ninja Air Fryer Pro 4-in-1 5 quart",
+    asin: "B0CSZ7WBYW",
     verdict: "A 5-quart basket for people who actually cook on weeknights. The counter space is the real price.",
     dek: "Air fry, roast, reheat, and dehydrate in one basket. Enough for two to four. Not a second oven.",
     why: [
@@ -66,6 +67,7 @@ export const kitchenProducts: Product[] = [
     plate: "skillet",
     updated: "2026-11-22",
     searchQuery: "Lodge 12 inch pre-seasoned cast iron skillet",
+    asin: "B00NHQ33GM",
     verdict: "The pan you buy once. Heavy, already seasoned, and indifferent to ovens, camps, and scratched spoons.",
     dek: "A 12-inch pre-seasoned skillet. The maintenance is a dry towel and a thin coat of oil, forever.",
     why: [
@@ -120,6 +122,7 @@ export const kitchenProducts: Product[] = [
     plate: "skillet",
     updated: "2026-11-22",
     searchQuery: "KitchenAid Artisan 5 quart tilt-head stand mixer",
+    asin: "B01H424IU4",
     verdict: "The mixer people still own twenty years later, if they bake. A trophy on a quiet counter is an expensive trophy.",
     dek: "A 5-quart tilt-head. The head lifts out of the way. Very stiff dough can make a tilt-head walk.",
     why: [

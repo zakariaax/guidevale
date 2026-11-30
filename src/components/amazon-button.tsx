@@ -1,14 +1,16 @@
 import { Button } from "@/components/ui/button";
-import { amazonSearchUrl } from "@/lib/site";
+import { amazonProductUrl } from "@/lib/site";
 
 export function AmazonButton({
   query,
+  asin,
   label = "See today's price on Amazon",
 }: {
   query: string;
+  asin?: string;
   label?: string;
 }) {
-  const { href } = amazonSearchUrl(query);
+  const { href } = amazonProductUrl({ searchQuery: query, asin });
   return (
     <div className="flex flex-col items-start gap-2">
       <Button

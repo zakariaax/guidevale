@@ -37,6 +37,17 @@ export function amazonSearchUrl(query: string) {
   return { href: url.toString(), placeholder };
 }
 
+/** A direct product link when the ASIN is known, otherwise a search. Both carry the tag. */
+export function amazonProductUrl(product: { searchQuery: string; asin?: string }) {
+  if (!product.asin || !/^[A-Z0-9]{10}$/.test(product.asin)) {
+    return amazonSearchUrl(product.searchQuery);
+  }
+  const { tag, placeholder } = associateState();
+  const url = new URL(`https://www.amazon.com/dp/${product.asin}`);
+  url.searchParams.set("tag", tag);
+  return { href: url.toString(), placeholder };
+}
+
 export function formatDeskDate(iso: string) {
   return new Intl.DateTimeFormat("en-US", {
     month: "long",

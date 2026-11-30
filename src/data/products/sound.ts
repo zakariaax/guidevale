@@ -12,6 +12,7 @@ export const soundProducts: Product[] = [
     plate: "headphones",
     updated: "2026-11-22",
     searchQuery: "Beats Studio Pro wireless headphones",
+    asin: "B0CMZQNDR4",
     verdict: "The travel pair. Long battery, USB-C, noise canceling, and a simpler pitch than the flagships.",
     dek: "Over-ear wireless headphones with active noise canceling and a published battery up to 40 hours. Lossless is a wired USB-C conversation, not a Bluetooth miracle.",
     why: [
@@ -66,11 +67,12 @@ export const soundProducts: Product[] = [
     plate: "headphones",
     updated: "2026-11-22",
     searchQuery: "Bose QuietComfort Headphones 2nd Gen",
+    asin: "B0GXW9C8QC",
     verdict: "The pair you buy when the question is how they feel at hour five, not how they graph.",
     dek: "Bose's comfort-first noise canceling, in the current QuietComfort generation. Confirm you are looking at the 2nd-gen over-ear and not a similarly named sibling.",
     why: [
       "Bose has spent years being the headphone people forget they are wearing. That is the product. The QuietComfort line is plush, the clamp is the thing frequent flyers recommend to each other, and the noise canceling is tuned for cabins and offices rather than for a bass demonstration.",
-      "Names collide. QuietComfort, QuietComfort Ultra, and QuietComfort Headphones (2nd Gen) are different listings with different prices and, some years, different batteries. The search button opens the family. The model title on the listing is the only one that counts. In late 2026 retail coverage, the 2nd-gen over-ear is the one sitting in the serious-discount conversation next to the Beats.",
+      "Names collide. QuietComfort, QuietComfort Ultra, and QuietComfort Headphones (2nd Gen) are different listings with different prices and, some years, different batteries. The button opens the 2nd-gen over-ear listing in black; other colors are on the same page. If you land somewhere else, the model title on the listing is the only one that counts. In late 2026 retail coverage, the 2nd-gen over-ear is the one sitting in the serious-discount conversation next to the Beats.",
       "The sound is polite next to a Beats or a Sony that has been EQ'd for fun. That is a compliment if you listen to podcasts and land in cities. It is a miss if you wanted theater in a train. You can decide that in a return window more honestly than from a reviewer's adjectives, including ours.",
       "The rest of the rung: [Studio Pro](/products/beats-studio-pro) if you want simpler and cheaper to own, [WH-1000XM6](/products/sony-wh-1000xm6) if headphones are your office. The fit note is [Headphones you'll still want](/guides/headphones-you-keep).",
     ],
@@ -120,6 +122,7 @@ export const soundProducts: Product[] = [
     plate: "headphones",
     updated: "2026-11-22",
     searchQuery: "Sony WH-1000XM6 headphones",
+    asin: "B0F3PQHWTZ",
     verdict: "The flagship the others get compared with. Buy it if headphones are how you work. Price last year's model before you do.",
     dek: "The current WH-1000X over-ear. The line is famous for noise canceling, an app with a real EQ, and people who wear them more hours than they planned.",
     why: [

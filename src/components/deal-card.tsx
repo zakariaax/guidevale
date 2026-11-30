@@ -2,7 +2,7 @@ import Link from "next/link";
 import { cn } from "cn";
 import { ProductImage } from "@/components/product-image";
 import type { Product, Tier } from "@/data/types";
-import { amazonSearchUrl } from "@/lib/site";
+import { amazonProductUrl } from "@/lib/site";
 
 export const tierLabel: Record<Tier, string> = {
   everyday: "Everyday pick",
@@ -23,7 +23,7 @@ export function DealCard({
   product: Product;
   categoryName: string;
 }) {
-  const { href } = amazonSearchUrl(product.searchQuery);
+  const { href } = amazonProductUrl(product);
 
   return (
     <li

@@ -67,6 +67,7 @@ export const careProducts: Product[] = [
     plate: "care",
     updated: "2026-11-22",
     searchQuery: "CHI Original 1 inch ceramic hairstyling iron",
+    asin: "B0059W40W8",
     verdict: "The salon iron that has been in bags for years. It runs hot. Heat protectant is part of the purchase.",
     dek: "A 1-inch ceramic flat iron for a polished, straight pass. The wrong tool for hair that is already breaking.",
     why: [
@@ -121,6 +122,7 @@ export const careProducts: Product[] = [
     plate: "care",
     updated: "2026-11-22",
     searchQuery: "Waterpik Aquarius water flosser",
+    asin: "B00HFQQ0VU",
     verdict: "The countertop water flosser you will use at night, because it doesn't need to be charged and it doesn't hide in a drawer.",
     dek: "A reservoir and a handle on a cradle. It takes counter space. A cordless model is easier to store and easier to forget.",
     why: [

@@ -12,6 +12,7 @@ export const floorProducts: Product[] = [
     plate: "vacuum",
     updated: "2026-11-22",
     searchQuery: "eufy Omni C28 robot vacuum and mop",
+    asin: "B0FWK41WF2",
     verdict: "The robot vacuum and mop that smaller homes have actually been buying, with the obstacle tradeoff written in plain language.",
     dek: "A narrow robot with a dock that washes the mop in hot water and dries it with hot air. No camera, which is both the privacy point and the reason you still pick up socks.",
     why: [
@@ -67,6 +68,7 @@ export const floorProducts: Product[] = [
     plate: "vacuum",
     updated: "2026-11-22",
     searchQuery: "Shark Navigator Lift-Away upright vacuum",
+    asin: "B004Q4DRJW",
     verdict: "The upright you still want when the robot can't do stairs, a hose, or a car.",
     dek: "A bagless upright whose canister lifts off the base. That one idea is why the family has stayed in people's closets.",
     why: [
@@ -121,6 +123,7 @@ export const floorProducts: Product[] = [
     plate: "vacuum",
     updated: "2026-11-22",
     searchQuery: "Bissell Little Green portable carpet cleaner",
+    asin: "B0016HF5GK",
     verdict: "The portable extractor people buy for pet accidents, car seats, and stairs. It is not a vacuum.",
     dek: "A small tank, a hose, and a scrub brush for spots. Hair and grit are still a vacuum's job.",
     why: [
