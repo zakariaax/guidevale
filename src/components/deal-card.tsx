@@ -66,6 +66,8 @@ export function DealCard({
             <span className="text-sm font-medium text-signal-deep">Read the note →</span>
             <a
               href={href}
+              data-product={product.name}
+              data-placement="card"
               rel="sponsored noopener noreferrer"
               target="_blank"
               className="relative z-10 ml-auto inline-flex h-9 items-center gap-1 rounded-full bg-signal px-3.5 text-sm font-semibold text-white transition hover:bg-signal-deep focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:outline-none"

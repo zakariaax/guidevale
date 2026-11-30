@@ -4,10 +4,13 @@ import { amazonProductUrl } from "@/lib/site";
 export function AmazonButton({
   query,
   asin,
+  product,
   label = "See today's price on Amazon",
 }: {
   query: string;
   asin?: string;
+  /** Product name, sent with the click event in Google Analytics. */
+  product?: string;
   label?: string;
 }) {
   const { href } = amazonProductUrl({ searchQuery: query, asin });
@@ -18,6 +21,8 @@ export function AmazonButton({
         render={
           <a
             href={href}
+            data-product={product}
+            data-placement="button"
             rel="sponsored noopener noreferrer"
             target="_blank"
           />

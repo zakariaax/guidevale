@@ -165,7 +165,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="flex flex-col gap-3 px-4 pb-5 lg:px-5">
-            <AmazonButton query={hero.searchQuery} asin={hero.asin} />
+            <AmazonButton query={hero.searchQuery} asin={hero.asin} product={hero.name} />
             <Link
               href={`/products/${hero.slug}`}
               className="text-sm font-medium text-signal-deep hover:underline"

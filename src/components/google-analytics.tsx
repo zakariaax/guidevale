@@ -18,6 +18,17 @@ export function GoogleAnalytics() {
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', '${MEASUREMENT_ID}');
+          document.addEventListener('click', function (e) {
+            var t = e.target;
+            var a = t && t.closest ? t.closest('a[href*="amazon.com"]') : null;
+            if (!a) return;
+            gtag('event', 'amazon_click', {
+              product_name: a.getAttribute('data-product') || '',
+              placement: a.getAttribute('data-placement') || 'text',
+              link_url: a.href,
+              transport_type: 'beacon'
+            });
+          }, true);
         `}
       </Script>
     </>

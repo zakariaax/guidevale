@@ -126,7 +126,7 @@ export default async function ComparisonPage({ params }: Props) {
               </div>
             </div>
             <div className="mt-auto pt-5">
-              <AmazonButton query={product.searchQuery} asin={product.asin} />
+              <AmazonButton query={product.searchQuery} asin={product.asin} product={product.name} />
             </div>
           </section>
         ))}
