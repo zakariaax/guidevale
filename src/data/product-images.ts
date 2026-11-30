@@ -24,6 +24,9 @@ export const productImageSubjects: Record<string, string> = {
 export const guideImage: Record<string, string> = {
   "read-a-discount": "guide-read-a-discount",
   "air-purifier-room-size": "coway-mighty-ap-1512hh",
+  "are-air-purifiers-safe-for-cats-and-birds": "levoit-core-300-p",
+  "air-purifier-dog-hair-apartment": "winix-5530",
+  "air-purifier-bedroom-with-cat": "levoit-core-300-p",
   "levoit-core-300-p-noise": "levoit-core-300-p",
   "best-air-purifier-living-room": "winix-5530",
   "winix-plasmawave-on-or-off": "winix-5530",

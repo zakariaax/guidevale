@@ -2,6 +2,262 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "are-air-purifiers-safe-for-cats-and-birds",
+    title: "Are air purifiers safe for cats and birds?",
+    description:
+      "Which air purifiers are safe around cats, dogs, and pet birds: why HEPA filtration is fine, why ionizers and ozone generators are the concern, and what to check on Winix, Coway, and Levoit models.",
+    dek: "A purifier that only pushes air through filters adds nothing to the room. The risk comes from the extras: ozone generators, ionizers, and similar stages. Birds are the most sensitive pets of all.",
+    updated: "2026-11-30",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Is a HEPA air purifier safe for cats?",
+        a: "A purifier that cleans only with a pre-filter, carbon, and HEPA filter releases nothing into the room, so it is safe to run around cats. Keep the cord out of reach of chewers and keep the cat from sleeping on the air outlet.",
+      },
+      {
+        q: "Are ionizers bad for birds?",
+        a: "Bird-care experts advise against running an ionizer around pet birds, because ionizers and ozone-producing cleaners can irritate their very sensitive airways. If your purifier has an ionizer stage, turn it off, or choose a model without one.",
+      },
+      {
+        q: "Is the Winix PlasmaWave safe for pets?",
+        a: "Winix's PlasmaWave purifiers are certified under California's ozone limit. For a home with birds, turn PlasmaWave off. The pre-filter, carbon, and True HEPA keep cleaning without it.",
+      },
+      {
+        q: "Can an air purifier help my bird's dust and dander?",
+        a: "Yes. Birds, especially cockatiels and cockatoos, shed fine feather dust, and a HEPA filter catches it. Run a mechanical-only machine or one with the ionizer switched off, and keep it a few feet from the cage so the bird is not in a strong draft.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Pet owners buy purifiers for the dander, the fur, and the smell, then wonder whether the machine itself is safe for the animals. The short answer depends on what the purifier does besides filtering.",
+      },
+      { type: "h2", text: "Filters are safe. Emissions are the question." },
+      {
+        type: "p",
+        text: "A pre-filter, a carbon filter, and a HEPA filter only take things out of the air. Nothing is added to the room, so they are the safe core of any purifier. The concern is with technologies that put something into the air to clean it: ozone generators, ionizers, and similar \"active\" stages.",
+      },
+      {
+        type: "table",
+        caption: "What to look for in a pet home",
+        headers: ["Technology", "What it does", "Around pets"],
+        rows: [
+          ["Pre-filter, carbon, HEPA", "Traps particles and odors", "Safe. This is what you want."],
+          ["Ionizer, PlasmaWave, bipolar stage", "Charges particles in the air", "Turn it off with birds. Optional with cats and dogs."],
+          ["Ozone generator", "Makes ozone on purpose", "Do not use in an occupied home."],
+        ],
+      },
+      { type: "h2", text: "Why birds are a special case" },
+      {
+        type: "p",
+        text: "Birds have far more sensitive respiratory systems than mammals and take in more air for their body weight. Bird-care experts consistently advise avoiding ozone-type purifiers and switching off any ionizer feature. The same households should also keep birds well away from the kitchen: fumes from overheated non-stick pans are a known danger to pet birds, and no purifier fixes that.",
+      },
+      {
+        type: "callout",
+        title: "Check the California list",
+        text: "California's Air Resources Board publishes a list of certified air cleaners that meet its ozone limit of 0.050 parts per million. It is a minimum standard for people. For birds, choose a machine with no ionizer, or turn the ionizer off.",
+      },
+      { type: "h2", text: "How the purifiers on our shelf compare" },
+      {
+        type: "ul",
+        items: [
+          "[Levoit Core 300-P](/products/levoit-core-300-p): no ionizer stage. A mechanical-only choice for a bedroom or a bird room up to about 220 square feet.",
+          "[Winix 5530](/products/winix-5530) and [Winix 5500-2](/products/winix-5500-2): PlasmaWave can be switched off, and the filters keep working. Check it after a power cut. Our longer note is [Winix PlasmaWave: on or off?](/guides/winix-plasmawave-on-or-off).",
+          "[Coway Mighty](/products/coway-mighty-ap-1512hh): includes a bipolar ionizer stage. Confirm in the current manual whether it can be disabled before you put it near a bird.",
+          "[Levoit Vital 200S](/products/levoit-vital-200s): built for pet hair, with a pet mode. Check the listing for any ionizer before buying it for a bird room.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "winix-5530"],
+        note: "One with no ionizer at all, and one whose ionizer switches off.",
+      },
+      { type: "h2", text: "Everyday safety with cats and dogs" },
+      {
+        type: "ul",
+        items: [
+          "Keep the power cord out of reach of chewing puppies and kittens, or run it through a cord cover.",
+          "Cats love the warm air outlet on top. A cat sleeping on it blocks the airflow, so place the purifier where it cannot become a bed.",
+          "Clean the pre-filter more often than the manual says. Fur clogs it first.",
+          "Keep the purifier on the floor and stable, so it cannot be knocked over during zoomies.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Shopping for a pet home? Read [Air purifier for a bedroom with a cat](/guides/air-purifier-bedroom-with-cat) and [Air purifier for dog hair in a small apartment](/guides/air-purifier-dog-hair-apartment). If a pet has breathing problems, ask your vet before adding any device to the room.",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-dog-hair-apartment",
+    title: "Air purifier for dog hair and dander in a small apartment",
+    description:
+      "What an air purifier can and cannot do about dog hair, dander, and smell in a small apartment, how to size one, and which models fit.",
+    dek: "A purifier catches dander and the fine fur floating in the air. The hair on the floor and the sofa is a vacuum's job. In a small apartment you need both, sized for the space you actually live in.",
+    updated: "2026-11-30",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Does an air purifier get rid of dog hair?",
+        a: "Partly. Its pre-filter catches loose fur floating in the air, and the HEPA filter catches dander, the tiny skin flakes that carry most dog allergen. Hair that has already landed on floors and furniture needs a vacuum.",
+      },
+      {
+        q: "Will an air purifier help with dog allergies?",
+        a: "It can lower the amount of dog allergen in the air. In one 2022 home study, HEPA air cleaning cut airborne dog allergen by a median of about 89 percent. The EPA notes that results on symptoms vary, so pair it with cleaning and a dog-free bedroom if allergies are strong.",
+      },
+      {
+        q: "Does an air purifier remove dog smell?",
+        a: "Odors are gases, so the carbon filter does that work, not the HEPA. A purifier with a real carbon layer helps with everyday dog smell. It will not fix a smell coming from a dirty bed or carpet, so wash those too.",
+      },
+      {
+        q: "How often should I clean the pre-filter with a dog?",
+        a: "Check it weekly and clean it whenever you see a layer of fur, especially in shedding season. A blocked pre-filter cuts airflow and makes the fan work harder.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Dogs leave three things in an apartment: hair, dander, and smell. They travel differently, so they need different tools. Knowing which is which keeps you from expecting a purifier to do a vacuum's job, or the other way round.",
+      },
+      {
+        type: "table",
+        caption: "What carries the problem, and what removes it",
+        headers: ["Problem", "What it is", "What removes it"],
+        rows: [
+          ["Hair", "Heavy strands that fall within seconds", "Vacuum. A purifier's pre-filter catches only what floats."],
+          ["Dander", "Tiny skin flakes that stay in the air", "HEPA filter, plus regular cleaning"],
+          ["Smell", "Gases from skin, breath, and bedding", "Carbon filter, plus washing the bed"],
+        ],
+      },
+      { type: "h2", text: "What a purifier does well" },
+      {
+        type: "p",
+        text: "Dander is light and stays airborne, which is exactly what a HEPA filter is built for. In a 2022 study of homes with pets, HEPA air cleaning reduced airborne dog allergen by a median of about 89 percent. That will not empty the apartment of allergen, because dander also settles into fabric, but it lowers what you breathe.",
+      },
+      { type: "h2", text: "Size it for the whole open space" },
+      {
+        type: "p",
+        text: "In a studio or a one-bedroom with an open living area, measure the whole space the dog uses, not one corner. A 15 by 20 studio is 300 square feet and needs a machine certified for at least that much. If the bedroom door stays closed at night, the bedroom is a second, separate room.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Studio or open living area of 250 to 390 square feet: the [Levoit Vital 200S](/products/levoit-vital-200s), which has a U-shaped intake aimed at pet fur, a pet mode, and a particle sensor.",
+          "Larger open space near 400 square feet: the [Winix 5530](/products/winix-5530), certified for 392 square feet with a carbon layer for smell.",
+          "A separate bedroom where the dog does not sleep: the [Levoit Core 300-P](/products/levoit-core-300-p), sized for about 220 square feet.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-vital-200s", "winix-5530"],
+        note: "Sized for a studio or an open living area with a dog.",
+      },
+      { type: "h2", text: "Hair is a floor problem" },
+      {
+        type: "p",
+        text: "Most dog hair falls to the floor within seconds and gathers in corners and on rugs. Daily, a robot vacuum like the [eufy Omni C28](/products/eufy-omni-c28) keeps up between deeper cleans. Weekly, an upright like the [Shark Navigator Lift-Away](/products/shark-navigator-lift-away) pulls hair out of carpet and the sofa. For muddy paws and accidents on fabric, a spot cleaner like the [Bissell Little Green](/products/bissell-little-green) is the tool.",
+      },
+      {
+        type: "products",
+        slugs: ["eufy-omni-c28", "shark-navigator-lift-away", "bissell-little-green"],
+        note: "The other half of a pet-hair plan.",
+      },
+      { type: "h2", text: "A routine that works in a small space" },
+      {
+        type: "ul",
+        items: [
+          "Run the purifier all day on auto or a low speed. Air cleaning works by changing the room's air several times an hour.",
+          "Check the pre-filter weekly and clean it whenever fur builds up.",
+          "Wash the dog's bed and any throw on the sofa every week or two. That is where smell and dander collect.",
+          "Brush the dog outside or on the balcony during shedding season.",
+          "Keep the bedroom a dog-free zone if anyone has allergies.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Worried about the purifier itself around pets? Read [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds). For a larger living room, read [The best air purifier for a living room](/guides/best-air-purifier-living-room).",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-bedroom-with-cat",
+    title: "Air purifier for a bedroom with a cat: what helps and what doesn't",
+    description:
+      "How an air purifier helps with cat allergen in a bedroom, why the cat's hair is not the real problem, how to size one, and the habits that matter as much as the machine.",
+    dek: "Cat allergy comes from a tiny protein on skin flakes and dried saliva, not from the hair itself. It floats for hours and settles into bedding. A purifier sized for the bedroom lowers what you breathe at night, and a few habits do the rest.",
+    updated: "2026-11-30",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Do air purifiers help with cat allergies?",
+        a: "They can lower the amount of cat allergen in the air. Studies of homes with cats have found HEPA air cleaners reduce airborne cat allergen, including a 2022 study that measured a median drop of about 77 percent. The EPA notes symptom relief varies, so combine the purifier with a cat-free bedroom and regular washing of bedding.",
+      },
+      {
+        q: "What size air purifier do I need for a bedroom with a cat?",
+        a: "Match the certified room size to the bedroom's floor area. A bedroom up to about 220 square feet fits the Levoit Core 300-P. A larger bedroom, or one where the cat sleeps on the bed, is better served by the Levoit Vital 200S, rated for 388 square feet.",
+      },
+      {
+        q: "Should my cat sleep in the bedroom if I am allergic?",
+        a: "Keeping the cat out of the bedroom is one of the most effective steps you can take, because the bedroom is where you spend about a third of your day. A purifier helps most when it is not fighting a fresh supply of allergen on the pillow.",
+      },
+      {
+        q: "Where should the purifier go in the bedroom?",
+        a: "On the floor a few feet from the bed, with a foot of clear space around the intake. Keep it out of the cat's favorite sleeping spot, because a cat lying on the outlet blocks the airflow.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Most people blame the hair. The real trigger is Fel d 1, a protein from the cat's skin glands and saliva that ends up on tiny skin flakes. It is the main allergen in most people with cat allergy. Those flakes are light enough to float for hours and stick to fabric, which is why a bedroom with a cat can bother you even when the cat is in another room.",
+      },
+      { type: "h2", text: "What a purifier can do" },
+      {
+        type: "p",
+        text: "A HEPA filter is built to catch particles of exactly this size. Home studies have shown portable HEPA air cleaners cut airborne cat allergen. A 2022 study measured a median reduction of about 77 percent. What a purifier cannot do is clean the allergen already stuck to the duvet, the curtains, and the carpet. That part is washing and vacuuming.",
+      },
+      {
+        type: "callout",
+        title: "The bedroom rule",
+        text: "If anyone in the bed is allergic, the most effective single change is keeping the cat out of the bedroom. Then the purifier only has to clear what drifts in, not a fresh supply on the pillow every night.",
+      },
+      { type: "h2", text: "Sizing for the bedroom" },
+      {
+        type: "table",
+        caption: "Which purifier fits which bedroom",
+        headers: ["Bedroom", "Example", "Fits"],
+        rows: [
+          ["Up to about 220 sq ft", "12 by 14 feet", "Levoit Core 300-P"],
+          ["220 to 390 sq ft, or the cat sleeps there", "A large primary bedroom", "Levoit Vital 200S"],
+          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) is the quiet, simple pick for a normal bedroom, with a 24 dB sleep mode and no ionizer. The [Levoit Vital 200S](/products/levoit-vital-200s) adds more room capacity, a pet mode, and a U-shaped intake meant for fur. For a bedroom you also use as a workspace, the [Winix 5530](/products/winix-5530) covers about 392 square feet.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "levoit-vital-200s"],
+        note: "A small-bedroom pick and a step up for a cat who shares the room.",
+      },
+      { type: "h2", text: "Habits that matter as much as the machine" },
+      {
+        type: "ul",
+        items: [
+          "Run the purifier all day with the bedroom door closed, then on sleep mode at night.",
+          "Wash pillowcases, sheets, and the duvet cover weekly in hot water. Allergen collects in bedding.",
+          "Vacuum the bedroom floor and any rug weekly, ideally with a vacuum that has a sealed system or HEPA filter.",
+          "Clean the purifier's pre-filter every week or two. Cat fur clogs it quickly.",
+          "Give the cat a washable bed elsewhere in the home, so it has its own place to sleep.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Worried about noise at night? Read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise). Wondering whether purifiers are safe for the cat itself? Read [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds). Severe allergy or asthma is a question for your doctor, not just a purifier.",
+      },
+    ],
+  },
+  {
     slug: "best-air-purifier-living-room",
     title: "The best air purifier for a living room (300–400 sq ft)",
     description:
