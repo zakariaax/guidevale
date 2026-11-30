@@ -44,7 +44,7 @@ export const soundProducts: Product[] = [
     faqs: [
       {
         q: "Are these the headphones to buy on a deep discount?",
-        a: "They are the pair that justifies a real cut, because the everyday job is travel and focus, not a spec war. A fake list price with a giant percent is not the same thing. Open Amazon, look at today's number, and decide if you would pay it with the badge turned off. How to read that page is [its own guide](/guides/read-a-discount).",
+        a: "They are the pair that justifies a real cut, because the everyday job is travel and focus, not a spec war. A fake list price with a giant percent is not the same thing. Open Amazon, look at today's number, and decide if you would pay it with the badge turned off. How to read that page has its own guide on Guidevale: how to read an Amazon discount.",
       },
       {
         q: "Do they work with Android?",
@@ -139,7 +139,7 @@ export const soundProducts: Product[] = [
       "Clamp force has been your problem on every flagship. Comfort is not a spec Sony wins by default. Try Bose on your own head.",
     ],
     watchouts: [
-      "Flagship prices are sticky until they aren't. A percent off a number Sony barely sells at is not a deal. [Read the discount](/guides/read-a-discount) before you let an orange badge decide.",
+      "Flagship prices are sticky until they aren't. A percent off a number Sony barely sells at is not a deal. Read our guide to Amazon discounts before you let an orange badge decide.",
       "Cases get crushed in bags. The hinges are the failure people actually hit, usually by stuffing the cans in sideways.",
       "Refurbished flagships are fine when the seller is the manufacturer or Amazon Renewed with a return window you will use. A random third party with a stock photo is how you buy someone else's problem.",
     ],

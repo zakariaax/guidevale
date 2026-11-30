@@ -103,7 +103,7 @@ export const careProducts: Product[] = [
       },
       {
         q: "How is this a deal product?",
-        a: "It is a product people keep, and it is a product whose price moves. The deal is a real CHI original at a number you would pay on a boring Tuesday. A huge percent off a list price you have never seen in a store is not information. [Read the discount](/guides/read-a-discount).",
+        a: "It is a product people keep, and it is a product whose price moves. The deal is a real CHI original at a number you would pay on a boring Tuesday. A huge percent off a list price you have never seen in a store is not information. Our guide to reading an Amazon discount covers the rest.",
       },
     ],
     related: ["suri-toothbrush", "waterpik-aquarius"],

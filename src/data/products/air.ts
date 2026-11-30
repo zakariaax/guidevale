@@ -53,7 +53,7 @@ export const airProducts: Product[] = [
         a: "Only if the apartment is small and the doors are open enough for air to reach the intake. A certified 392 square feet is the planning number. Hallways and closed bedrooms need their own air changes, which one tower in the living room will not provide.",
       },
     ],
-    related: ["winix-5500-2", "coway-mighty-ap-1512hh", "levoit-core-300-p"],
+    related: ["winix-5500-2", "coway-mighty-ap-1512hh", "blueair-blue-pure-211i-max"],
     sources:
       "CADR, room size, power, and dimensions are Winix's published figures for the 5530, including AHAM Verifide ratings repeated in retailer spec sheets and the user manual. Sales rank is from public bestseller roundups current as of November 22, 2026. Guidevale did not test this unit in a lab.",
   },
@@ -109,7 +109,7 @@ export const airProducts: Product[] = [
         a: "It means the particle sensor is happy. Sensors miss gases and many odors. A green light in a room that smells like last night's fish is a particle reading, not a verdict on the carbon.",
       },
     ],
-    related: ["winix-5530", "levoit-core-300-p"],
+    related: ["winix-5530", "levoit-core-300-p", "coway-airmega-400"],
     sources:
       "Room size, CADR, noise, power, and dimensions are Coway's published ratings for the AP-1512HH as compiled by comparison desks from the manufacturer. Filter intervals are the maker's guidance and should be checked against the manual in the box. Guidevale did not test this unit.",
   },
@@ -165,7 +165,7 @@ export const airProducts: Product[] = [
         a: "In a small closed bedroom, run it on a higher speed and keep windows shut. The carbon stage is limited. Smoke that fills a whole apartment is a bigger CADR conversation, and a single Core 300-P in the living room will not clean the back room.",
       },
     ],
-    related: ["levoit-vital-200s", "coway-mighty-ap-1512hh", "winix-5530"],
+    related: ["levoit-vital-200s", "levoit-core-200s", "winix-5530"],
     sources:
       "CADR, power, noise, room size, and dimensions are taken from Levoit's Core 300-P user manual and from the maker's published air-change figures. Guidevale did not test this unit.",
   },
@@ -288,5 +288,195 @@ export const airProducts: Product[] = [
     related: ["levoit-core-300-p", "winix-5530", "coway-mighty-ap-1512hh"],
     sources:
       "Rated room, CADR, power, noise, and dimensions are Levoit's published specifications for the Vital 200S-P. Filter construction is from the maker's description and independent reviews. Guidevale did not test this unit.",
+  },
+  {
+    slug: "blueair-blue-pure-211i-max",
+    name: "Blueair Blue Pure 211i Max",
+    brand: "Blueair",
+    category: "air",
+    tier: "step-up",
+    spotlight: false,
+    hero: false,
+    plate: "purifier",
+    updated: "2026-11-30",
+    searchQuery: "Blueair Blue Pure 211i Max air purifier",
+    verdict: "The big-room purifier that stays quiet: 410 CFM for a living room or open plan around 600 square feet, with one filter to change.",
+    dek: "A round purifier with a washable fabric pre-filter, rated by Blueair for 635 square feet at 4.8 air changes an hour, drawing 46 watts at most.",
+    why: [
+      "The 211i Max is for the room the small purifiers can't handle. Blueair lists a CADR of 410 CFM for smoke, dust, and pollen, and rates it for 635 square feet at 4.8 air changes an hour. That is well over the [Winix 5530](/products/winix-5530) and the [Coway Mighty](/products/coway-mighty-ap-1512hh), both rated for a room under 400 square feet.",
+      "It does that without much noise or power. Blueair publishes 23 dB on low and 53 dB on high, and a maximum draw of 46 watts. Air comes in through the fabric sleeve around the base, which you can vacuum or wash, and leaves through the top.",
+      "Inside is one cylinder filter with a particle layer and an activated carbon layer. Blueair says it lasts 6 to 9 months. There is a sensor, an auto mode, a night mode, and the Blueair app over Wi-Fi, which also works with Alexa and Google Home.",
+      "One thing to know: Blueair's HEPASilent design charges particles electrostatically before the filter catches them, and there is no switch to turn that off. Blueair says the unit is CARB certified and tested by Intertek to its zero-ozone standard. If you keep pet birds, read [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds) before you pick it.",
+    ],
+    bestFor: [
+      "A living room, open kitchen and lounge, or large primary bedroom around 400 to 650 square feet",
+      "People who want big-room capacity at a low noise level",
+      "Wildfire-smoke season in a large room you spend the day in",
+    ],
+    skipIf: [
+      "The room is a normal bedroom under 250 square feet. A smaller, cheaper unit does the job.",
+      "You keep pet birds and want a filters-only machine with no charging stage.",
+      "You want a strong odor filter for a litter box. The carbon layer is thin compared with dedicated odor purifiers.",
+    ],
+    watchouts: [
+      "Blueair also prints coverage up to about 1,500 to 3,000 square feet. Those figures are for fewer air changes. Plan by the 635.",
+      "The charging stage cannot be switched off. Blueair states the unit meets California's ozone limit and Intertek's zero-ozone standard.",
+      "Guidevale has not tested this unit. CADR, room size, noise, power, size, and filter life are Blueair's published figures.",
+    ],
+    specs: [
+      { label: "Rated room", value: "635 sq ft at 4.8 air changes/hour" },
+      { label: "CADR", value: "Smoke 410 · dust 410 · pollen 410 CFM" },
+      { label: "Noise", value: "23–53 dB" },
+      { label: "Power", value: "46 W at most" },
+      { label: "Filter", value: "Particle + carbon cylinder, about 6–9 months; washable fabric pre-filter" },
+      { label: "Controls", value: "Sensor, auto and night modes, Blueair app, Alexa and Google Home" },
+      { label: "Size", value: "22.7 × 14.4 × 14.4 in, 16.2 lb" },
+    ],
+    faqs: [
+      {
+        q: "Does the Blueair 211i Max have an ionizer?",
+        a: "Blueair describes its HEPASilent technology as electrostatic plus mechanical filtration, which charges particles before the filter catches them, and that stage cannot be turned off. Blueair says the unit is CARB certified and meets Intertek's zero-ozone standard of under 5 parts per billion.",
+      },
+      {
+        q: "What size room is the Blueair 211i Max for?",
+        a: "Blueair rates it for 635 square feet at 4.8 air changes an hour, which is the number to plan by. The larger figures on the box assume fewer air changes per hour.",
+      },
+      {
+        q: "How often do you change the filter?",
+        a: "Blueair says every 6 to 9 months, depending on use and air quality. The fabric pre-filter around the base can be vacuumed or washed between changes.",
+      },
+      {
+        q: "Does it need the app?",
+        a: "No. It runs from the button on top, with auto mode using the built-in sensor. The app adds remote control, schedules, filter tracking, and air-quality history.",
+      },
+    ],
+    related: ["coway-airmega-400", "winix-5530", "levoit-vital-200s"],
+    sources:
+      "CADR, room size, noise, power, size, weight, and filter life are Blueair's published specifications. The note on the electrostatic stage comes from Blueair's own description and independent reviews. Guidevale did not test this unit.",
+  },
+  {
+    slug: "coway-airmega-400",
+    name: "Coway Airmega 400",
+    brand: "Coway",
+    category: "air",
+    tier: "flagship",
+    spotlight: false,
+    hero: false,
+    plate: "purifier",
+    updated: "2026-11-30",
+    searchQuery: "Coway Airmega 400 air purifier",
+    verdict: "The large-room Coway, built to run all day in an open plan, with double filters and a five-year warranty.",
+    dek: "A square tower that pulls air in from both sides through two sets of filters, rated by Coway for 1,560 square feet at two air changes an hour, or roughly 550 at the usual 4.8.",
+    why: [
+      "The Airmega 400 is a step past the [Coway Mighty](/products/coway-mighty-ap-1512hh) in every direction. It draws air through two sides, each with a washable pre-filter and a Max2 filter that combines activated carbon with True HEPA. More filter area means more air moved at a lower fan speed.",
+      "Coway rates it for 1,560 square feet at two air changes an hour. At the 4.8 air changes most guides use, including ours, its CADR of about 350 CFM works out to roughly 550 square feet. That is a large living room or an open kitchen and lounge with one machine.",
+      "Coway lists noise from 22 to 52 dB and a maximum draw of 66 watts. There is a smart mode with auto, sleep, and eco settings, an air-quality ring on top, and filter-life lights. The plain 400 has no Wi-Fi. The Airmega 400S is the same machine with the app.",
+      "It is big: 14.8 by 14.8 inches across, 22.8 inches tall, and about 25 pounds. Two Max2 filters to replace means it costs more to run than a single-filter unit. For a room under 400 square feet, the Mighty or the [Winix 5530](/products/winix-5530) is enough.",
+    ],
+    bestFor: [
+      "A large living room or open plan around 450 to 600 square feet",
+      "Homes that want filters only, with no ionizer stage, for a big space",
+      "Heavy pollen or smoke seasons, where extra filter area pays off",
+    ],
+    skipIf: [
+      "The room is under 400 square feet. You are paying for capacity you will not use.",
+      "You want an app. Look for the Airmega 400S instead.",
+      "Floor space is tight, or you want low filter costs. Two filter sets add up.",
+    ],
+    watchouts: [
+      "The 1,560 square feet on the box is at two air changes an hour. For allergies or smoke, plan around 550.",
+      "Retailers list the CADR at about 350 CFM, while an older Coway sheet lists 328 for smoke and dust. Size by the lower figure if you are buying for smoke.",
+      "Guidevale has not tested this unit. Room size, CADR, noise, power, and dimensions are Coway's published figures.",
+    ],
+    specs: [
+      { label: "Rated room", value: "1,560 sq ft at 2 air changes/hour; about 550 at 4.8" },
+      { label: "CADR", value: "About 350 CFM (older sheet: smoke and dust 328)" },
+      { label: "Noise", value: "22–52 dB" },
+      { label: "Power", value: "66 W at most" },
+      { label: "Filters", value: "Two washable pre-filters, two Max2 (carbon + True HEPA), about 6–12 months" },
+      { label: "Controls", value: "Auto, sleep and eco modes, air-quality ring, timer; no Wi-Fi (400S adds the app)" },
+      { label: "Size", value: "14.8 × 14.8 × 22.8 in, about 25 lb" },
+    ],
+    faqs: [
+      {
+        q: "Airmega 400 or 400S?",
+        a: "They are the same purifier with the same filters. The 400S adds Wi-Fi, the Coway app, and voice control. Buy the 400 if you are happy with the buttons and auto mode.",
+      },
+      {
+        q: "Does the Coway Airmega 400 have an ionizer?",
+        a: "Coway lists the filtration as washable pre-filters and Max2 filters of activated carbon and True HEPA, with no ionizer stage. That makes it a filters-only option for a large room.",
+      },
+      {
+        q: "How often do the Airmega 400 filters need replacing?",
+        a: "Coway says the Max2 filters last about 6 to 12 months, depending on use and air quality. The unit uses two, one on each side. Rinse or vacuum the pre-filters every couple of weeks.",
+      },
+      {
+        q: "Is the Airmega 400 too big for a bedroom?",
+        a: "For a normal bedroom, yes. It suits a large primary bedroom only if the room is well over 400 square feet. Otherwise a smaller purifier runs quieter at the same cleaning rate.",
+      },
+    ],
+    related: ["blueair-blue-pure-211i-max", "coway-mighty-ap-1512hh", "winix-5530"],
+    sources:
+      "Room size, noise, power, dimensions, and filter life are Coway's published specifications for the Airmega 400 and 400S. CADR is shown as listed by retailers and an older Coway sheet. Guidevale did not test this unit.",
+  },
+  {
+    slug: "levoit-core-200s",
+    name: "Levoit Core 200S",
+    brand: "Levoit",
+    category: "air",
+    tier: "everyday",
+    spotlight: false,
+    hero: false,
+    plate: "purifier",
+    updated: "2026-11-30",
+    searchQuery: "Levoit Core 200S-P smart air purifier",
+    verdict: "The little Levoit for a nursery, a home office, or a small bedroom around 140 square feet, with an app and a night light.",
+    dek: "A small cylinder about the size of a large vase, rated by Levoit for 140 square feet at 4.8 air changes an hour, drawing 37 watts.",
+    why: [
+      "The Core 200S is the size below the [Levoit Core 300-P](/products/levoit-core-300-p). Levoit lists the current Core 200S-P with a CADR of 90 CFM and rates it for 140 square feet at 4.8 air changes an hour. That is a small bedroom, a nursery, or a home office, not a living room.",
+      "It stands about 12.6 inches tall and 8.1 inches across, and weighs 6.6 pounds, so it can sit on a dresser or a shelf. Levoit lists noise from 27 dB in sleep mode up to 48 dB, and a power draw of 37 watts.",
+      "It is a smart unit. The VeSync app handles schedules and the timer, and it works with Alexa and Google Assistant. It also has a built-in night light, which is why parents look at it for a nursery. There is no particle sensor, so it does not adjust itself to the air.",
+      "If the room is bigger than about 150 square feet, step up to the Core 300-P. The sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+    ],
+    bestFor: [
+      "A nursery, small bedroom, or home office around 100 to 150 square feet",
+      "People who want app schedules and a night light in one small unit",
+      "A second purifier for a small room next to a larger one",
+    ],
+    skipIf: [
+      "The room is over about 150 square feet. The Core 300-P is the better fit.",
+      "You want automatic fan control from a sensor. This model has none.",
+      "You need strong odor control. The carbon layer is small.",
+    ],
+    watchouts: [
+      "Levoit also prints about 670 square feet. That is one air change an hour. Plan by the 140.",
+      "Older listings show different figures for the original Core 200S. Shop by the specifications on the listing you open, and buy the filter that names your model.",
+      "Guidevale has not tested this unit. CADR, room size, noise, power, and size are Levoit's published figures for the Core 200S-P.",
+    ],
+    specs: [
+      { label: "Rated room", value: "140 sq ft at 4.8 air changes/hour" },
+      { label: "CADR", value: "90 CFM (Levoit, Core 200S-P)" },
+      { label: "Noise", value: "27–48 dB" },
+      { label: "Power", value: "37 W" },
+      { label: "Controls", value: "Sleep mode, night light, timer, VeSync app, Alexa and Google Assistant" },
+      { label: "Size", value: "8.1 × 8.1 × 12.6 in, 6.6 lb" },
+    ],
+    faqs: [
+      {
+        q: "Core 200S or Core 300-P?",
+        a: "Pick by the room. The Core 200S-P is rated for about 140 square feet and adds an app and a night light. The Core 300-P is rated for about 222 square feet and is quieter at the same cleaning rate in a typical bedroom.",
+      },
+      {
+        q: "Is the Levoit Core 200S good for a nursery?",
+        a: "For a small nursery it fits well: it is compact, has a sleep mode and a night light, and cleans with filters only. Place it out of reach, keep the cord away from the crib, and do not point the outlet at the baby.",
+      },
+      {
+        q: "What is the difference between the Core 200S and the 200S-P?",
+        a: "Levoit sells the current version as the Core 200S-P. Figures for the older listing differ, so check the specifications on the page you buy from.",
+      },
+    ],
+    related: ["levoit-core-300-p", "levoit-vital-200s", "coway-mighty-ap-1512hh"],
+    sources:
+      "CADR, room size, noise, power, size, and features are Levoit's published specifications for the Core 200S-P. Guidevale did not test this unit.",
   },
 ];

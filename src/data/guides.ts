@@ -2,6 +2,288 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "air-purifier-nursery",
+    title: "Air purifier for a nursery: small, quiet, and filters only",
+    description:
+      "How to choose an air purifier for a baby's nursery: the right size for a small room, why filters-only is the safe default, quiet sleep modes, and where to put it.",
+    dek: "A nursery needs less purifier than most parents buy. Pick a small, quiet machine that only filters, size it to the room, and put it where little hands and the crib can't reach it.",
+    updated: "2026-11-30",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Is it safe to use an air purifier in a baby's room?",
+        a: "A purifier that cleans only with filters, such as a pre-filter, carbon, and HEPA, adds nothing to the air, so it is a sensible choice for a nursery. Avoid ozone generators, and prefer a model without an ionizer. Keep the unit and its cord out of reach, and away from the crib.",
+      },
+      {
+        q: "What size air purifier does a nursery need?",
+        a: "Measure the floor. Most nurseries are 100 to 150 square feet, which suits a small purifier like the Levoit Core 200S. For a nursery around 150 to 220 square feet, the Levoit Core 300-P fits.",
+      },
+      {
+        q: "Where should I put the air purifier in the nursery?",
+        a: "On a stable surface or the floor, a few feet from the crib, with the outlet not blowing directly at the baby. Keep the cord out of reach of the crib and of a crawling baby, and leave space around the intake.",
+      },
+      {
+        q: "Can an air purifier replace a humidifier in the nursery?",
+        a: "No. A purifier removes particles and some odors but does not add moisture. If the air is dry, that is a humidifier's job, and it should be cleaned often to avoid mold.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Parents buy nursery purifiers for dust, pet dander from the rest of the home, pollen, or smoke from outside. The best one for that room is smaller and simpler than you might expect. Three things matter: the size, what it does to the air besides filtering, and where it sits.",
+      },
+      { type: "h2", text: "Size it to a small room" },
+      {
+        type: "p",
+        text: "Measure the nursery's length and width and multiply. Most are 100 to 150 square feet. A purifier rated for that room at about 4.8 air changes an hour can run on a low, quiet speed and still keep up. A big living-room machine in a small nursery is louder at the same cleaning rate and takes up floor space you need for a crib and a chair.",
+      },
+      {
+        type: "table",
+        caption: "Which purifier fits which nursery",
+        headers: ["Nursery size", "Example", "Fits"],
+        rows: [
+          ["Up to about 140 sq ft", "10 by 12 feet", "Levoit Core 200S"],
+          ["About 150 to 220 sq ft", "12 by 14 feet", "Levoit Core 300-P"],
+          ["Larger, shared with a parent", "A primary bedroom with a crib", "Levoit Vital 200S or Winix 5530"],
+        ],
+      },
+      { type: "h2", text: "Filters only is the safe default" },
+      {
+        type: "p",
+        text: "A pre-filter, a carbon layer, and a HEPA filter only take things out of the air. Some purifiers add an ionizer or a similar charging stage, and some products sold as purifiers are ozone generators. The EPA calls ozone a lung irritant, and there is no reason to add any of it to a baby's room. Choose a filters-only unit, and check that it is on California's list of certified air cleaners.",
+      },
+      {
+        type: "ul",
+        items: [
+          "[Levoit Core 200S](/products/levoit-core-200s): filters only, about 140 square feet, with a sleep mode, a night light, and app schedules.",
+          "[Levoit Core 300-P](/products/levoit-core-300-p): filters only, about 222 square feet, and a 24 dB sleep mode.",
+          "Avoid for a nursery: any ozone generator, and any purifier whose ionizer you cannot switch off. Our longer note is [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds), and the same logic applies to a baby.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-200s", "levoit-core-300-p"],
+        note: "Two small, filters-only purifiers for a nursery.",
+      },
+      { type: "h2", text: "Quiet, and dark at night" },
+      {
+        type: "p",
+        text: "Look at the sleep-mode figure, not the high-speed one. The Core 300-P lists 24 dB in sleep mode and the Core 200S lists 27 dB. Check that the lights dim or switch off in sleep mode. A steady low hum can blend into the room, but a fan that keeps changing speed can be more noticeable. If you want the fan to react to the air, run it on auto during the day and on sleep mode at night.",
+      },
+      { type: "h2", text: "Where to put it" },
+      {
+        type: "ul",
+        items: [
+          "On the floor or a stable dresser, a few feet from the crib.",
+          "With the outlet not blowing straight at the baby.",
+          "With the cord out of reach from the crib and secured along the wall, before the baby starts crawling.",
+          "With about a foot of clear space around the intake, away from curtains.",
+          "Out of a toddler's reach once they can pull up on furniture. Buttons and filter doors are tempting.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Safe sleep comes first",
+        text: "A purifier cleans the air. It is not a sleep-safety device and does not replace a firm, flat, empty crib or your pediatrician's advice. If your baby has breathing problems or allergies, ask the doctor what will help.",
+      },
+      {
+        type: "p",
+        text: "Shopping by noise? Read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise). Unsure about the size? The method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-wildfire-smoke",
+    title: "Air purifier for wildfire smoke: sizing for bad-air days",
+    description:
+      "How to size an air purifier for wildfire smoke using the smoke CADR, how to set up a cleaner-air room, and which purifiers cover which room size.",
+    dek: "For wildfire smoke, size the purifier by its smoke CADR, not the room size on the box. Then set up one room to stay in, keep it closed, and check the filter often.",
+    updated: "2026-11-30",
+    minutes: 7,
+    faqs: [
+      {
+        q: "What size air purifier do I need for wildfire smoke?",
+        a: "The EPA's rule is a smoke CADR of at least two-thirds of the room's floor area in square feet. For a 300 square foot room, that is a smoke CADR of at least 200. In heavy smoke, aim higher, closer to the room's full area.",
+      },
+      {
+        q: "Does an air purifier remove wildfire smoke smell?",
+        a: "The HEPA filter removes the fine particles, which are the main health concern. The smell comes from gases, which only a carbon layer can reduce, and thin carbon layers fill up quickly in heavy smoke. Expect the particles to drop well before the smell fades completely.",
+      },
+      {
+        q: "How often should I change the filter during wildfire season?",
+        a: "Check it more often than the manual says. Heavy smoke loads a filter much faster than normal air. If the filter looks dark or the room stops clearing as quickly, replace it, and keep a spare on hand before the season starts.",
+      },
+      {
+        q: "Can I use a box fan with a filter instead?",
+        a: "As a backup, yes. The EPA has published research and instructions for do-it-yourself air cleaners made with a box fan and a MERV 13 or better filter. It suggests a newer fan with a UL or ETL safety mark, and never leaving it running unattended.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "When smoke rolls in, people buy whatever purifier is in stock and put it in the biggest room. That rarely works. Wildfire smoke is mostly fine particles that slip indoors through every gap, so you need enough cleaning for the room you are actually in, and a plan for that room.",
+      },
+      { type: "h2", text: "Size by the smoke CADR" },
+      {
+        type: "p",
+        text: "CADR is the clean air delivery rate, in cubic feet per minute, measured separately for smoke, dust, and pollen. The smoke number is the one that matters here, because smoke particles are the smallest. The EPA and ENERGY STAR both give the same rule: choose a smoke CADR of at least two-thirds of the room's floor area. If you often face very heavy smoke, choose a CADR closer to the room's full area.",
+      },
+      {
+        type: "table",
+        caption: "Largest room each purifier covers for smoke, by the EPA's two-thirds rule",
+        headers: ["Purifier", "Smoke CADR", "Room up to about"],
+        rows: [
+          ["Levoit Core 200S", "90 (Levoit, overall)", "135 sq ft"],
+          ["Levoit Core 300-P", "143", "215 sq ft"],
+          ["Coway Mighty", "233", "350 sq ft"],
+          ["Levoit Vital 200S", "250 (Levoit, overall)", "375 sq ft"],
+          ["Winix 5530", "253", "380 sq ft"],
+          ["Coway Airmega 400", "328 (older Coway sheet)", "490 sq ft"],
+          ["Blueair Blue Pure 211i Max", "410", "615 sq ft"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The figures are the makers' published CADRs. Where a maker gives one CADR rather than a smoke figure, we used that number and marked it. For heavy smoke, pick a model whose figure is comfortably above your room size.",
+      },
+      { type: "h2", text: "Set up a cleaner-air room" },
+      {
+        type: "p",
+        text: "The EPA recommends picking one room, usually a bedroom, and making it the cleanest air in the house. One properly sized purifier in a closed room does far more than one undersized purifier in an open plan.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Choose a room you can close, ideally the one where you sleep.",
+          "Close the windows and the door, and keep them closed while the air outside is bad.",
+          "Run the purifier on a high setting during the worst hours, then auto or medium.",
+          "If you have central air or heat, run its fan and use a MERV 13 filter or the best your system allows.",
+          "Avoid adding smoke inside: no candles, no frying, no vacuuming without a sealed HEPA vacuum.",
+          "Check the air-quality forecast on AirNow to know when to open up again.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530", "coway-airmega-400", "blueair-blue-pure-211i-max"],
+        note: "Purifiers for a bedroom, a large room, and an open plan in smoke season.",
+      },
+      { type: "h2", text: "Pick the purifier for the room you'll stay in" },
+      {
+        type: "ul",
+        items: [
+          "A bedroom up to about 350 square feet: the [Winix 5530](/products/winix-5530) or the [Coway Mighty](/products/coway-mighty-ap-1512hh). Both have a carbon layer, which helps with the smell.",
+          "A large bedroom or living room up to about 490 square feet: the [Coway Airmega 400](/products/coway-airmega-400), with two filter sets and no ionizer stage.",
+          "An open plan up to about 600 square feet: the [Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max), the most smoke CADR on our shelf, at a low noise level.",
+          "A small bedroom or a child's room: the [Levoit Core 300-P](/products/levoit-core-300-p), rated for about 215 square feet in smoke.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Use a CARB-certified purifier",
+        text: "The EPA recommends a purifier certified by the California Air Resources Board, so you know it makes little or no ozone. Never use an ozone generator to fight smoke. Ozone is itself a lung irritant.",
+      },
+      { type: "h2", text: "Filters load fast in smoke" },
+      {
+        type: "p",
+        text: "A filter that lasts a year in normal air can be spent in weeks of heavy smoke. Buy a spare filter before the season starts, check the pre-filter weekly, and replace the main filter when it darkens or the room stops clearing. Our filter guides cover the [Winix 5530](/guides/winix-5530-filter-replacement) and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
+      },
+      {
+        type: "p",
+        text: "If you or someone at home has heart or lung disease, follow your doctor's plan for smoke days. A purifier lowers indoor smoke. It does not make outdoor air safe, and it is not a reason to stay put if officials tell you to leave.",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-litter-box-smell",
+    title: "Air purifier for litter box smell: why carbon matters more than HEPA",
+    description:
+      "What an air purifier can do about cat litter box smell, why the carbon filter does the work and HEPA does not, where to put it, and the litter habits that matter most.",
+    dek: "Litter box smell is a gas, mostly ammonia. HEPA filters catch particles and let gases through. The carbon layer is what helps, and a clean box helps more than any machine.",
+    updated: "2026-11-30",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Will an air purifier get rid of litter box smell?",
+        a: "It can reduce it, if the purifier has a real activated carbon layer. Carbon adsorbs ammonia and other odor gases. A HEPA filter alone does nothing for smell. No purifier can keep up with a box that is not scooped often.",
+      },
+      {
+        q: "Where should I put an air purifier for the litter box?",
+        a: "In the same room, a few feet from the box, not right beside it. Many cats avoid a box with a fan humming next to it. Put the purifier between the box and the rest of the home, with space around the intake.",
+      },
+      {
+        q: "Does HEPA help with cat litter dust?",
+        a: "Yes. Litter dust and cat dander are particles, and HEPA catches those. So a carbon and HEPA purifier handles both the dust from the box and some of the smell.",
+      },
+      {
+        q: "Are odor-removing ozone machines a good idea?",
+        a: "No. Ozone generators are sometimes sold for pet odors, but the EPA says ozone is a lung irritant, and it is a particular risk for cats and other pets with small, sensitive airways. Use a filter-based purifier instead.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Most purifier listings lead with HEPA. For a litter box, HEPA is the less important half. The smell is gas, mostly ammonia from urine and sulfur compounds from waste, and gases pass straight through a particle filter. Activated carbon is the layer that holds onto them.",
+      },
+      {
+        type: "table",
+        caption: "What each filter does near a litter box",
+        headers: ["Filter", "Catches", "Helps with"],
+        rows: [
+          ["Pre-filter", "Fur and large dust", "Keeps the other filters from clogging"],
+          ["HEPA", "Fine particles", "Litter dust and dander, not smell"],
+          ["Activated carbon", "Odor gases", "Ammonia and litter smell, until it fills up"],
+        ],
+      },
+      { type: "h2", text: "More carbon, longer relief" },
+      {
+        type: "p",
+        text: "Carbon works by adsorption: gas molecules stick to its surface until the surface is full. A thin carbon-coated sheet fills quickly, while a deep bed of carbon pellets lasts longer. Makers rarely publish the carbon weight, so look at how they describe it. Pellets or a separate carbon filter are a better sign than a carbon-coated mesh.",
+      },
+      {
+        type: "ul",
+        items: [
+          "[Levoit Vital 200S](/products/levoit-vital-200s): pelleted activated carbon in the main cartridge, plus a pet mode and a fur-catching intake. A good fit for a room up to about 388 square feet.",
+          "[Winix 5530](/products/winix-5530): an activated carbon layer ahead of the True HEPA filter, replaced together as Filter Q, for a room up to about 392 square feet. Turn PlasmaWave off if you prefer a filters-only setup.",
+          "[Coway Airmega 400](/products/coway-airmega-400): two carbon and HEPA filters, for an open plan where the box shares a large space.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-vital-200s", "winix-5530"],
+        note: "Purifiers with a real carbon stage, sized for the room the box is in.",
+      },
+      { type: "h2", text: "Where to put it" },
+      {
+        type: "p",
+        text: "Put the purifier in the same room as the box, a few feet away rather than right next to it, so the cat is not put off by the noise and the airflow. Placing it between the box and the rest of the home catches odor before it drifts out. Keep about a foot clear around the intake, and set the fan to run all day on a low or auto setting.",
+      },
+      { type: "h2", text: "Fix the source first" },
+      {
+        type: "p",
+        text: "A purifier is the finishing step. Most litter smell is solved at the box itself.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Scoop at least once a day, and twice with more than one cat.",
+          "Replace all the litter and wash the box on a regular schedule, not just top it up.",
+          "Keep one box per cat plus one extra, so no box gets overloaded.",
+          "Clean any accidents on carpet or upholstery with an enzyme cleaner. A spot cleaner like the [Bissell Little Green](/products/bissell-little-green) helps get it out of fabric.",
+          "If the smell suddenly gets much stronger, or your cat starts avoiding the box, ask your vet. A change in urine can be a health sign.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Replace the carbon when the smell comes back",
+        text: "When the smell returns even though the box is clean, the carbon is likely full. Replace the filter that holds it. A carbon layer cannot be washed back to new.",
+      },
+      {
+        type: "p",
+        text: "For the cat's comfort around the purifier itself, read [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds). If the box is in your bedroom, also see [Air purifier for a bedroom with a cat](/guides/air-purifier-bedroom-with-cat).",
+      },
+    ],
+  },
+  {
     slug: "are-air-purifiers-safe-for-cats-and-birds",
     title: "Are air purifiers safe for cats and birds?",
     description:
