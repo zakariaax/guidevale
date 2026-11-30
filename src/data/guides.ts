@@ -228,7 +228,7 @@ export const guides: Guide[] = [
         rows: [
           ["Up to about 220 sq ft", "12 by 14 feet", "Levoit Core 300-P"],
           ["220 to 390 sq ft, or the cat sleeps there", "A large primary bedroom", "Levoit Vital 200S"],
-          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
+          ["Near 400 sq ft", "A bedroom that doubles as an office", "Winix 5530"],
         ],
       },
       {
@@ -630,7 +630,7 @@ export const guides: Guide[] = [
           ["Under 140 sq ft", "A 10 by 12 kid's room", "A compact unit like Levoit's Core 200S class, or the Core 300-P on low"],
           ["140 to 220 sq ft", "A 12 by 14 primary bedroom", "Levoit Core 300-P"],
           ["220 to 390 sq ft", "A large primary suite, or a bedroom with a cat", "Levoit Vital 200S"],
-          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
+          ["Near 400 sq ft", "A bedroom that doubles as an office", "Winix 5530"],
         ],
       },
       { type: "h2", text: "Our pick for most small bedrooms: Levoit Core 300-P" },
