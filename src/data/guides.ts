@@ -2,6 +2,302 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "air-purifier-studio-apartment",
+    title: "Air purifier for a studio apartment: one machine or two?",
+    description:
+      "How to choose an air purifier for a studio apartment: size it for the whole open space, decide between one big purifier or two smaller ones, and where to put it when you sleep, cook, and work in one room.",
+    dek: "In a studio, the bedroom, kitchen, and living room share the same air. Size the purifier for the whole open space, not the corner where the bed is. One machine is usually right. Two make sense in a long room or when you want a quiet one by the bed.",
+    updated: "2026-12-01",
+    minutes: 6,
+    faqs: [
+      {
+        q: "What size air purifier do I need for a studio apartment?",
+        a: "Measure the whole open space, including the kitchen area, and choose a purifier certified for at least that many square feet at about 4.8 air changes an hour. Most studios are 350 to 550 square feet, which points to a large-room purifier such as the Winix 5530, Coway Airmega 400, or Blueair Blue Pure 211i Max.",
+      },
+      {
+        q: "Is one big air purifier or two small ones better for a studio?",
+        a: "One big purifier is simpler and usually cheaper to run. Two smaller ones work better in a long or L-shaped studio, or when you want a quiet unit near the bed and a stronger one near the kitchen. Their combined CADR should match the whole space.",
+      },
+      {
+        q: "Where should I put an air purifier in a studio?",
+        a: "Near the middle of the space, or between the kitchen and the bed, with about a foot of clear space around it. Avoid corners and the spot right next to the stove. If you use two, put them at opposite ends.",
+      },
+      {
+        q: "Will an air purifier in a studio be too loud to sleep with?",
+        a: "A purifier sized for the whole studio can run on a low speed at night and still keep up, which is quieter than a small unit on high. Check the lowest published noise figure and use sleep mode.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "A studio is one room doing four jobs. You sleep, cook, work, and relax in the same air, so a purifier that only covers the bed corner is fighting the rest of the apartment all day. The fix is to size for the whole open space, then decide how many machines that takes.",
+      },
+      { type: "h2", text: "Measure the whole space" },
+      {
+        type: "p",
+        text: "Include the kitchen area and any alcove that shares the air. Leave out the bathroom if it has a door you keep shut. A 20 by 22 studio is 440 square feet, which is a large-room job. Put your numbers into the [air purifier size calculator](/tools/air-purifier-size-calculator) to get the CADR you need, including your ceiling height.",
+      },
+      {
+        type: "table",
+        caption: "Studio size and what fits",
+        headers: ["Open space", "One purifier", "Or two"],
+        rows: [
+          ["Up to about 390 sq ft", "Winix 5530 or Levoit Vital 200S", "Rarely needed"],
+          ["About 400 to 550 sq ft", "Coway Airmega 400", "Winix 5530 plus Levoit Core 300-P"],
+          ["About 550 to 650 sq ft", "Blueair Blue Pure 211i Max", "Two mid-size purifiers"],
+        ],
+      },
+      { type: "h2", text: "One machine or two?" },
+      {
+        type: "ul",
+        items: [
+          "One purifier suits a roughly square studio. It is one filter to buy, one cord, one spot.",
+          "Two purifiers suit a long or L-shaped studio, where one machine at one end barely reaches the other.",
+          "Two also help if the bed is far from the kitchen: a quiet [Levoit Core 300-P](/products/levoit-core-300-p) by the bed on sleep mode, and a stronger purifier near the living area.",
+          "Whatever you choose, the CADRs added together should cover the whole open space.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["coway-airmega-400", "winix-5530", "blueair-blue-pure-211i-max"],
+        note: "Purifiers sized for a whole studio.",
+      },
+      { type: "h2", text: "The kitchen corner" },
+      {
+        type: "p",
+        text: "Cooking is the biggest source of smoke and smell in most studios. Use the range hood if you have one, and keep the purifier a few steps from the stove, not beside it, so grease does not coat the pre-filter. A real carbon layer matters more here than in a bedroom. More on that in [Air purifier for cooking smells in an open kitchen](/guides/air-purifier-cooking-smells-open-kitchen).",
+      },
+      { type: "h2", text: "Sleeping in the same room" },
+      {
+        type: "p",
+        text: "Because a studio purifier is sized for more than the bed corner, it can drop to a low speed at night and still clean the space. Use sleep mode, turn the display off, and set it so the outlet does not blow across the pillow. If noise is your main worry, read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise).",
+      },
+      {
+        type: "p",
+        text: "Have a pet in the studio too? See [Air purifier for dog hair and dander in a small apartment](/guides/air-purifier-dog-hair-apartment). New to purifiers? Start with [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-home-office",
+    title: "Air purifier for a home office or desk: what helps, and what doesn't",
+    description:
+      "Choosing an air purifier for a home office: sizing for a small room, keeping noise low for calls, where to put it by the desk, and why a purifier does not fix stuffy air.",
+    dek: "A small, quiet purifier keeps dust, pollen, and pet dander down in a home office. It does not fix the stuffy, sleepy feeling of a closed room. That is fresh air, and it needs a window or ventilation.",
+    updated: "2026-12-01",
+    minutes: 5,
+    faqs: [
+      {
+        q: "Does an air purifier help with a stuffy home office?",
+        a: "Not much. Stuffiness in a closed room usually comes from carbon dioxide and humidity building up as you breathe, and air purifiers do not remove carbon dioxide. Open a window for a few minutes or improve ventilation. A purifier helps with particles like dust, pollen, and dander.",
+      },
+      {
+        q: "What size air purifier do I need for a home office?",
+        a: "Most home offices are 80 to 150 square feet, which suits a small purifier such as the Levoit Core 200S, rated for about 140 square feet. A larger office up to about 220 square feet suits the Levoit Core 300-P.",
+      },
+      {
+        q: "Will an air purifier be picked up on video calls?",
+        a: "On its lowest setting, a small purifier is quiet enough that most microphones and noise suppression ignore it. Avoid high speed during calls, and keep it a few feet away from your microphone rather than right beside it.",
+      },
+      {
+        q: "Where should an air purifier go in a home office?",
+        a: "On the floor or a shelf a few feet from the desk, with clear space around the intake, so it pulls air from the room rather than blowing straight at you. Keep it away from paper stacks and curtains.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "If you work from home, you may spend more waking hours in the office than in any other room. A purifier there keeps dust, pollen, and pet dander down where you breathe all day. It helps most when it is small, quiet, and sized for the room, and when you know what it cannot do.",
+      },
+      {
+        type: "callout",
+        title: "A purifier does not fix stuffy air",
+        text: "That heavy, sleepy feeling in a closed room usually comes from carbon dioxide and humidity building up as you breathe. Air purifiers filter particles; they do not remove carbon dioxide. Open the window for a few minutes, crack the door, or improve ventilation. Use the purifier for dust, pollen, and dander.",
+      },
+      { type: "h2", text: "Size it for a small room" },
+      {
+        type: "p",
+        text: "A 10 by 12 office is 120 square feet. That suits the [Levoit Core 200S](/products/levoit-core-200s), rated for about 140 square feet, with app schedules so it can run during your working hours. A larger office of up to about 220 square feet suits the [Levoit Core 300-P](/products/levoit-core-300-p). The [air purifier size calculator](/tools/air-purifier-size-calculator) gives you the exact number for your room.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-200s", "levoit-core-300-p"],
+        note: "Two small purifiers sized for a home office.",
+      },
+      { type: "h2", text: "Quiet enough for calls" },
+      {
+        type: "p",
+        text: "A purifier that is right-sized for the office can run on its lowest or second setting and still do its job. That is the level to use during calls. The small Levoits list 24 to 27 dB on their lowest setting, which most microphones and noise suppression ignore. Keep it a few feet away from the microphone, not under the desk next to it. For the full comparison, see [Levoit Core 200S vs Core 300-P](/compare/levoit-core-200s-vs-core-300-p).",
+      },
+      { type: "h2", text: "Where to put it" },
+      {
+        type: "ul",
+        items: [
+          "A few feet from the desk, on the floor or a stable shelf.",
+          "With about a foot of clear space around the intake, away from paper stacks and curtains.",
+          "Not blowing straight at your face, which dries your eyes over a long day.",
+          "Close the office door while you work, so the purifier is cleaning one room, not the whole home.",
+        ],
+      },
+      { type: "h2", text: "When the office has extra needs" },
+      {
+        type: "ul",
+        items: [
+          "A dog or cat that sleeps under the desk: read [Air purifier for dog hair and dander](/guides/air-purifier-dog-hair-apartment).",
+          "Hay fever during the work day: read [Air purifier for pollen season](/guides/air-purifier-pollen-season).",
+          "A bedroom that doubles as an office: size for the whole room with [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom).",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-pollen-season",
+    title: "Air purifier for pollen season: where to put it and when to run it",
+    description:
+      "How an air purifier helps with pollen and hay fever indoors: what HEPA catches, how to size it, where to put it, when to run it, and the habits that keep pollen out in the first place.",
+    dek: "Pollen comes in on air, clothes, hair, and pets, then settles. A HEPA purifier catches what is still floating, which helps most in the bedroom at night. Keeping pollen out of the house does the rest.",
+    updated: "2026-12-01",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Do air purifiers help with pollen allergies?",
+        a: "They can help reduce pollen in the air indoors. A HEPA filter catches pollen grains easily, because they are relatively large particles. Pollen also settles on floors, bedding, and clothes, so the purifier works best with habits that keep pollen out, like closing windows on high-pollen days and showering before bed.",
+      },
+      {
+        q: "Where should I put an air purifier for hay fever?",
+        a: "In the bedroom first. You spend about a third of the day there, and it is the room where symptoms at night and in the morning start. Close the door and run the purifier during the day so the room is clean by bedtime.",
+      },
+      {
+        q: "Should I run my air purifier all day in pollen season?",
+        a: "Yes. Run it all day on auto or a low speed with the door closed, and use sleep mode at night. Pollen keeps coming in on clothes and through doors, so an air purifier that runs only now and then is always catching up.",
+      },
+      {
+        q: "Does a purifier with a sensor help in pollen season?",
+        a: "A particle sensor with an auto mode speeds the fan up when pollen comes in, for example after someone walks in from outside, then slows down again. It is useful, but a manual purifier on a steady low speed works well too.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Pollen grains are big as airborne particles go, so a HEPA filter catches them easily. The challenge is that pollen does not stay in the air long. It rides in on clothes, hair, pets, and open windows, then settles on floors and bedding. A purifier catches what is still floating. Keeping pollen out of the house, and out of the bedroom, decides how much it has to catch.",
+      },
+      { type: "h2", text: "Start with the bedroom" },
+      {
+        type: "p",
+        text: "If you can only clean one room, make it the bedroom. Close the door, run the purifier during the day, and the room is at its cleanest by bedtime. A 12 by 14 bedroom is 168 square feet and suits the [Levoit Core 300-P](/products/levoit-core-300-p). A larger bedroom suits the [Levoit Vital 200S](/products/levoit-vital-200s), which adds a particle sensor and auto mode. Check your room in the [air purifier size calculator](/tools/air-purifier-size-calculator).",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "levoit-vital-200s", "winix-5530"],
+        note: "Bedroom and living room purifiers for pollen season.",
+      },
+      { type: "h2", text: "Run it before you need it" },
+      {
+        type: "ul",
+        items: [
+          "Run it all day on auto or a low speed, with the door closed, and switch to sleep mode at night.",
+          "Turn it up for an hour after you come in from outside, or after airing the room.",
+          "A sensor and auto mode, like on the Vital 200S or the [Winix 5530](/products/winix-5530), handle this for you.",
+          "Clean the pre-filter every week or two in peak season. It catches the larger pollen first.",
+        ],
+      },
+      { type: "h2", text: "Keep pollen out in the first place" },
+      {
+        type: "ul",
+        items: [
+          "Check the local pollen forecast and keep windows closed on high-count days.",
+          "Change out of outdoor clothes before going into the bedroom, and leave shoes at the door.",
+          "Shower and rinse your hair before bed, so pollen stays off the pillow.",
+          "Wash bedding weekly in hot water during the season.",
+          "Wipe pets down after walks. Fur carries a lot of pollen indoors.",
+          "Vacuum with a sealed or HEPA vacuum, so pollen on the floor does not go back into the air.",
+        ],
+      },
+      { type: "h2", text: "Living room and open spaces" },
+      {
+        type: "p",
+        text: "For a living room of around 300 to 400 square feet, the Winix 5530 or the [Coway Mighty](/products/coway-mighty-ap-1512hh) covers it. For an open plan, see [The best air purifier for a living room](/guides/best-air-purifier-living-room).",
+      },
+      {
+        type: "p",
+        text: "A purifier helps with indoor pollen, but it does not replace allergy treatment. If hay fever is affecting your sleep or breathing, talk to a doctor or pharmacist about what else will help.",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-cooking-smells-open-kitchen",
+    title: "Air purifier for cooking smells in an open kitchen",
+    description:
+      "What an air purifier can do about cooking smells and smoke in an open-plan kitchen, why the range hood comes first, how to size the purifier, where to place it, and why the carbon filter matters.",
+    dek: "In an open kitchen, cooking smoke and smell spread into the living room in minutes. The range hood is the first line: it removes them at the stove. A purifier with a real carbon layer handles what escapes, if it is sized for the whole open space.",
+    updated: "2026-12-01",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Do air purifiers remove cooking smells?",
+        a: "Partly. Cooking smells are gases, so only the activated carbon layer reduces them, and a thin carbon layer fills quickly. A HEPA filter catches the smoke and grease particles. The best results come from using a range hood while cooking and running a purifier with a real carbon layer afterwards.",
+      },
+      {
+        q: "Should an air purifier go in the kitchen?",
+        a: "Near the kitchen, not beside the stove. Grease and steam right at the cooktop clog the pre-filter and shorten the main filter's life. Put it a few steps away, between the kitchen and the living area.",
+      },
+      {
+        q: "Does an air purifier remove gas stove fumes?",
+        a: "Not the gases. Gas stoves release nitrogen dioxide, which a standard HEPA and carbon purifier does not reliably remove. Use a range hood that vents outside and open a window while cooking. The purifier helps with the smoke and fine particles from cooking.",
+      },
+      {
+        q: "What size air purifier do I need for an open kitchen and living room?",
+        a: "Measure the whole open space, kitchen included. Most open kitchen and living areas are 400 to 650 square feet, which needs a large-room purifier such as the Coway Airmega 400 or the Blueair Blue Pure 211i Max.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Frying, searing, and roasting fill the air with fine particles, grease, and smells. In a closed kitchen they mostly stay put. In an open plan they drift into the sofa and curtains within minutes. A purifier helps, but it is the second tool, not the first.",
+      },
+      { type: "h2", text: "The range hood comes first" },
+      {
+        type: "p",
+        text: "A hood captures smoke and smell right where they start, before they spread. Turn it on before you start cooking, run it on a higher setting than feels necessary, and leave it on for a while after. A hood that vents outside removes gases as well as particles. A recirculating hood only filters and returns the air, so its charcoal filter needs regular replacement.",
+      },
+      {
+        type: "callout",
+        title: "Gas stoves",
+        text: "Gas burners release nitrogen dioxide, a gas that ordinary purifiers do not reliably remove. If you cook on gas, use a hood that vents outside, open a window while cooking, and treat the purifier as help with particles, not gases.",
+      },
+      { type: "h2", text: "Carbon does the smell work" },
+      {
+        type: "p",
+        text: "HEPA catches smoke and grease particles. Smells are gases, and only activated carbon holds onto them. A thin carbon-coated sheet fills up fast in a kitchen. More carbon, ideally in pellets or a separate layer, lasts longer. The same principle is explained in [Air purifier for litter box smell](/guides/air-purifier-litter-box-smell).",
+      },
+      { type: "h2", text: "Size it for the whole open space" },
+      {
+        type: "p",
+        text: "Measure the kitchen and living area together. A 20 by 25 open plan is 500 square feet. That suits the [Coway Airmega 400](/products/coway-airmega-400), with two carbon and HEPA filters, or the [Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max) for a space up to about 635 square feet. A smaller kitchen-diner of around 350 square feet suits the [Winix 5530](/products/winix-5530), which has a carbon layer ahead of the HEPA. Use the [air purifier size calculator](/tools/air-purifier-size-calculator) for your exact room.",
+      },
+      {
+        type: "products",
+        slugs: ["coway-airmega-400", "blueair-blue-pure-211i-max", "winix-5530"],
+        note: "Purifiers sized for an open kitchen and living area.",
+      },
+      { type: "h2", text: "Where to put it, and how to run it" },
+      {
+        type: "ul",
+        items: [
+          "A few steps from the stove, between the kitchen and the living area, not right beside the cooktop.",
+          "Turn it up while you cook and for an hour after, then back to auto or low.",
+          "A particle sensor helps: it notices the cooking and speeds up on its own.",
+          "Clean the pre-filter more often than the manual says. Kitchen grease builds up fast.",
+          "Replace the main filter when smells start lingering again. Carbon cannot be washed back to new.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Comparing the two big-room options? Read [Blueair 211i Max vs Coway Airmega 400](/compare/blueair-211i-max-vs-coway-airmega-400). Living in a studio where the kitchen and bed share the air? Read [Air purifier for a studio apartment](/guides/air-purifier-studio-apartment).",
+      },
+    ],
+  },
+  {
     slug: "how-to-choose-an-air-purifier",
     title: "How to choose an air purifier: room size, filters, noise, pets, and smoke",
     description:
@@ -124,6 +420,10 @@ export const guides: Guide[] = [
           "Wildfire smoke: [sizing for bad-air days](/guides/air-purifier-wildfire-smoke).",
           "A baby's room: [Air purifier for a nursery](/guides/air-purifier-nursery).",
           "Pet birds or ionizer worries: [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds)",
+          "Cooking smells in an open plan: [Air purifier for cooking smells in an open kitchen](/guides/air-purifier-cooking-smells-open-kitchen).",
+          "Hay fever: [Air purifier for pollen season](/guides/air-purifier-pollen-season).",
+          "Working from home: [Air purifier for a home office](/guides/air-purifier-home-office).",
+          "One open room for everything: [Air purifier for a studio apartment](/guides/air-purifier-studio-apartment).",
         ],
       },
       { type: "h2", text: "9. Narrow it to two, then compare" },
@@ -661,7 +961,7 @@ export const guides: Guide[] = [
         rows: [
           ["Up to about 220 sq ft", "12 by 14 feet", "Levoit Core 300-P"],
           ["220 to 390 sq ft, or the cat sleeps there", "A large primary bedroom", "Levoit Vital 200S"],
-          ["Near 400 sq ft", "A bedroom that doubles as an office", "Winix 5530"],
+          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
         ],
       },
       {
@@ -1063,7 +1363,7 @@ export const guides: Guide[] = [
           ["Under 140 sq ft", "A 10 by 12 kid's room", "A compact unit like Levoit's Core 200S class, or the Core 300-P on low"],
           ["140 to 220 sq ft", "A 12 by 14 primary bedroom", "Levoit Core 300-P"],
           ["220 to 390 sq ft", "A large primary suite, or a bedroom with a cat", "Levoit Vital 200S"],
-          ["Near 400 sq ft", "A bedroom that doubles as an office", "Winix 5530"],
+          ["Near 400 sq ft, wants an app", "A bedroom that doubles as an office", "Winix 5530"],
         ],
       },
       { type: "h2", text: "Our pick for most small bedrooms: Levoit Core 300-P" },
