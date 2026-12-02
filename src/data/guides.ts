@@ -2,6 +2,391 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "can-you-wash-a-hepa-filter",
+    title: "Can you wash a HEPA filter? (No. Here is what you can wash)",
+    description:
+      "Why you should not wash or rinse a HEPA filter, which parts of an air purifier you can clean, how to clean a pre-filter, and when to replace the main filter instead.",
+    dek: "Water damages the fine fibers that make a HEPA filter work, and a damp filter can grow mold. Wash the pre-filter, vacuum the outside of the main filter if the maker allows it, and replace the HEPA on schedule.",
+    updated: "2026-12-02",
+    minutes: 5,
+    faqs: [
+      {
+        q: "Can you wash a HEPA filter with water?",
+        a: "No, unless the maker clearly labels it washable or permanent. Water can damage the dense fibers and the glue that seals the filter, which lets particles slip through, and a filter that stays damp can grow mold. Replace a standard HEPA filter instead of washing it.",
+      },
+      {
+        q: "Can you vacuum a HEPA filter to make it last longer?",
+        a: "Lightly vacuuming the outside can remove loose dust and fur, and some makers allow it. It will not restore a filter that is full of fine particles, and pressing the nozzle into the pleats can damage them. Check the manual first.",
+      },
+      {
+        q: "Which parts of an air purifier can be washed?",
+        a: "Usually the pre-filter, a mesh or fabric layer that catches hair and large dust. Several purifiers have one: the Coway Mighty, the Coway Airmega 400, and the Blueair 211i Max's fabric sleeve. Let it dry fully before putting it back. Carbon and HEPA filters are replaced, not washed.",
+      },
+      {
+        q: "Can you wash the carbon filter?",
+        a: "Generally no. Water does not restore activated carbon once it has filled up with odors, and it can damage the layer. Replace it when smells start coming back. A few models sell a carbon layer marked washable; follow that maker's instructions only.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Replacement filters cost money, so it is tempting to rinse the old one and put it back. For the HEPA filter, that is a mistake. The good news is that the parts of a purifier you are meant to clean can stretch the life of the parts you are not.",
+      },
+      { type: "h2", text: "Why water ruins a HEPA filter" },
+      {
+        type: "p",
+        text: "A HEPA filter is a dense mat of very fine fibers, folded into pleats and sealed into its frame. It works because those fibers catch particles as air weaves through them. Water can mat the fibers together, tear them, or loosen the seal around the edge, which lets air go around the filter instead of through it. A filter that stays damp can also grow mold, which you would then be blowing around the room. The rule is simple: unless the label says washable or permanent, do not wet it.",
+      },
+      {
+        type: "table",
+        caption: "What to clean and what to replace",
+        headers: ["Part", "What to do", "How often"],
+        rows: [
+          ["Pre-filter (mesh or fabric)", "Vacuum, or rinse and dry fully, if the maker allows", "Every 2 to 4 weeks, weekly with pets"],
+          ["HEPA filter", "Replace. A light vacuum of the outside only if the manual allows", "About 6 to 12 months on most models"],
+          ["Carbon filter", "Replace when smells come back", "Often with the HEPA, sometimes sooner"],
+          ["Housing and grilles", "Wipe with a dry or slightly damp cloth, unplugged", "Monthly"],
+        ],
+      },
+      { type: "h2", text: "How to clean a pre-filter" },
+      {
+        type: "ul",
+        items: [
+          "Unplug the purifier before opening it.",
+          "Vacuum the pre-filter with a brush attachment, or rinse it under lukewarm water if the manual says it is washable.",
+          "Let it dry completely, a few hours at least, before putting it back. Never run the purifier with a wet filter.",
+          "Check the main filter while you are there. If it is dark grey all over, it is due.",
+        ],
+      },
+      { type: "h2", text: "What that means on our shelf" },
+      {
+        type: "ul",
+        items: [
+          "[Coway Mighty](/products/coway-mighty-ap-1512hh): washable pre-filter; the carbon and HEPA are replaced. See [Coway Mighty filters: what to replace, and when](/guides/coway-mighty-filter-replacement).",
+          "[Coway Airmega 400](/products/coway-airmega-400): two washable pre-filters; the two Max2 filters are replaced.",
+          "[Winix 5530](/products/winix-5530): washable pre-filter; the carbon and True HEPA are replaced together. See [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement).",
+          "[Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max): the fabric sleeve can be vacuumed or washed; the main filter is replaced.",
+          "[Levoit Core 300-P](/products/levoit-core-300-p) and [Core 200S](/products/levoit-core-200s): the pre-filter is part of the cylinder cartridge. Brush or vacuum the outside gently; do not wash the cartridge.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Make filters last longer without washing them",
+        text: "Clean the pre-filter often, keep the purifier off the floor's dustiest spot, run it on a steady low speed instead of high, and close the door to the room it is cleaning. Smoke, pets, and cooking shorten filter life the most.",
+      },
+      {
+        type: "p",
+        text: "Counting the cost of filters before you buy? It is part of the price, as [How to choose an air purifier](/guides/how-to-choose-an-air-purifier) explains. For what the HEPA label means in the first place, read [True HEPA vs HEPA-type](/guides/true-hepa-vs-hepa-type).",
+      },
+    ],
+  },
+  {
+    slug: "true-hepa-vs-hepa-type",
+    title: "True HEPA vs \"HEPA-type\": what the label on an air purifier means",
+    description:
+      "What True HEPA means, why HEPA-type, HEPA-like, and HEPA-grade are not the same thing, what the 99.97 percent figure measures, and why CADR matters more than the filter label.",
+    dek: "HEPA is a standard, not a brand: in the US, a filter that catches at least 99.97 percent of 0.3-micron particles. Labels like HEPA-type and HEPA-like borrow the word without the promise. Even a true HEPA filter only helps if the purifier moves enough air.",
+    updated: "2026-12-02",
+    minutes: 5,
+    faqs: [
+      {
+        q: "What does True HEPA mean?",
+        a: "In the US, HEPA follows the Department of Energy definition: a filter that removes at least 99.97 percent of particles 0.3 microns in size. True HEPA is a marketing phrase used to say a filter meets that standard, as opposed to HEPA-type or HEPA-like filters that may not.",
+      },
+      {
+        q: "Is a HEPA-type filter bad?",
+        a: "Not necessarily bad, but unverified. HEPA-type, HEPA-like, and HEPA-style have no standard behind them, so the filter may catch far less than 99.97 percent at 0.3 microns. Look at the purifier's CADR, which is tested, rather than the filter label.",
+      },
+      {
+        q: "Why is 0.3 microns used for HEPA?",
+        a: "Particles around 0.3 microns are the hardest for this kind of filter to catch. Larger particles hit the fibers, and smaller ones bounce around and stick. Rating a filter at its weakest size means it catches at least 99.97 percent of particles both larger and smaller.",
+      },
+      {
+        q: "Is HEPA more important than CADR?",
+        a: "No. HEPA tells you how well the filter catches particles in the air that passes through it. CADR tells you how much cleaned air the whole purifier delivers to the room. A HEPA filter in a weak purifier still leaves the room under-cleaned.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Purifier listings are full of HEPA: True HEPA, HEPA-type, HEPA-grade, H13 HEPA, medical-grade. Some of these words mean something specific. Others mean nothing at all. Here is how to read them, and why the label is only half the story.",
+      },
+      { type: "h2", text: "What HEPA actually means" },
+      {
+        type: "p",
+        text: "HEPA stands for high-efficiency particulate air. The EPA describes it as a pleated mechanical filter, officially defined by the US Department of Energy, that can theoretically remove at least 99.97 percent of dust, pollen, mold, bacteria, and other airborne particles of 0.3 microns. That size is the hardest for the filter to catch, so a filter rated there does even better on larger and smaller particles.",
+      },
+      {
+        type: "table",
+        caption: "Common filter labels, decoded",
+        headers: ["Label", "What it means", "What to check"],
+        rows: [
+          ["HEPA or True HEPA", "Claims to meet the 99.97 percent at 0.3 microns standard", "The purifier's CADR"],
+          ["H13 or H14", "European HEPA classes, stricter than H10–H12", "The purifier's CADR"],
+          ["HEPA-type, HEPA-like, HEPA-style", "No standard. Borrowed word", "CADR and independent tests"],
+          ["HEPA-grade", "Maker's wording, not a standard", "CADR and the maker's filter spec"],
+          ["Medical-grade", "Marketing phrase, no standard", "Ignore it; check CADR"],
+        ],
+      },
+      { type: "h2", text: "The filter is only half the story" },
+      {
+        type: "p",
+        text: "A filter's rating describes the air that goes through it. What cleans a room is how much air the purifier pushes through that filter, and whether the filter is sealed so air cannot leak around it. That is what CADR measures, for smoke, dust, and pollen. A True HEPA filter in a small, weak purifier leaves a big room dirty. A well-built purifier with a strong CADR cleans the room, whatever adjective the box uses.",
+      },
+      {
+        type: "callout",
+        title: "The two numbers to look for",
+        text: "First the CADR, ideally verified by AHAM, then the room size at about 4.8 air changes an hour. Those tell you whether the purifier fits your room. Our [air purifier size calculator](/tools/air-purifier-size-calculator) works out the CADR your room needs.",
+      },
+      { type: "h2", text: "How the purifiers on our shelf describe their filters" },
+      {
+        type: "ul",
+        items: [
+          "[Winix 5530](/products/winix-5530): True HEPA, with a carbon layer and a washable pre-filter.",
+          "[Coway Mighty](/products/coway-mighty-ap-1512hh) and [Coway Airmega 400](/products/coway-airmega-400): True HEPA combined with activated carbon.",
+          "[Levoit Core 300-P](/products/levoit-core-300-p): Levoit calls its filter HEPA-grade, a sealed cylinder with carbon. Judge it by its CADR of 143 for smoke, which fits a small bedroom.",
+          "[Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max): a particle filter plus electrostatic charging, rated at a CADR of 410.",
+        ],
+      },
+      {
+        type: "p",
+        text: "In every case, the CADR on each product page is the number that tells you how well it will clean your room. For the full buying checklist, read [How to choose an air purifier](/guides/how-to-choose-an-air-purifier). For filter care, read [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter).",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-electricity-cost",
+    title: "How much electricity does an air purifier use? Monthly cost by model",
+    description:
+      "How much an air purifier costs to run per month, with the worst-case electricity cost for seven popular models at full power around the clock, how to work out your own cost, and how to lower it.",
+    dek: "Even at full power around the clock, the purifiers on our shelf cost roughly $5 to $10 a month to run at the average US electricity price. On the low speeds most people use day to day, it is far less.",
+    updated: "2026-12-02",
+    minutes: 5,
+    faqs: [
+      {
+        q: "Do air purifiers use a lot of electricity?",
+        a: "No. The purifiers we cover draw between about 37 and 77 watts at most. At about 18 cents per kilowatt-hour, the US average for 2026, that is roughly $5 to $10 a month at full power, running all day, every day. On low speeds the cost is much lower.",
+      },
+      {
+        q: "How do I calculate an air purifier's running cost?",
+        a: "Multiply the watts by the hours it runs per day, divide by 1,000 to get kilowatt-hours, then multiply by your electricity price per kilowatt-hour. For a month, multiply by 30. For example, 56 watts for 24 hours is 1.34 kWh a day, or about 40 kWh a month.",
+      },
+      {
+        q: "Is it cheaper to run a purifier on low all day or on high for a few hours?",
+        a: "Usually on low all day. Fan power rises steeply with speed, so a low setting uses a small fraction of the maximum, and running continuously keeps the air clean instead of catching up. It is also quieter and easier on the filter.",
+      },
+      {
+        q: "Do filters cost more than electricity?",
+        a: "Often, yes. Over a year, replacement filters can cost as much as or more than the electricity, especially for models that use two filters or in homes with smoke or pets. Check the filter price before you buy.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "An air purifier is meant to run all day, so it is fair to ask what that does to the power bill. The short answer: not much. A purifier uses about as much power as a single bright light bulb at full speed, and much less on the low settings it spends most of its time on.",
+      },
+      { type: "h2", text: "Worst-case monthly cost by model" },
+      {
+        type: "p",
+        text: "The table assumes the maximum power each maker lists, running 24 hours a day for 30 days, at 18 cents per kilowatt-hour, close to the US average residential price the EIA expects for 2026. Your real cost will be lower, because nobody runs a purifier on its top speed all day.",
+      },
+      {
+        type: "table",
+        caption: "Electricity at full power, 24/7, 18 cents per kWh",
+        headers: ["Purifier", "Power at most", "Per month", "Per year"],
+        rows: [
+          ["Levoit Core 200S", "37 W", "About $4.80", "About $58"],
+          ["Blueair Blue Pure 211i Max", "46 W", "About $6.00", "About $72"],
+          ["Levoit Vital 200S", "50 W", "About $6.50", "About $79"],
+          ["Levoit Core 300-P", "56 W", "About $7.30", "About $88"],
+          ["Winix 5530", "65 W", "About $8.40", "About $102"],
+          ["Coway Airmega 400", "66 W", "About $8.60", "About $104"],
+          ["Coway Mighty", "77 W", "About $10.00", "About $121"],
+        ],
+      },
+      { type: "h2", text: "Work out your own cost" },
+      {
+        type: "p",
+        text: "Watts × hours per day ÷ 1,000 = kilowatt-hours per day. Multiply by your price per kilowatt-hour from your bill, then by 30 for a month. Prices vary a lot by state, from under 12 cents to over 40, so your own bill is the number to use.",
+      },
+      { type: "h2", text: "How to spend less" },
+      {
+        type: "ul",
+        items: [
+          "Buy the right size. A purifier sized for the room can run on low and still keep up. An undersized one runs on high and costs more.",
+          "Use auto mode. A sensor runs the fan fast only when the air needs it.",
+          "Close the door to the room you are cleaning.",
+          "Keep the pre-filter clean. A clogged filter makes the fan work harder for less air.",
+          "Count filters too. Over a year, replacement filters often cost as much as the electricity.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Efficiency is CADR per watt",
+        text: "The Blueair 211i Max lists a CADR of 410 on 46 watts, while the Coway Mighty lists 233 on 77 watts. If running cost matters, compare how much clean air each purifier delivers for the power it draws, not just the watts.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-200s", "blueair-blue-pure-211i-max", "levoit-core-300-p"],
+        note: "The lowest power draws on our shelf, for a small room, a big room, and a bedroom.",
+      },
+      {
+        type: "p",
+        text: "Wondering whether to leave it on all day? Read [Should you run an air purifier 24/7?](/guides/should-you-run-an-air-purifier-24-7). To size it properly first, use the [air purifier size calculator](/tools/air-purifier-size-calculator).",
+      },
+    ],
+  },
+  {
+    slug: "should-you-run-an-air-purifier-24-7",
+    title: "Should you run an air purifier 24/7? Noise, power, and filter life",
+    description:
+      "Whether to leave an air purifier on all the time: why continuous running works better, what it costs in electricity and filters, how to keep it quiet at night, and when it is fine to turn it off.",
+    dek: "Yes, for most homes. A purifier cleans by changing the room's air over and over, and particles keep coming in. Run it all day on auto or low, use sleep mode at night, and it costs little and stays quiet.",
+    updated: "2026-12-02",
+    minutes: 5,
+    faqs: [
+      {
+        q: "Is it OK to leave an air purifier on all the time?",
+        a: "Yes. Purifiers are designed to run continuously, and that is when they work best. Running all day on auto or a low speed keeps the air clean, costs little in electricity, and is quieter than running on high for short periods.",
+      },
+      {
+        q: "Does running an air purifier 24/7 wear out the filter faster?",
+        a: "The filter fills based on how much dirt it catches, so a cleaner room means a slower-filling filter. Running on low instead of high also spreads the load. Expect to replace main filters roughly on the maker's schedule, sooner with smoke or pets.",
+      },
+      {
+        q: "Should I turn off my air purifier when I leave the house?",
+        a: "You can, but leaving it on low or auto means the room is clean when you get back. If you turn it off, switch it on high for half an hour when you return, then back to auto.",
+      },
+      {
+        q: "Is it safe to run an air purifier overnight?",
+        a: "Yes, for a filter-based purifier in good condition. Use sleep mode, keep the cord and intake clear, and avoid ozone generators entirely. If your model has an ionizer you can switch off, you can choose to turn it off at night.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "A purifier is not like a fan you switch on when you feel hot. Dust, pollen, dander, and smoke keep coming in through doors, clothes, pets, and cooking. A purifier that runs now and then is always catching up. One that runs all day keeps the room clean.",
+      },
+      { type: "h2", text: "Why continuous running works better" },
+      {
+        type: "p",
+        text: "Room sizes for purifiers assume about 4.8 air changes an hour, meaning the purifier pushes the room's whole volume of air through its filters nearly five times every hour. That rate keeps particle levels low only while the machine is running. Turn it off and levels start climbing back within an hour or two.",
+      },
+      {
+        type: "table",
+        caption: "A simple daily routine",
+        headers: ["When", "Setting", "Why"],
+        rows: [
+          ["Day", "Auto, or low to medium", "Keeps up as particles come in"],
+          ["Cooking, cleaning, smoke", "High for 30 to 60 minutes", "Clears a spike quickly"],
+          ["Night", "Sleep mode, display off", "Quiet and dark, still cleaning"],
+          ["Away for the day", "Low or auto", "The room is clean when you return"],
+        ],
+      },
+      { type: "h2", text: "What it costs" },
+      {
+        type: "p",
+        text: "At full power, the purifiers on our shelf cost about $5 to $10 a month to run around the clock at average US electricity prices, and much less on low. The breakdown by model is in [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost).",
+      },
+      { type: "h2", text: "Keeping it quiet at night" },
+      {
+        type: "p",
+        text: "A purifier sized for the room can stay on sleep mode overnight and still keep up. The small Levoits list 24 to 27 dB in sleep mode. If yours is loud at night, it may be too small for the room and running too fast. Check with the [air purifier size calculator](/tools/air-purifier-size-calculator), and read [Is the Levoit Core 300-P quiet enough to sleep with?](/guides/levoit-core-300-p-noise).",
+      },
+      { type: "h2", text: "Filter life" },
+      {
+        type: "p",
+        text: "Running all day does not burn through filters the way people fear. A filter fills with what it catches, and in a room that stays clean there is less to catch at any moment. Clean the pre-filter every few weeks so the main filter does not clog early, and replace the main filter on schedule. Do not wash it: see [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter).",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "winix-5530", "coway-mighty-ap-1512hh"],
+        note: "Purifiers with sleep modes for a bedroom and a living room.",
+      },
+      {
+        type: "p",
+        text: "Where you place it matters as much as how long it runs. See [Where to put an air purifier in a bedroom](/guides/where-to-put-an-air-purifier-in-a-bedroom).",
+      },
+    ],
+  },
+  {
+    slug: "where-to-put-an-air-purifier-in-a-bedroom",
+    title: "Where to put an air purifier in a bedroom (and where not to)",
+    description:
+      "The best place for an air purifier in a bedroom: distance from the bed, clearance around the intake, floor or table, which spots to avoid, and how to keep it quiet and safe at night.",
+    dek: "Put it a few feet from the bed, with a foot of clear space around the intake, where nothing blocks the airflow and the outlet does not blow on your face. Then close the door.",
+    updated: "2026-12-02",
+    minutes: 5,
+    faqs: [
+      {
+        q: "How far should an air purifier be from the bed?",
+        a: "About 3 to 6 feet is a good range. Close enough that it cleans the air around your head, far enough that the outlet does not blow directly on you and the fan noise is softer.",
+      },
+      {
+        q: "Should an air purifier be on the floor or on a table?",
+        a: "Most purifiers are designed to stand on the floor, which suits tower and cylinder models. A small purifier like the Levoit Core 200S can sit on a dresser or nightstand if it is stable. Either way, keep the intake clear.",
+      },
+      {
+        q: "Can I put an air purifier in a corner?",
+        a: "It is better not to. A corner blocks air on two sides and traps the purifier's airflow. If the room leaves no choice, pull it out at least a foot from both walls.",
+      },
+      {
+        q: "Should the bedroom door be open or closed?",
+        a: "Closed. A purifier is sized for one room. With the door open, it tries to clean the hallway and the rest of the home, and the bedroom ends up less clean.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Where you put a purifier changes how well it cleans the air you breathe while you sleep. You do not need a perfect spot, just a few rules: near enough to the bed, clear of obstructions, and not blowing in your face.",
+      },
+      { type: "h2", text: "The good spot" },
+      {
+        type: "ul",
+        items: [
+          "About 3 to 6 feet from the bed, so it cleans the air around your head.",
+          "At least a foot of clear space around the intake, the side or base where air goes in.",
+          "With the outlet aimed across the room or upward, not straight at the pillow.",
+          "On a hard, level surface, so it is stable and the base intake is not blocked by thick carpet.",
+          "Within reach of an outlet without stretching the cord across a walkway.",
+        ],
+      },
+      { type: "h2", text: "Spots to avoid" },
+      {
+        type: "table",
+        caption: "Where not to put a bedroom purifier",
+        headers: ["Spot", "Why"],
+        rows: [
+          ["In a corner or behind furniture", "Blocks the intake and traps the airflow"],
+          ["Against curtains or bedding", "Fabric gets sucked onto the intake"],
+          ["Right next to the bed, outlet facing you", "Drafty, louder, and dries your eyes"],
+          ["Beside a radiator or in direct sun", "Heat is hard on plastics and sensors"],
+          ["Next to a humidifier", "Moisture can dampen the filter"],
+          ["Under a desk or inside a cabinet", "Almost no air reaches it"],
+        ],
+      },
+      { type: "h2", text: "Close the door" },
+      {
+        type: "p",
+        text: "A purifier is rated for one room. With the door open, it tries to clean the hallway and the rest of the home too. Close the door, run it during the day, and the room is cleanest by bedtime. Use sleep mode at night and turn the display off.",
+      },
+      { type: "h2", text: "Pick the right size first" },
+      {
+        type: "p",
+        text: "No placement fixes a purifier that is too small for the room. A 12 by 14 bedroom is 168 square feet and suits the [Levoit Core 300-P](/products/levoit-core-300-p). A larger bedroom suits the [Levoit Vital 200S](/products/levoit-vital-200s) or the [Winix 5530](/products/winix-5530). Check your room with the [air purifier size calculator](/tools/air-purifier-size-calculator), or read [The best air purifier for a small bedroom](/guides/best-air-purifier-small-bedroom).",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "levoit-vital-200s", "levoit-core-200s"],
+        note: "Bedroom-sized purifiers with sleep modes.",
+      },
+      {
+        type: "p",
+        text: "Sharing the room with a cat, a baby, or a pet bird? Read [Air purifier for a bedroom with a cat](/guides/air-purifier-bedroom-with-cat), [Air purifier for a nursery](/guides/air-purifier-nursery), or [Are air purifiers safe for cats and birds?](/guides/are-air-purifiers-safe-for-cats-and-birds).",
+      },
+    ],
+  },
+  {
     slug: "air-purifier-studio-apartment",
     title: "Air purifier for a studio apartment: one machine or two?",
     description:
@@ -436,6 +821,15 @@ export const guides: Guide[] = [
           "Big rooms: [Blueair 211i Max vs Coway Airmega 400](/compare/blueair-211i-max-vs-coway-airmega-400).",
         ],
       },
+      { type: "h2", text: "10. Running costs and filter care" },
+      {
+        type: "ul",
+        items: [
+          "Electricity by model: [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost)",
+          "What the filter label means: [True HEPA vs HEPA-type](/guides/true-hepa-vs-hepa-type).",
+          "Cleaning versus replacing: [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter)",
+        ],
+      },
       {
         type: "products",
         slugs: ["levoit-core-300-p", "winix-5530", "blueair-blue-pure-211i-max"],
@@ -444,7 +838,7 @@ export const guides: Guide[] = [
       {
         type: "callout",
         title: "Where to put it, and how to run it",
-        text: "Put the purifier on the floor with about a foot of clear space around the intake, away from curtains and behind no furniture. Close the door to the room you are cleaning. Run it all day on auto or a low speed, and use sleep mode at night.",
+        text: "Put the purifier on the floor with about a foot of clear space around the intake, away from curtains and behind no furniture. Close the door to the room you are cleaning. Run it all day on auto or a low speed, and use sleep mode at night. More in [Where to put an air purifier in a bedroom](/guides/where-to-put-an-air-purifier-in-a-bedroom) and [Should you run an air purifier 24/7?](/guides/should-you-run-an-air-purifier-24-7)",
       },
       {
         type: "p",
