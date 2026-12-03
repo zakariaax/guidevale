@@ -2,6 +2,191 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "air-purifier-vs-humidifier-vs-dehumidifier",
+    title: "Air purifier vs humidifier vs dehumidifier: which one fixes your problem",
+    description:
+      "The difference between an air purifier, a humidifier, and a dehumidifier, which problems each one solves, the 30 to 50 percent humidity target, and when you need two of them.",
+    dek: "A purifier removes particles and, with carbon, some odors. A humidifier adds moisture to dry air. A dehumidifier takes moisture out of damp air. None does another's job, so start with the problem, and a cheap hygrometer.",
+    updated: "2026-12-03",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Does an air purifier change humidity?",
+        a: "No. An air purifier pulls air through filters and pushes it back out. It does not add or remove moisture. If your air feels dry or damp, you need a humidifier or a dehumidifier, not a purifier.",
+      },
+      {
+        q: "What humidity should a home have?",
+        a: "Health and safety agencies such as the EPA and the Consumer Product Safety Commission suggest keeping indoor relative humidity between about 30 and 50 percent, and below 60 percent. A digital hygrometer costs little and tells you where your home sits.",
+      },
+      {
+        q: "Can I run an air purifier and a humidifier in the same room?",
+        a: "Yes, but keep them a few feet apart and do not point the humidifier's mist at the purifier. Moisture can dampen the filter. Use distilled water in an ultrasonic humidifier so it does not throw mineral dust into the air for the purifier to catch.",
+      },
+      {
+        q: "Which one helps with allergies?",
+        a: "For airborne pollen, dust, and pet dander, an air purifier. For dust mites and mold, which thrive in damp air, a dehumidifier that keeps humidity at or below 50 percent helps most, often alongside a purifier. A humidifier set too high can make both worse.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "These three machines sit next to each other in the store and all promise better air, but they do different jobs. Buying the wrong one is common: a purifier for a musty basement, or a humidifier for a room that is already damp. Here is how to tell which problem you have.",
+      },
+      {
+        type: "table",
+        caption: "What each machine does",
+        headers: ["Machine", "What it does", "Use it for", "It does not"],
+        rows: [
+          ["Air purifier", "Filters particles; carbon catches some odors", "Dust, pollen, pet dander, smoke, cooking smells", "Change humidity or fix mold at its source"],
+          ["Humidifier", "Adds moisture to the air", "Dry winter air, dry skin and throat, static", "Clean the air"],
+          ["Dehumidifier", "Removes moisture from the air", "Damp basements, musty smells, condensation, dust mites", "Filter fine particles"],
+        ],
+      },
+      { type: "h2", text: "Step one: measure the humidity" },
+      {
+        type: "p",
+        text: "Buy a digital hygrometer before you buy anything else. It costs less than a filter and settles the question in a day. Health agencies suggest keeping indoor relative humidity between about 30 and 50 percent, and below 60 percent. Below 30, the air feels dry. Above 50, dust mites thrive, and above 60, moisture starts to collect on cold surfaces, where mold can grow.",
+      },
+      { type: "h2", text: "Match the symptom to the machine" },
+      {
+        type: "table",
+        caption: "Which one you need",
+        headers: ["What you notice", "Likely problem", "What helps"],
+        rows: [
+          ["Sneezing, dust on surfaces, pet hair, smoke", "Particles in the air", "Air purifier"],
+          ["Cooking or litter box smells", "Odor gases", "Air purifier with a real carbon filter"],
+          ["Dry skin, cracked lips, static shocks, humidity under 30%", "Dry air", "Humidifier"],
+          ["Musty smell, condensation on windows, humidity over 60%", "Damp air", "Dehumidifier, and find the source"],
+          ["Allergies that are worse indoors, humidity over 50%", "Dust mites or mold", "Dehumidifier plus an air purifier"],
+        ],
+      },
+      { type: "h2", text: "If you use a humidifier" },
+      {
+        type: "ul",
+        items: [
+          "Do not push humidity past 50 percent. The EPA warns that higher levels can encourage mold and other growth.",
+          "Use distilled water in ultrasonic and cool-mist models. Tap water minerals come out as fine white dust that settles on furniture and gets breathed in.",
+          "Empty and refill the tank daily, and clean it every few days, following the maker's instructions.",
+          "Keep it a few feet from your air purifier, with the mist pointed away from the purifier's intake.",
+        ],
+      },
+      { type: "h2", text: "If you use a dehumidifier" },
+      {
+        type: "p",
+        text: "Set it to about 45 to 50 percent and let its built-in humidistat do the rest. A dehumidifier treats the symptom: if a room is damp because of a leak, poor ventilation, or a wet basement wall, fix that too. A purifier still helps in a damp room, because it catches mold spores and dust in the air, but it will not dry anything.",
+      },
+      {
+        type: "callout",
+        title: "A purifier cannot fix mold",
+        text: "If you can see or smell mold, an air purifier will catch some spores in the air, but the mold keeps growing where it is. Clean it up, fix the moisture, then use a purifier and a dehumidifier to keep the air clear.",
+      },
+      { type: "h2", text: "When you need two" },
+      {
+        type: "p",
+        text: "Many homes do best with a purifier year-round plus one humidity machine for the season: a humidifier for dry winters, a dehumidifier for humid summers or a basement. Size the purifier to the room with the [air purifier size calculator](/tools/air-purifier-size-calculator), and see [How to choose an air purifier](/guides/how-to-choose-an-air-purifier) for the rest.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "winix-5530", "coway-mighty-ap-1512hh"],
+        note: "Purifiers for a bedroom and a living room, each with a carbon layer.",
+      },
+      {
+        type: "p",
+        text: "For allergy season specifically, read [Air purifier for pollen season](/guides/air-purifier-pollen-season). For smells, read [Do you need the carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier).",
+      },
+    ],
+  },
+  {
+    slug: "do-you-need-a-carbon-filter-air-purifier",
+    title: "Do you need the carbon filter? Odors vs particles in an air purifier",
+    description:
+      "What the activated carbon filter in an air purifier does, why HEPA cannot catch odors, why the amount of carbon matters, when you need it, and how each purifier on our shelf handles odors.",
+    dek: "HEPA catches particles. Smells are mostly gases, and gases pass straight through it. Activated carbon is what catches them, and how much carbon a purifier has matters more than whether the box says it has some.",
+    updated: "2026-12-03",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Does a HEPA filter remove odors?",
+        a: "Not really. HEPA catches particles such as dust, pollen, and smoke particles. Most odors are gases, which pass through it. To reduce odors, a purifier needs activated carbon or another material designed to catch gases.",
+      },
+      {
+        q: "Do I need a carbon filter if I only have allergies?",
+        a: "Not for the allergy itself. Pollen, dust, and dander are particles, and the HEPA or particle filter does that work. A thin carbon layer does no harm, but you do not need to pay extra for a heavy carbon filter for allergies alone.",
+      },
+      {
+        q: "How do I know when the carbon filter is used up?",
+        a: "Carbon fills up as it catches odors, and there is no reliable indicator. The usual sign is that smells come back or linger longer than they used to. Replace it on the maker's schedule, or sooner in a home with smoke, cooking, or a litter box.",
+      },
+      {
+        q: "Can an air purifier remove VOCs or smoke smell?",
+        a: "Partly. A purifier with a good amount of carbon can reduce some odors and gases for a while. Thin carbon layers saturate quickly, and no home purifier removes every gas. There is also no standard test or rating for gas removal, unlike CADR for particles.",
+      },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Nearly every purifier listing mentions a carbon filter, and most people assume it is what makes the room smell fresh. Sometimes it does. Often it is a thin layer that helps for a few weeks. Here is what carbon does, and when it is worth caring about.",
+      },
+      { type: "h2", text: "Particles vs gases" },
+      {
+        type: "p",
+        text: "Air pollution indoors comes in two kinds. Particles are tiny solid or liquid bits: dust, pollen, pet dander, mold spores, and the soot in smoke. A HEPA or particle filter catches them. Gases are molecules floating free: cooking smells, litter box ammonia, VOCs from paint and cleaners, and the smell part of smoke. HEPA filters cannot remove gases, which pass right through the filter material. Catching them takes a different material, usually activated carbon.",
+      },
+      {
+        type: "table",
+        caption: "Which filter handles what",
+        headers: ["Problem", "Mostly", "What catches it"],
+        rows: [
+          ["Dust, pollen, pet dander", "Particles", "HEPA or particle filter"],
+          ["Wildfire smoke haze", "Particles, plus odor gases", "HEPA first, carbon for the smell"],
+          ["Cooking smells", "Gases, plus grease particles", "Carbon, plus a range hood"],
+          ["Litter box smell", "Gases (ammonia)", "Carbon"],
+          ["New furniture or paint smell", "Gases (VOCs)", "Carbon, plus fresh air"],
+        ],
+      },
+      { type: "h2", text: "Why the amount of carbon matters" },
+      {
+        type: "p",
+        text: "Carbon works by trapping gas molecules on a huge internal surface. Once that surface fills up, it stops working. A thin carbon sheet or a light dusting of carbon on a mesh can reduce odors for a short time, then saturates. Thicker beds of pellets last longer and do more. The EPA notes that activated carbon filters can be effective if there is a large amount of material in the filter, and California's air board says the same: more carbon works better and lasts longer than a thin layer.",
+      },
+      {
+        type: "callout",
+        title: "There is no CADR for smells",
+        text: "CADR measures particles only. There is no widely used rating for how well a home purifier removes odors or gases, so a maker's odor claims are hard to compare. Look at how much carbon there is, and how often the maker says to replace it.",
+      },
+      { type: "h2", text: "When the carbon filter matters" },
+      {
+        type: "ul",
+        items: [
+          "You need it for a litter box, cooking in an open plan, smoke smell, or a strong-smelling dog. See [Air purifier for litter box smell](/guides/air-purifier-litter-box-smell) and [Air purifier for cooking smells](/guides/air-purifier-cooking-smells-open-kitchen).",
+          "It is a bonus, not the point, for allergies, dust, and pollen. Choose on CADR instead.",
+          "It will not fix a smell at its source. Clean the litter box, use the range hood, and open a window when you can.",
+        ],
+      },
+      { type: "h2", text: "How the purifiers on our shelf handle odors" },
+      {
+        type: "ul",
+        items: [
+          "[Levoit Vital 200S](/products/levoit-vital-200s): a layer of pelleted activated carbon in its single cartridge, aimed at pet homes.",
+          "[Winix 5530](/products/winix-5530): a carbon layer replaced together with the True HEPA, plus a washable pre-filter.",
+          "[Coway Mighty](/products/coway-mighty-ap-1512hh): a separate deodorizing filter that Coway suggests replacing more often than the HEPA.",
+          "[Coway Airmega 400](/products/coway-airmega-400): two Max2 filters combining carbon and True HEPA, one on each side.",
+          "[Levoit Core 300-P](/products/levoit-core-300-p): carbon in the cylinder, with stronger odor cartridges sold separately.",
+          "[Levoit Core 200S](/products/levoit-core-200s): a small carbon layer. Fine for a nursery or desk, not for strong smells.",
+        ],
+      },
+      {
+        type: "products",
+        slugs: ["levoit-vital-200s", "coway-airmega-400", "winix-5530"],
+        note: "Purifiers with more substantial carbon for odors, for a medium room, a large room, and a living room.",
+      },
+      {
+        type: "p",
+        text: "Carbon is not washable; replace it when smells come back. More on that in [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter). Not sure whether your problem is the air or the humidity? Read [Air purifier vs humidifier vs dehumidifier](/guides/air-purifier-vs-humidifier-vs-dehumidifier).",
+      },
+    ],
+  },
+  {
     slug: "can-you-wash-a-hepa-filter",
     title: "Can you wash a HEPA filter? (No. Here is what you can wash)",
     description:
@@ -828,6 +1013,8 @@ export const guides: Guide[] = [
           "Electricity by model: [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost)",
           "What the filter label means: [True HEPA vs HEPA-type](/guides/true-hepa-vs-hepa-type).",
           "Cleaning versus replacing: [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter)",
+          "Odors versus particles: [Do you need the carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier)",
+          "Dry or damp air instead: [Air purifier vs humidifier vs dehumidifier](/guides/air-purifier-vs-humidifier-vs-dehumidifier).",
         ],
       },
       {

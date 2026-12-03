@@ -40,6 +40,8 @@ export const guideImage: Record<string, string> = {
   "air-purifier-electricity-cost": "levoit-core-300-p",
   "true-hepa-vs-hepa-type": "winix-5530",
   "can-you-wash-a-hepa-filter": "coway-mighty-ap-1512hh",
+  "do-you-need-a-carbon-filter-air-purifier": "winix-5530",
+  "air-purifier-vs-humidifier-vs-dehumidifier": "levoit-core-300-p",
   "levoit-core-300-p-noise": "levoit-core-300-p",
   "best-air-purifier-living-room": "winix-5530",
   "winix-plasmawave-on-or-off": "winix-5530",
