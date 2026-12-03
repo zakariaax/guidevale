@@ -76,6 +76,13 @@ export type Comparison = {
   guide: string;
 };
 
+export type GuideSource = {
+  /** What the source is, e.g. "EPA, Guide to Air Cleaners in the Home". */
+  label: string;
+  /** Public URL. Leave out for printed manuals or spec sheets without a stable link. */
+  url?: string;
+};
+
 export type Guide = {
   slug: string;
   title: string;
@@ -85,4 +92,6 @@ export type Guide = {
   minutes: number;
   blocks: GuideBlock[];
   faqs: Faq[];
+  /** Primary sources actually used for this guide, shown at the end. */
+  sources?: GuideSource[];
 };

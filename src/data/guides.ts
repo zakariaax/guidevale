@@ -27,6 +27,11 @@ export const guides: Guide[] = [
         a: "For airborne pollen, dust, and pet dander, an air purifier. For dust mites and mold, which thrive in damp air, a dehumidifier that keeps humidity at or below 50 percent helps most, often alongside a purifier. A humidifier set too high can make both worse.",
       },
     ],
+    sources: [
+      { label: "EPA, Use and Care of Home Humidifiers", url: "https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers" },
+      { label: "U.S. Consumer Product Safety Commission, Dirty Humidifiers May Cause Health Problems (PDF)", url: "https://www.cpsc.gov/s3fs-public/5046.pdf" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+    ],
     blocks: [
       {
         type: "p",
@@ -122,6 +127,11 @@ export const guides: Guide[] = [
         a: "Partly. A purifier with a good amount of carbon can reduce some odors and gases for a while. Thin carbon layers saturate quickly, and no home purifier removes every gas. There is also no standard test or rating for gas removal, unlike CADR for particles.",
       },
     ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "California Air Resources Board, Indoor Air Cleaners for Removal of Odors and Gases", url: "https://ww2.arb.ca.gov/node/45676" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
+    ],
     blocks: [
       {
         type: "p",
@@ -212,6 +222,11 @@ export const guides: Guide[] = [
         a: "Generally no. Water does not restore activated carbon once it has filled up with odors, and it can damage the layer. Replace it when smells start coming back. A few models sell a carbon layer marked washable; follow that maker's instructions only.",
       },
     ],
+    sources: [
+      { label: "EPA, What is a HEPA filter?", url: "https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Owner's manuals for each purifier (filter care sections): Levoit, Winix, Coway, and Blueair" },
+    ],
     blocks: [
       {
         type: "p",
@@ -291,6 +306,11 @@ export const guides: Guide[] = [
         a: "No. HEPA tells you how well the filter catches particles in the air that passes through it. CADR tells you how much cleaned air the whole purifier delivers to the room. A HEPA filter in a weak purifier still leaves the room under-cleaned.",
       },
     ],
+    sources: [
+      { label: "EPA, What is a HEPA filter?", url: "https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
+    ],
     blocks: [
       {
         type: "p",
@@ -364,6 +384,10 @@ export const guides: Guide[] = [
         q: "Do filters cost more than electricity?",
         a: "Often, yes. Over a year, replacement filters can cost as much as or more than the electricity, especially for models that use two filters or in homes with smoke or pets. Check the filter price before you buy.",
       },
+    ],
+    sources: [
+      { label: "U.S. Energy Information Administration, Short-Term Energy Outlook: Electricity", url: "https://www.eia.gov/outlooks/steo/report/elec_coal_renew.php" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
     ],
     blocks: [
       {
@@ -447,6 +471,10 @@ export const guides: Guide[] = [
         a: "Yes, for a filter-based purifier in good condition. Use sleep mode, keep the cord and intake clear, and avoid ozone generators entirely. If your model has an ionizer you can switch off, you can choose to turn it off at night.",
       },
     ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
+    ],
     blocks: [
       {
         type: "p",
@@ -519,6 +547,10 @@ export const guides: Guide[] = [
         q: "Should the bedroom door be open or closed?",
         a: "Closed. A purifier is sized for one room. With the door open, it tries to clean the hallway and the rest of the home, and the bedroom ends up less clean.",
       },
+    ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
     ],
     blocks: [
       {
@@ -900,6 +932,12 @@ export const guides: Guide[] = [
         q: "How often do air purifier filters need replacing?",
         a: "It depends on the model and your air. Main filters on the purifiers we cover are rated at about 6 to 12 months. Smoke, pets, and running all day shorten that. Clean the pre-filter every week or two, and check the replacement price before you buy the machine.",
       },
+    ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "EPA, What is a HEPA filter?", url: "https://www.epa.gov/indoor-air-quality-iaq/what-hepa-filter" },
+      { label: "California Air Resources Board, List of CARB-Certified Air Cleaning Devices", url: "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices" },
+      { label: "Maker specifications for each purifier: Levoit, Winix, Coway, and Blueair product pages and manuals" },
     ],
     blocks: [
       {
@@ -1341,6 +1379,11 @@ export const guides: Guide[] = [
         a: "Yes. Birds, especially cockatiels and cockatoos, shed fine feather dust, and a HEPA filter catches it. Run a mechanical-only machine or one with the ionizer switched off, and keep it a few feet from the cage so the bird is not in a strong draft.",
       },
     ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "California Air Resources Board, Regulation to Limit Ozone Emissions from Indoor Air Cleaning Devices", url: "https://ww2.arb.ca.gov/resources/fact-sheets/californias-regulation-limit-ozone-emissions-indoor-air-cleaning-devices" },
+      { label: "California Air Resources Board, List of CARB-Certified Air Cleaning Devices", url: "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices" },
+    ],
     blocks: [
       {
         type: "p",
@@ -1686,6 +1729,13 @@ export const guides: Guide[] = [
         q: "Should I turn PlasmaWave off around pets or a baby?",
         a: "If you are unsure, turn it off. The purifier's particle and odor cleaning does not depend on it, and turning it off removes the one stage people worry about. People with asthma or other breathing conditions can ask their doctor.",
       },
+    ],
+    sources: [
+      { label: "Winix 5500-2 user manual (PDF)", url: "https://www.winixamerica.com/wp-content/uploads/2024/03/5500-2116102_User-Manual.pdf" },
+      { label: "Winix XLC user manual (PDF, hosted by Filters Fast)", url: "https://www.filtersfast.com/ProdImages/PDF/Winix-XLC-User-Manual.pdf" },
+      { label: "California Air Resources Board, Regulation to Limit Ozone Emissions from Indoor Air Cleaning Devices", url: "https://ww2.arb.ca.gov/resources/fact-sheets/californias-regulation-limit-ozone-emissions-indoor-air-cleaning-devices" },
+      { label: "California Air Resources Board, List of CARB-Certified Air Cleaning Devices", url: "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
     ],
     blocks: [
       {

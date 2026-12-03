@@ -96,6 +96,30 @@ export default async function GuidePage({ params }: Props) {
         <h2 className="font-heading text-3xl tracking-tight">Questions</h2>
         <FaqList faqs={guide.faqs} />
       </section>
+
+      {guide.sources && guide.sources.length > 0 ? (
+        <section className="mt-10 max-w-3xl rounded-3xl border border-border bg-card p-5">
+          <h2 className="font-heading text-2xl">Sources</h2>
+          <ul className="mt-3 space-y-2 text-sm leading-7 text-muted-foreground">
+            {guide.sources.map((source) => (
+              <li key={source.label}>
+                {source.url ? (
+                  <a
+                    href={source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline decoration-border underline-offset-4 hover:text-foreground"
+                  >
+                    {source.label}
+                  </a>
+                ) : (
+                  source.label
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
     </article>
   );
 }
