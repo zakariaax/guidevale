@@ -1663,9 +1663,13 @@ export const guides: Guide[] = [
     description:
       "What PlasmaWave does on the Winix 5530 and 5500-2, what Winix and California's air board say about ozone, and how to run the purifier with it off.",
     dek: "PlasmaWave is Winix's ionizer stage. It is certified under California's ozone limit and it has its own off button. Whether to use it is a judgment call, and the purifier still cleans without it.",
-    updated: "2026-11-30",
+    updated: "2026-12-03",
     minutes: 5,
     faqs: [
+      {
+        q: "What does the P button on a Winix air purifier do?",
+        a: "The button marked P or PlasmaWave turns the PlasmaWave ionizer stage on and off. A PlasmaWave indicator light on the panel shows whether it is on. It does not change the fan speed or the filters, which keep cleaning either way.",
+      },
       {
         q: "Does the Winix 5530 still work with PlasmaWave off?",
         a: "Yes. The pre-filter, carbon, and True HEPA keep working with PlasmaWave off. Those mechanical stages are what the published CADR and room size describe.",
@@ -1676,7 +1680,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Does PlasmaWave stay off after I turn it off?",
-        a: "Check after a power cut or after unplugging the unit. Some owners report that their Winix switches PlasmaWave back on when it powers up. If you want it off, look at the indicator whenever the purifier restarts.",
+        a: "Not always. Winix manuals for several models say PlasmaWave is enabled by default whenever the unit is powered on, so it can come back on after a power cut or after you unplug it. If you want it off, check the PlasmaWave indicator whenever the purifier restarts.",
       },
       {
         q: "Should I turn PlasmaWave off around pets or a baby?",
@@ -1687,6 +1691,20 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "Every Winix tower on the Guidevale shelf, the [Winix 5530](/products/winix-5530) and the older [Winix 5500-2](/products/winix-5500-2), has a button marked PlasmaWave. It is the question owners ask most after setup: what is it, is it safe, and does the purifier work without it?",
+      },
+      { type: "h2", text: "What the P button does" },
+      {
+        type: "p",
+        text: "If your Winix has a button marked P or PlasmaWave, it switches the PlasmaWave stage on and off. Press it while the purifier is running, and the PlasmaWave indicator light on the panel shows whether the stage is on or off. On models with a remote, the same switch is on the remote. The button does not change the fan speed, the auto mode, or the filters. Those keep cleaning whether PlasmaWave is on or off.",
+      },
+      {
+        type: "ul",
+        items: [
+          "PlasmaWave light on: the ionizer stage is running.",
+          "PlasmaWave light off: only the pre-filter, carbon, and True HEPA are working, which is what the CADR on the box measures.",
+          "After unplugging or a power cut: check the light again. Winix manuals for several models say PlasmaWave turns on by default at power-up.",
+          "In sleep mode: on some newer Winix models, PlasmaWave switches off automatically and can be turned back on.",
+        ],
       },
       { type: "h2", text: "What PlasmaWave is" },
       {
