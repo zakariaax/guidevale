@@ -1802,9 +1802,13 @@ export const guides: Guide[] = [
     description:
       "The Coway Airmega Mighty AP-1512HH filter schedule: washable pre-filter, carbon deodorizing filter every 6 months, True HEPA every 12 months, and how to keep it running well.",
     dek: "The Mighty runs on three layers with three different schedules. Knowing which is which saves you from replacing a filter early, or running one long after it stopped working.",
-    updated: "2026-11-30",
+    updated: "2026-12-04",
     minutes: 5,
     faqs: [
+      {
+        q: "Which replacement filter does the Coway Mighty use?",
+        a: "The Coway Airmega Mighty AP-1512HH uses Coway's AP-1512HH replacement filter set, which is also sold for the Airmega 200M. The standard genuine set carries part number 3304899 and holds one True HEPA filter and two carbon filters. Third-party sets often say they replace 3304899.",
+      },
       {
         q: "How often do you change the Coway AP-1512HH filters?",
         a: "Coway's schedule is to clean the pre-filter every 2 to 4 weeks, replace the carbon deodorizing filter about every 6 months, and replace the True HEPA filter about every 12 months. Heavy smoke, pets, or cooking can shorten both.",
@@ -1826,6 +1830,20 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "The [Coway Airmega Mighty AP-1512HH](/products/coway-mighty-ap-1512hh) stacks a washable pre-filter, a carbon deodorizing filter, and a True HEPA filter, plus a bipolar ionizer stage. The carbon and the HEPA wear out at different speeds, which is why the Mighty asks for more attention than a one-cartridge purifier.",
+      },
+      { type: "h2", text: "Which filter does the Coway Mighty use?" },
+      {
+        type: "p",
+        text: "The Mighty takes Coway's AP-1512HH replacement filter set, the same set sold for the Airmega 200M. The standard genuine set is part number 3304899: one True HEPA filter and two carbon deodorizing filters, which covers about a year. Coway has also sold variants of the set, such as Allergen, Pet and Intense Smoke versions, with their own part numbers, so check the box says AP-1512HH or 200M before you buy.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fits: Airmega Mighty AP-1512HH and Airmega 200M.",
+          "Genuine set: 1 True HEPA + 2 carbon filters (part 3304899).",
+          "Replace the HEPA about every 12 months and each carbon filter about every 6 months.",
+          "The pre-filter is permanent: wash it, don't buy it.",
+        ],
       },
       { type: "h2", text: "The schedule" },
       {
@@ -2062,9 +2080,17 @@ export const guides: Guide[] = [
     description:
       "The difference between the Levoit Core 300, Core 300S, and Core 300-P: sensor, app, auto mode, power, filters, and which one to buy for a bedroom.",
     dek: "Three names, one body. The S adds a sensor and an app. The P is the version on the shelf now. The filters fit across the family, and the room size barely moves.",
-    updated: "2026-11-29",
-    minutes: 5,
+    updated: "2026-12-04",
+    minutes: 6,
     faqs: [
+      {
+        q: "What is the difference between the Levoit Core 300S and 300-P?",
+        a: "The Core 300S has an air-quality sensor, an auto mode, and the VeSync app. The Core 300-P has none of those: you control it with buttons. Both are the same size, clean a room of about the same size, and use the same filter family.",
+      },
+      {
+        q: "What is the Levoit 300X?",
+        a: "Usually the Levoit Eleva 300X, a newer model from a different line, not a Core 300. RTINGS, which tested both, rates it a slight improvement over the Core 300S. If a listing says 300X, compare it as its own purifier, not as a Core 300 variant.",
+      },
       {
         q: "What does the S mean on the Levoit Core 300S?",
         a: "Smart. The Core 300S adds the VeSync app, an air-quality sensor, and an auto mode that changes the fan speed on its own. The plain Core 300 and the Core 300-P are controlled with buttons only.",
@@ -2086,6 +2112,20 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "Levoit's small cylinder purifier comes in enough versions that shoppers often compare two listings that are the same machine. Here is what actually differs, so you can open the right one.",
+      },
+      { type: "h2", text: "Levoit Core 300S vs 300-P: the one difference that matters" },
+      {
+        type: "p",
+        text: "The Core 300S is smart and the Core 300-P is not. The 300S adds an air-quality sensor, an auto mode that changes the fan speed by itself, and control from the VeSync app; the 300-P is buttons only. Size, room rating, and filters are close enough that the choice comes down to whether you want the fan to react on its own or stay exactly where you set it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Pick the Core 300S if you want auto mode, schedules, or to control it from your phone.",
+          "Pick the Core 300-P if you want a simple bedroom purifier that never changes speed by itself.",
+          "Core 300S-P: the current version of the 300S, with the same smart features. The filters are labeled for both 300-P and 300S-P.",
+          "Levoit 300X: usually the Eleva 300X, a separate newer model rather than a Core 300 variant. Compare it on its own specs.",
+        ],
       },
       { type: "h2", text: "The short version" },
       {
