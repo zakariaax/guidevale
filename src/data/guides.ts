@@ -828,13 +828,17 @@ export const guides: Guide[] = [
   },
   {
     slug: "air-purifier-cooking-smells-open-kitchen",
-    title: "Air purifier for cooking smells in an open kitchen",
+    title: "Air purifier for cooking smoke and smells in an open kitchen",
     description:
-      "What an air purifier can do about cooking smells and smoke in an open-plan kitchen, why the range hood comes first, how to size the purifier, where to place it, and why the carbon filter matters.",
+      "Does an air purifier help with cooking smoke and kitchen smells? Yes, if it has HEPA for smoke and real carbon for odors. Why the range hood comes first, how to size the purifier for an open kitchen, and where to place it.",
     dek: "In an open kitchen, cooking smoke and smell spread into the living room in minutes. The range hood is the first line: it removes them at the stove. A purifier with a real carbon layer handles what escapes, if it is sized for the whole open space.",
-    updated: "2026-12-01",
-    minutes: 6,
+    updated: "2026-12-04",
+    minutes: 7,
     faqs: [
+      {
+        q: "Does an air purifier help with cooking smoke?",
+        a: "Yes. A HEPA filter catches the fine smoke and grease particles from frying and searing, and a sensor model speeds up on its own when you cook. It works best as a second step after a range hood, and it needs a carbon layer as well if you also want the smell gone.",
+      },
       {
         q: "Do air purifiers remove cooking smells?",
         a: "Partly. Cooking smells are gases, so only the activated carbon layer reduces them, and a thin carbon layer fills quickly. A HEPA filter catches the smoke and grease particles. The best results come from using a range hood while cooking and running a purifier with a real carbon layer afterwards.",
@@ -856,6 +860,20 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "Frying, searing, and roasting fill the air with fine particles, grease, and smells. In a closed kitchen they mostly stay put. In an open plan they drift into the sofa and curtains within minutes. A purifier helps, but it is the second tool, not the first.",
+      },
+      { type: "h2", text: "Does an air purifier help with cooking smoke?" },
+      {
+        type: "p",
+        text: "Yes, with two conditions. Cooking smoke is mostly fine particles, and a HEPA filter is built to catch exactly that, so a purifier clears the haze from frying and searing faster than the room would on its own. Smells are gases, though, so the purifier also needs a real activated carbon layer, and it should be sized for the whole open space, not just the kitchen corner.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Smoke and grease particles: HEPA handles them.",
+          "Cooking smells: only the carbon layer helps, and it fills up faster in a kitchen.",
+          "Gas-stove fumes (nitrogen dioxide): a purifier does not reliably remove them. Vent outside.",
+          "Best routine: hood on before you cook, purifier on high during cooking and for an hour after.",
+        ],
       },
       { type: "h2", text: "The range hood comes first" },
       {
@@ -1355,13 +1373,17 @@ export const guides: Guide[] = [
   },
   {
     slug: "are-air-purifiers-safe-for-cats-and-birds",
-    title: "Are air purifiers safe for cats and birds?",
+    title: "Are air purifiers good and safe for cats and birds?",
     description:
-      "Which air purifiers are safe around cats, dogs, and pet birds: why HEPA filtration is fine, why ionizers and ozone generators are the concern, and what to check on Winix, Coway, and Levoit models.",
+      "Is an air purifier good for cats? Yes: HEPA filters cut airborne cat allergen and fur. Which purifiers are safe around cats and pet birds, why ionizers and ozone are the concern, and what to check on Winix, Coway, and Levoit models.",
     dek: "A purifier that only pushes air through filters adds nothing to the room. The risk comes from the extras: ozone generators, ionizers, and similar stages. Birds are the most sensitive pets of all.",
-    updated: "2026-11-30",
-    minutes: 6,
+    updated: "2026-12-04",
+    minutes: 7,
     faqs: [
+      {
+        q: "Is an air purifier good for cats?",
+        a: "Yes, for the people and the home. A HEPA purifier catches floating fur and the fine dander that carries cat allergen, and a carbon layer helps with litter smell. It does not harm the cat, as long as it only filters. Skip ozone generators, and turn off any ionizer if you also keep birds.",
+      },
       {
         q: "Is a HEPA air purifier safe for cats?",
         a: "A purifier that cleans only with a pre-filter, carbon, and HEPA filter releases nothing into the room, so it is safe to run around cats. Keep the cord out of reach of chewers and keep the cat from sleeping on the air outlet.",
@@ -1381,6 +1403,8 @@ export const guides: Guide[] = [
     ],
     sources: [
       { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Effect of HEPA air cleaning on airborne cat, dog, and mite allergen in homes (2022 study)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC9022093" },
+      { label: "Does air filtration work for cat allergen exposure? (Current Allergy and Asthma Reports, 2020 review)", url: "https://pubmed.ncbi.nlm.nih.gov/32409912/" },
       { label: "California Air Resources Board, Regulation to Limit Ozone Emissions from Indoor Air Cleaning Devices", url: "https://ww2.arb.ca.gov/resources/fact-sheets/californias-regulation-limit-ozone-emissions-indoor-air-cleaning-devices" },
       { label: "California Air Resources Board, List of CARB-Certified Air Cleaning Devices", url: "https://ww2.arb.ca.gov/list-carb-certified-air-cleaning-devices" },
     ],
@@ -1388,6 +1412,20 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "Pet owners buy purifiers for the dander, the fur, and the smell, then wonder whether the machine itself is safe for the animals. The short answer depends on what the purifier does besides filtering.",
+      },
+      { type: "h2", text: "Is an air purifier good for cats?" },
+      {
+        type: "p",
+        text: "Yes. A HEPA air purifier is good for a home with cats, and safe for the cat, as long as it cleans with filters only. The pre-filter catches floating fur, the HEPA filter catches the fine dander that carries Fel d 1, the main cat allergen, and a carbon layer helps with litter-box smell. In a 2022 study in real homes, HEPA air cleaning cut airborne cat allergen by a median of about 77 percent.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Good for: cat allergies, floating fur, dander, and some litter smell.",
+          "Not a fix for: hair already on the floor and sofa (that is the vacuum's job) or a dirty litter box.",
+          "Safe for the cat: filters-only machines add nothing to the air. Avoid ozone generators.",
+          "Results on allergy symptoms vary, so pair it with regular cleaning and, if allergies are strong, a cat-free bedroom.",
+        ],
       },
       { type: "h2", text: "Filters are safe. Emissions are the question." },
       {

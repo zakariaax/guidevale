@@ -67,7 +67,7 @@ export const airProducts: Product[] = [
     spotlight: true,
     hero: false,
     plate: "purifier",
-    updated: "2026-11-22",
+    updated: "2026-12-04",
     searchQuery: "Coway Airmega AP-1512HH Mighty air purifier",
     asin: "B01728NLRG",
     verdict: "The square purifier that runs itself, for a medium room where you want the fan to notice the air.",
@@ -102,6 +102,18 @@ export const airProducts: Product[] = [
       { label: "Size", value: "About 16.8 × 18.3 × 9.6 in, 12.3 lb" },
     ],
     faqs: [
+      {
+        q: "What is the difference between the Coway AP-1512HH and the AP-1512HHS?",
+        a: "Same body and filters; the AP-1512HHS adds Wi-Fi and Coway's IoCare app, so you can check air quality and control it from your phone. The AP-1512HH, the Mighty, has buttons only.",
+      },
+      {
+        q: "What does AP-1512HH(W) mean?",
+        a: "The (W) marks the white version of the Mighty. The machine is also sold in black. Color is the only difference, and both use the same AP-1512HH filter set.",
+      },
+      {
+        q: "Is there a newer Coway Mighty?",
+        a: "Yes. Coway now also sells the Airmega Mighty2. RTINGS, which tested both, rates the Mighty2 as an improvement, especially for quiet overnight use. The original AP-1512HH stays popular because it is widely sold and its filters are easy to find.",
+      },
       {
         q: "Why do people still buy this instead of a newer smart tower?",
         a: "Because the sensor-and-stop behavior is the product. A newer tower with a higher CADR can be the right buy for a bigger room. In a medium room, a machine that has been serviceable for years, with filters you can still find, is a calmer purchase than a new app.",
