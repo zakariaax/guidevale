@@ -4,7 +4,6 @@ import { AmazonButton } from "@/components/amazon-button";
 import { ComparisonCard } from "@/components/comparison-card";
 import { DealCard, tierLabel } from "@/components/deal-card";
 import { DeskFeed, type FeedTab } from "@/components/desk-feed";
-import { EventBanner } from "@/components/event-banner";
 import { GuideCard } from "@/components/guide-card";
 import { JsonLd } from "@/components/json-ld";
 import { ProductImage } from "@/components/product-image";
@@ -86,14 +85,6 @@ export default function HomePage() {
             url: abs(`/products/${product.slug}`),
           })),
         }}
-      />
-
-      <EventBanner
-        endsAt="2026-12-01T12:00:00Z"
-        label="BLACK FRIDAY · NOV 27–30"
-        text="A deal badge is not a discount. Check what the item usually sells for before you trust the percentage."
-        href="/guides/read-a-discount"
-        cta={`${getGuide("read-a-discount")?.minutes ?? 8}-minute check`}
       />
 
       <section className="mt-6 grid grid-cols-1 gap-6 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-stretch">
