@@ -198,13 +198,17 @@ export const guides: Guide[] = [
   },
   {
     slug: "can-you-wash-a-hepa-filter",
-    title: "Can you wash a HEPA filter? (No. Here is what you can wash)",
+    title: "Can you wash a HEPA filter? How to clean one the right way",
     description:
-      "Why you should not wash or rinse a HEPA filter, which parts of an air purifier you can clean, how to clean a pre-filter, and when to replace the main filter instead.",
+      "Why you should not wash or rinse a HEPA filter, how to clean a HEPA filter safely, whether you can wash a carbon filter, how to clean a pre-filter, and when to replace the main filter instead.",
     dek: "Water damages the fine fibers that make a HEPA filter work, and a damp filter can grow mold. Wash the pre-filter, vacuum the outside of the main filter if the maker allows it, and replace the HEPA on schedule.",
-    updated: "2026-12-02",
-    minutes: 5,
+    updated: "2026-12-05",
+    minutes: 6,
     faqs: [
+      {
+        q: "How do you clean a HEPA filter?",
+        a: "Unplug the purifier, take the filter outside, and remove loose dust by tapping the frame gently or vacuuming the intake side with a soft brush on low suction. Do not press into the pleats and do not use water, unless the label says washable or permanent. If the filter is grey all over or smells, replace it.",
+      },
       {
         q: "Can you wash a HEPA filter with water?",
         a: "No, unless the maker clearly labels it washable or permanent. Water can damage the dense fibers and the glue that seals the filter, which lets particles slip through, and a filter that stays damp can grow mold. Replace a standard HEPA filter instead of washing it.",
@@ -247,6 +251,32 @@ export const guides: Guide[] = [
           ["Carbon filter", "Replace when smells come back", "Often with the HEPA, sometimes sooner"],
           ["Housing and grilles", "Wipe with a dry or slightly damp cloth, unplugged", "Monthly"],
         ],
+      },
+      { type: "h2", text: "How to clean a HEPA filter the right way" },
+      {
+        type: "p",
+        text: "You can clean a standard HEPA filter, but only dry and only on the outside. That removes the loose layer of dust and fur that sits on the surface. It does not remove the fine particles trapped deep inside, so cleaning stretches a filter's life a little; it does not reset it.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Unplug the purifier and take the filter out. Do it outside or over a bin, because dust will fall.",
+          "Tap the frame gently against your hand to shake loose dust off the surface.",
+          "Vacuum the side that faces the room (the intake side) with a soft brush attachment on low suction. Move along the pleats, never into them.",
+          "No water, no soap, no compressed air. Air blasts and pressure can tear the fibers.",
+          "Put it back the right way round. Most filters have an arrow or a tab that shows which side faces out.",
+          "Replace it if it is grey all over, smells musty, or the purifier still runs loud and slow after cleaning.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Washable or permanent HEPA is different",
+        text: "A few purifiers use a filter labeled washable or permanent. Only those can be rinsed, and only the way the manual says: usually cold water, no soap, and a full day to dry before it goes back in. If the label does not say washable, treat it as not washable.",
+      },
+      { type: "h2", text: "Can you wash a carbon filter?" },
+      {
+        type: "p",
+        text: "No, in almost every purifier. Activated carbon traps odor and gas molecules in its pores, and water does not empty them, so a washed carbon filter does not smell-proof the room again. Water can also make the carbon clump or crumble. Replace it when smells start coming back. A few models sell a carbon layer marked washable; follow that maker's instructions only. For how carbon works, read [Do you need a carbon filter in an air purifier?](/guides/do-you-need-a-carbon-filter-air-purifier).",
       },
       { type: "h2", text: "How to clean a pre-filter" },
       {
@@ -363,11 +393,15 @@ export const guides: Guide[] = [
     slug: "air-purifier-electricity-cost",
     title: "How much electricity does an air purifier use? Monthly cost by model",
     description:
-      "How much an air purifier costs to run per month, with the worst-case electricity cost for seven popular models at full power around the clock, how to work out your own cost, and how to lower it.",
+      "How much electricity an air purifier uses (about 35 to 80 watts, 27 to 55 kWh a month at full power), what it costs per month for seven popular models, how to work out your own cost, and how to lower it.",
     dek: "Even at full power around the clock, the purifiers on our shelf cost roughly $5 to $10 a month to run at the average US electricity price. On the low speeds most people use day to day, it is far less.",
-    updated: "2026-12-02",
+    updated: "2026-12-05",
     minutes: 5,
     faqs: [
+      {
+        q: "How much electricity does an air purifier use?",
+        a: "About 35 to 80 watts at full speed for the home purifiers we cover, and much less on low. At full speed around the clock that is roughly 27 to 55 kilowatt-hours a month.",
+      },
       {
         q: "Do air purifiers use a lot of electricity?",
         a: "No. The purifiers we cover draw between about 37 and 77 watts at most. At about 18 cents per kilowatt-hour, the US average for 2026, that is roughly $5 to $10 a month at full power, running all day, every day. On low speeds the cost is much lower.",
@@ -394,6 +428,24 @@ export const guides: Guide[] = [
         type: "p",
         text: "An air purifier is meant to run all day, so it is fair to ask what that does to the power bill. The short answer: not much. A purifier uses about as much power as a single bright light bulb at full speed, and much less on the low settings it spends most of its time on.",
       },
+      { type: "h2", text: "How much electricity does an air purifier use?" },
+      {
+        type: "p",
+        text: "A home air purifier uses about 35 to 80 watts at full speed, and much less on low. Run at full speed all day, every day, that is about 27 to 55 kilowatt-hours a month, or roughly $5 to $10 at the average US price of about 18 cents per kilowatt-hour.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Smallest models on our shelf: 37 watts at most, about 27 kWh a month at full power around the clock.",
+          "Large-room models: 65 to 77 watts at most, about 47 to 55 kWh a month.",
+          "On low or auto, the real use is a fraction of these figures, because fan power drops steeply as the speed drops.",
+        ],
+      },
+      { type: "h2", text: "Do air purifiers use a lot of electricity?" },
+      {
+        type: "p",
+        text: "No. Even the most power-hungry purifier we cover draws less than an old 100-watt light bulb at full speed, and far less than a space heater, which can draw around 1,500 watts. For most homes, a purifier adds a few dollars a month to the bill, and replacement filters usually cost more over a year than the electricity does.",
+      },
       { type: "h2", text: "Worst-case monthly cost by model" },
       {
         type: "p",
@@ -402,15 +454,15 @@ export const guides: Guide[] = [
       {
         type: "table",
         caption: "Electricity at full power, 24/7, 18 cents per kWh",
-        headers: ["Purifier", "Power at most", "Per month", "Per year"],
+        headers: ["Purifier", "Power at most", "kWh per month", "Per month", "Per year"],
         rows: [
-          ["Levoit Core 200S", "37 W", "About $4.80", "About $58"],
-          ["Blueair Blue Pure 211i Max", "46 W", "About $6.00", "About $72"],
-          ["Levoit Vital 200S", "50 W", "About $6.50", "About $79"],
-          ["Levoit Core 300-P", "56 W", "About $7.30", "About $88"],
-          ["Winix 5530", "65 W", "About $8.40", "About $102"],
-          ["Coway Airmega 400", "66 W", "About $8.60", "About $104"],
-          ["Coway Mighty", "77 W", "About $10.00", "About $121"],
+          ["Levoit Core 200S", "37 W", "About 27", "About $4.80", "About $58"],
+          ["Blueair Blue Pure 211i Max", "46 W", "About 33", "About $6.00", "About $72"],
+          ["Levoit Vital 200S", "50 W", "About 36", "About $6.50", "About $79"],
+          ["Levoit Core 300-P", "56 W", "About 40", "About $7.30", "About $88"],
+          ["Winix 5530", "65 W", "About 47", "About $8.40", "About $102"],
+          ["Coway Airmega 400", "66 W", "About 48", "About $8.60", "About $104"],
+          ["Coway Mighty", "77 W", "About 55", "About $10.00", "About $121"],
         ],
       },
       { type: "h2", text: "Work out your own cost" },

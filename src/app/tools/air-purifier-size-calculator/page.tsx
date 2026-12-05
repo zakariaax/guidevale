@@ -11,12 +11,30 @@ import { getProduct } from "@/lib/catalog";
 import { abs, formatDeskDate, siteAuthor, siteOrigin } from "@/lib/site";
 
 const PATH = "/tools/air-purifier-size-calculator";
-const UPDATED = "2026-11-30";
-const TITLE = "Air purifier size calculator: what CADR does your room need?";
+const UPDATED = "2026-12-05";
+const TITLE = "Air purifier room size calculator: what CADR does your room need?";
 const DESCRIPTION =
   "Free air purifier size calculator. Enter your room's length, width, and ceiling height to get the CADR you need for everyday air, allergies, pets, or wildfire smoke, and the purifiers that fit.";
 
+const sizeTable: [number, number, number][] = [
+  [100, 64, 100],
+  [150, 96, 150],
+  [200, 128, 200],
+  [250, 160, 250],
+  [300, 192, 300],
+  [400, 256, 400],
+  [500, 320, 500],
+];
+
 const faqs: Faq[] = [
+  {
+    q: "How do I measure my room for an air purifier?",
+    a: "Measure the floor's length and width in feet, wall to wall, and multiply them for the square footage. Measure the ceiling height too, since a high ceiling means more air. In an open plan, measure the whole connected space the air moves through, not just the corner where the purifier will sit.",
+  },
+  {
+    q: "What size air purifier do I need for a 250 square foot room?",
+    a: "Under an 8-foot ceiling, look for a smoke CADR of about 160 for everyday air, allergies, and pets, or about 250 for heavy wildfire smoke.",
+  },
   {
     q: "How do I know what size air purifier I need?",
     a: "Multiply the room's length by its width to get the floor area, then choose a purifier whose smoke CADR is at least about two-thirds of that number under an 8-foot ceiling. That gives about 4.8 air changes an hour. The calculator does the math for any ceiling height.",
@@ -148,6 +166,53 @@ export default function AirPurifierCalculatorPage() {
           The formula is CADR = length × width × ceiling height × air changes per hour ÷ 60, all in feet. The purifier
           suggestions compare that number with each machine&apos;s smoke CADR, the most demanding of the three ratings.
         </p>
+
+        <h2 className="font-heading pt-4 text-3xl tracking-tight">How to measure your room for an air purifier</h2>
+        <ul className="list-disc space-y-2 pl-6">
+          <li>
+            <strong>Floor area:</strong> measure the length and width in feet, wall to wall, and multiply them. A 12 by 14
+            foot bedroom is 168 square feet.
+          </li>
+          <li>
+            <strong>Ceiling height:</strong> measure it too. Most charts assume 8 feet; a 10-foot ceiling holds 25 percent
+            more air, so it needs 25 percent more CADR.
+          </li>
+          <li>
+            <strong>Open plans:</strong> measure the whole connected space the air moves through, such as a kitchen and
+            living room together, not only the spot where the purifier will stand.
+          </li>
+          <li>
+            <strong>Doors:</strong> if you will keep the door closed, size for that room alone. If it stays open to a
+            hallway, size up.
+          </li>
+        </ul>
+
+        <h2 className="font-heading pt-4 text-3xl tracking-tight">Air purifier room size chart</h2>
+        <p>
+          Quick answers for an 8-foot ceiling, using the same math as the calculator. Pick a purifier whose smoke CADR is at
+          least the number in the column that fits your goal.
+        </p>
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse text-left text-base">
+            <caption className="sr-only">CADR needed by room size, 8-foot ceiling</caption>
+            <thead>
+              <tr className="border-b border-border">
+                <th className="py-2 pr-4 font-semibold">Room size</th>
+                <th className="py-2 pr-4 font-semibold">Everyday, allergies, pets</th>
+                <th className="py-2 font-semibold">Wildfire smoke</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sizeTable.map(([area, everyday, smoke]) => (
+                <tr key={area} className="border-b border-border/60">
+                  <td className="py-2 pr-4">{area} sq ft</td>
+                  <td className="py-2 pr-4">CADR {everyday}+</td>
+                  <td className="py-2">CADR {smoke}+</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">Why not use the room size on the box?</h2>
         <p>
