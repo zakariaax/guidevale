@@ -901,7 +901,7 @@ export const guides: Guide[] = [
       },
       {
         q: "Does an air purifier remove gas stove fumes?",
-        a: "Not the gases. Gas stoves release nitrogen dioxide, which a standard HEPA and carbon purifier does not reliably remove. Use a range hood that vents outside and open a window while cooking. The purifier helps with the smoke and fine particles from cooking.",
+        a: "Only partly. Gas stoves release nitrogen dioxide, and in home studies purifiers with HEPA and carbon filters lowered it by about 20 to 36 percent, which is useful but not enough on its own. Use a range hood that vents outside and open a window while cooking. The purifier also catches the smoke and fine particles.",
       },
       {
         q: "What size air purifier do I need for an open kitchen and living room?",
@@ -923,7 +923,7 @@ export const guides: Guide[] = [
         items: [
           "Smoke and grease particles: HEPA handles them.",
           "Cooking smells: only the carbon layer helps, and it fills up faster in a kitchen.",
-          "Gas-stove fumes (nitrogen dioxide): a purifier does not reliably remove them. Vent outside.",
+          "Gas-stove fumes (nitrogen dioxide): a carbon layer lowers them only partly. Vent outside first.",
           "Best routine: hood on before you cook, purifier on high during cooking and for an hour after.",
         ],
       },
@@ -935,7 +935,7 @@ export const guides: Guide[] = [
       {
         type: "callout",
         title: "Gas stoves",
-        text: "Gas burners release nitrogen dioxide, a gas that ordinary purifiers do not reliably remove. If you cook on gas, use a hood that vents outside, open a window while cooking, and treat the purifier as help with particles, not gases.",
+        text: "Gas burners release nitrogen dioxide. A purifier with a real carbon layer lowers it only partly, and HEPA alone does nothing for it. If you cook on gas, use a hood that vents outside and open a window while cooking. The numbers and steps are in [Do air purifiers help with gas stove fumes?](/guides/air-purifier-gas-stove).",
       },
       { type: "h2", text: "Carbon does the smell work" },
       {
@@ -966,6 +966,117 @@ export const guides: Guide[] = [
       {
         type: "p",
         text: "Comparing the two big-room options? Read [Blueair 211i Max vs Coway Airmega 400](/compare/blueair-211i-max-vs-coway-airmega-400). Living in a studio where the kitchen and bed share the air? Read [Air purifier for a studio apartment](/guides/air-purifier-studio-apartment).",
+      },
+    ],
+  },
+  {
+    slug: "air-purifier-gas-stove",
+    title: "Do air purifiers help with gas stove fumes? What works for nitrogen dioxide",
+    description:
+      "Does an air purifier remove gas stove fumes? A HEPA and carbon purifier cut indoor nitrogen dioxide by about 20 to 36 percent in home studies, but venting outside does more. What to use, in what order, and what a purifier cannot remove.",
+    dek: "Gas burners release nitrogen dioxide and fine particles every time you cook. A purifier with a real carbon layer lowers both, and two home studies measured it. It is still the second step. Air that leaves the house through a hood or a window does more, and nothing in a purifier removes carbon monoxide.",
+    updated: "2026-12-07",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Do air purifiers remove gas stove fumes?",
+        a: "Partly. In a Baltimore study, purifiers with HEPA and carbon filters lowered kitchen nitrogen dioxide by 27 percent right away and about 20 percent after three months. A 2025 Massachusetts study measured a 36 percent drop. The HEPA layer catches the fine particles, and the carbon layer handles part of the nitrogen dioxide. Venting the air outside still comes first.",
+      },
+      {
+        q: "Does a HEPA filter remove nitrogen dioxide?",
+        a: "No. Nitrogen dioxide is a gas, and HEPA only catches particles. The reduction in studies comes from the activated carbon layer, so a purifier without carbon will not help with it. More carbon, such as pellets rather than a thin coated sheet, lasts longer.",
+      },
+      {
+        q: "Can an air purifier remove carbon monoxide?",
+        a: "No. The EPA notes that air cleaners are not expected to remove every gas, and carbon monoxide is one they do not remove. If you cook or heat with gas, a carbon monoxide alarm is the device that protects you.",
+      },
+      {
+        q: "What is the best way to reduce gas stove pollution?",
+        a: "Run a range hood that vents outside every time you cook, use the back burners, and open a window. A purifier with HEPA and a real carbon layer helps with what is left. Switching to an electric or induction cooktop removes the source: in the Baltimore study it cut kitchen nitrogen dioxide by about half.",
+      },
+      {
+        q: "Where should I put an air purifier with a gas stove?",
+        a: "In or near the kitchen, a few steps from the stove rather than right beside it, so grease does not clog the pre-filter. Run it on high while you cook and for an hour after. If bedrooms are close, a second purifier there helps, since stove gases spread through the home.",
+      },
+    ],
+    sources: [
+      { label: "Paulin et al., Home interventions are effective at decreasing indoor nitrogen dioxide concentrations, Indoor Air (2014)", url: "https://pubmed.ncbi.nlm.nih.gov/24329966/" },
+      { label: "Kadiri et al., Effectiveness of HEPA/carbon filter air purifiers in reducing indoor NO2 and PM2.5 in homes with gas stove use, Toxics (2025)", url: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12736893/" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Washington State Department of Health, Ventilation while cooking", url: "https://doh.wa.gov/community-and-environment/air-quality/indoor-air/ventilation-while-cooking" },
+      { label: "Stanford University, People with gas and propane stoves breathe more unhealthy nitrogen dioxide (2024)", url: "https://news.stanford.edu/stories/2024/05/people-with-gas-and-propane-stoves-breathe-more-unhealthy-nitrogen-dioxide" },
+      { label: "U.S. GAO, Gas stoves: health and safety risks (GAO-25-107514)", url: "https://www.gao.gov/assets/gao-25-107514.pdf" },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "A gas burner is a small flame inside your home. Along with heat, it releases nitrogen dioxide, fine particles, carbon monoxide, and small amounts of other gases. How much you breathe depends on how long you cook, the size of the home, and whether that air goes outside. A purifier can lower some of it. It cannot lower all of it.",
+      },
+      { type: "h2", text: "Do air purifiers help with gas stove fumes?" },
+      {
+        type: "p",
+        text: "Yes, partly, and this has been measured in real homes. In a Baltimore study of homes with gas stoves, purifiers with HEPA and carbon filters lowered median kitchen nitrogen dioxide by 27 percent right away and by about 20 percent after three months. A 2025 study of 67 apartments in Lowell, Massachusetts found a 36 percent drop in nitrogen dioxide and a 45 percent drop in fine particles after purifiers were added.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fine particles from the flame and the food: the HEPA layer catches them.",
+          "Nitrogen dioxide: only the activated carbon layer helps, and only partly.",
+          "Carbon monoxide: a purifier does not remove it. Use a carbon monoxide alarm.",
+          "The source itself: a purifier cleans air after the gases spread. A hood or window removes them before they do.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "HEPA alone does nothing for the gas",
+        text: "Nitrogen dioxide is a gas, so it passes straight through a HEPA filter. If you cook on gas, choose a purifier with a real activated carbon layer, ideally pellets rather than a thin coated sheet.",
+      },
+      { type: "h2", text: "What to do first: send the air outside" },
+      {
+        type: "p",
+        text: "Health agencies agree on the order. The Washington State Department of Health advises using a range hood every time you cook, and notes that a ducted hood that sends air outside removes cooking emissions. Stanford researchers who measured nitrogen dioxide in more than 100 homes give the same advice: if you have a gas or propane stove, reduce exposure with ventilation.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Turn the hood on before you light the burner, and leave it on for 10 to 15 minutes after.",
+          "Cook on the back burners. Most hoods capture them better.",
+          "A recirculating hood only filters and returns the air. It does not remove nitrogen dioxide, so open a window as well.",
+          "No hood, or a weak one? Open a window and run a fan blowing out of it while you cook.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A hood only works if it is used and strong enough. In the Baltimore study, installing a hood over the stove did not significantly lower nitrogen dioxide, while the purifier group and the electric-stove group did see drops. Replacing the gas stove with an electric one cut kitchen nitrogen dioxide by about half.",
+      },
+      { type: "h2", text: "Choosing a purifier for a gas stove kitchen" },
+      {
+        type: "p",
+        text: "Look for three things: a True HEPA filter for the particles, as much activated carbon as you can get, and enough airflow for the space the kitchen opens onto. Size it for the whole open area, not only the kitchen corner. The [air purifier size calculator](/tools/air-purifier-size-calculator) gives the number for your room.",
+      },
+      {
+        type: "p",
+        text: "The [Levoit Vital 200S](/products/levoit-vital-200s) uses pelleted carbon in its cartridge, which holds more gas than a coated sheet. The [Coway Airmega 400](/products/coway-airmega-400) has two carbon and HEPA filters for a large open plan. The [Winix 5530](/products/winix-5530) puts a carbon layer ahead of its True HEPA filter for a medium kitchen and dining area. Expect to replace carbon sooner in a kitchen. When cooking smells start lingering, the carbon is full.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-vital-200s", "coway-airmega-400", "winix-5530"],
+        note: "Purifiers with HEPA and an activated carbon layer.",
+      },
+      { type: "h2", text: "How to run it" },
+      {
+        type: "ul",
+        items: [
+          "Place it a few steps from the stove, not beside the cooktop, so grease does not clog the pre-filter.",
+          "Run it on high while you cook and for about an hour after, then return to auto.",
+          "Stove gases spread through the home. If a bedroom is close to the kitchen, a second purifier there helps.",
+          "A particle sensor reacts to cooking smoke, but it does not measure nitrogen dioxide. Do not take a green light as a sign the gas is gone.",
+          "Keep a carbon monoxide alarm near the kitchen and the bedrooms.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Researchers and the gas industry still disagree about how large the health risk is, and the U.S. GAO describes the debate as ongoing. The practical steps above make sense either way. For smoke and smells from any stove, read [Air purifier for cooking smoke and smells](/guides/air-purifier-cooking-smells-open-kitchen). For how carbon filters work and when you need one, read [Do you need a carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier).",
       },
     ],
   },

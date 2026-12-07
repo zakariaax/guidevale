@@ -32,6 +32,7 @@ export const guideImage: Record<string, string> = {
   "air-purifier-wildfire-smoke": "coway-mighty-ap-1512hh",
   "air-purifier-nursery": "levoit-core-300-p",
   "air-purifier-cooking-smells-open-kitchen": "coway-mighty-ap-1512hh",
+  "air-purifier-gas-stove": "winix-5530",
   "air-purifier-pollen-season": "levoit-core-300-p",
   "air-purifier-home-office": "levoit-core-300-p",
   "air-purifier-studio-apartment": "winix-5530",
