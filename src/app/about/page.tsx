@@ -52,9 +52,25 @@ export default function AboutPage() {
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">Who writes it</h2>
         <p>
-          {siteAuthor.name} writes and maintains Guidevale. Every guide,
-          comparison, and product note on the site carries that byline, and
-          every page shows the date it was last updated.
+          I&apos;m Zakaria, based in Tangier. I started Guidevale because
+          choosing the right product online is harder than it should be. Every
+          listing calls itself the best, and few pages tell you what the
+          manufacturer&apos;s own manual says or what real owners keep
+          reporting.
+        </p>
+        <p>
+          So I build each page from sources you can check: manufacturer
+          manuals and AHAM certified ratings, lab measurements from independent
+          testers such as RTINGS, and the patterns that show up across hundreds
+          of owner reviews. Every product note says what is good, what is not,
+          and who should skip it. The comparisons put two close choices side
+          by side, so the decision is easier.
+        </p>
+        <p>
+          I enjoy turning scattered information into something simple: a page
+          that helps anyone understand what matters before they buy. Every
+          guide, comparison, and product note on the site carries my byline,{" "}
+          {siteAuthor.name}, and every page shows the date it was last updated.
         </p>
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">How the desk works</h2>
