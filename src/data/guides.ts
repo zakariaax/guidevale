@@ -2,6 +2,127 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "levoit-core-300-filter-replacement",
+    title: "Levoit Core 300 filter replacement: which filter, how often, and how to reset the light",
+    description:
+      "The Levoit Core 300, 300-P, 300S and 300S-P take the Core 300-P-RF filter. Levoit says replace it every 6 to 8 months. Which of the four versions to buy, how to change it, and how to reset the filter light.",
+    dek: "One cartridge, replaced every 6 to 8 months, and a reset button you hold for 3 seconds. The only real choice is which of Levoit's four versions fits your room.",
+    updated: "2026-12-10",
+    minutes: 5,
+    faqs: [
+      {
+        q: "What filter does the Levoit Core 300 use?",
+        a: "The Core 300-P-RF, a 3-stage cylinder cartridge with a pre-filter, a fine particle filter, and activated carbon. Levoit's shop lists it for the Core 300-P, 300S-P and P350-P, and Levoit's answers on retailer pages confirm it also fits the original Core 300 and Core 300S.",
+      },
+      {
+        q: "How often should I replace the Levoit Core 300 filter?",
+        a: "Levoit recommends every 6 to 8 months. Smoke, pets, cooking, or running it all day on a high speed can shorten that, so replace it sooner if smells linger or the airflow feels weaker.",
+      },
+      {
+        q: "How do I reset the filter light on a Levoit Core 300-P?",
+        a: "With the purifier switched on, press and hold the Check Filter Indicator button for about 3 seconds until the light turns off. If it stays on, hold it a little longer.",
+      },
+      {
+        q: "Can I wash the Levoit Core 300 filter?",
+        a: "No. The pre-filter, the particle filter and the carbon are one cartridge, and Levoit says not to clean it with water or any liquid. You can brush or vacuum the outside gently, about once a month.",
+      },
+      {
+        q: "Which Levoit Core 300 filter is best for pets or smoke?",
+        a: "Levoit sells four versions that fit the same machine: Original, Pet Allergy, Toxin Absorber, and a 4-stage Smoke Remover. Pick Pet Allergy for fur and pet odor, Toxin Absorber or Smoke Remover for smoke, smog and cooking fumes, and Original for everyday dust and pollen.",
+      },
+    ],
+    sources: [
+      { label: "Levoit, Core 300 Series Original Filter", url: "https://levoit.com/products/core300-p-air-purifier-replacement-filter" },
+      { label: "Levoit, Core 300-P Pet Allergy Filter", url: "https://levoit.com/products/core300-p-air-purifier-replacement-filter-pet-allergy" },
+      { label: "Levoit, Core 300-P Toxin Absorber Filter", url: "https://levoit.com/products/core300-p-air-purifier-replacement-filter-toxin-absorber" },
+      { label: "Levoit, Core 300-P 4-Stage Smoke Remover Filter", url: "https://levoit.com/products/core-300-p-4-stage-smoke-remover-replacement-filter" },
+      { label: "Levoit, Air Purifier Red Light: Causes, Meaning, and Easy Fixes", url: "https://levoit.com/blogs/levoit-blog/levoit-air-purifier-red-light" },
+      { label: "Levoit Core 300 user manual, Care and Maintenance" },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "The [Levoit Core 300-P](/products/levoit-core-300-p) and the rest of the Core 300 family use one cylinder cartridge that does all three jobs: a pre-filter on the outside, a fine particle filter in the middle, and a layer of activated carbon. When it is spent, you replace the whole cartridge. There is nothing to wash and nothing to mix and match.",
+      },
+      { type: "h2", text: "Which filter fits the Levoit Core 300?" },
+      {
+        type: "p",
+        text: "The replacement is the Core 300-P-RF. Levoit's own shop lists it for the Core 300-P, Core 300S-P and Core P350-P. Levoit's answers on retailer pages confirm that the same filter fits the original Core 300 and the Core 300S. If you own the Eleva 300X, that is a different model with its own filter, so read [Levoit Core 300 vs 300S vs 300-P](/guides/levoit-core-300-models) first.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Fits: Core 300, Core 300-P, Core 300S, Core 300S-P, and Core P350.",
+          "Filter: Core 300-P-RF, one 3-stage cartridge.",
+          "Replace about every 6 to 8 months, per Levoit.",
+          "Do not wash it. Brush or vacuum the outside about once a month.",
+        ],
+      },
+      { type: "h2", text: "The four versions, and which one to buy" },
+      {
+        type: "p",
+        text: "Levoit sells four cartridges that fit the same machine. The particle filter is the same idea in each. What changes is the carbon, which handles smells and gases.",
+      },
+      {
+        type: "table",
+        caption: "Levoit Core 300 replacement filters, per Levoit",
+        headers: ["Version", "Stages", "Best for", "Replace"],
+        rows: [
+          ["Original", "3", "Everyday dust, pollen, and light odors", "Every 6 to 8 months"],
+          ["Pet Allergy", "3", "Fur, dander, and pet smells", "Every 6 to 8 months"],
+          ["Toxin Absorber", "3", "Smoke, smog, and household fumes (VOCs)", "Every 6 to 8 months"],
+          ["Smoke Remover", "4, with a two-sided pre-filter", "Wildfire weeks, smokers, and heavy cooking", "Every 6 to 8 months"],
+        ],
+      },
+      {
+        type: "callout",
+        title: "Smell is the carbon's job",
+        text: "A particle filter can still be working when the carbon is full. If the room starts to smell stale after cooking or around the litter box, change the cartridge even if the light has not come on.",
+      },
+      { type: "h2", text: "How often to replace it" },
+      {
+        type: "p",
+        text: "Levoit recommends a new cartridge every 6 to 8 months. That means one or two filters a year, so price a filter on the same day you price the machine. Change it sooner if you run the purifier all day on a high speed, have pets, cook a lot, or live with smoke. In a wildfire week a cartridge can fill in days, so keep a spare at home. For how much carbon matters, read [Do you need a carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier).",
+      },
+      { type: "h2", text: "How to change the filter" },
+      {
+        type: "ul",
+        items: [
+          "Unplug the purifier and turn it upside down.",
+          "Twist the base cover to unlock it and lift it off.",
+          "Pull out the old cartridge and vacuum any dust or hair left inside the housing.",
+          "Take the new cartridge out of its plastic bag. A filter left in its bag blocks all the airflow.",
+          "Slide the new cartridge in, put the cover back, and twist it to lock.",
+          "Turn the purifier the right way up, plug it in, and reset the filter light.",
+        ],
+      },
+      { type: "h2", text: "How to reset the filter light" },
+      {
+        type: "p",
+        text: "On the Core 300-P, switch the purifier on, then press and hold the Check Filter Indicator button for about 3 seconds until the light turns off. Levoit's tip if it stays on: hold the button a little longer. You can also reset it this way if you changed the filter before the light came on. On the smart Core 300S and 300S-P, the VeSync app shows filter life as well. Follow your manual if the buttons on your unit look different.",
+      },
+      {
+        type: "callout",
+        title: "The light runs on time",
+        text: "On the Core 300-P the filter light is a reminder based on use, not a sensor that measures the filter. Trust your nose and the airflow too: if the room smells stale or the purifier sounds the same but moves less air, change the cartridge.",
+      },
+      { type: "h2", text: "Genuine or third-party filters?" },
+      {
+        type: "p",
+        text: "Cheaper cartridges that say they fit the Core 300 are everywhere. Levoit says its filter life indicator only works properly with its own filters, and that non-genuine filters can lower air quality. The bigger risk is fit: a cartridge that does not seal lets air slip around it instead of through it. If you try one, check that it sits as snugly as the original and that the cover locks without force.",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p"],
+        note: "Budget one or two cartridges a year when you buy the machine.",
+      },
+      {
+        type: "p",
+        text: "Comparing running costs with other purifiers? Read [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement) and [Coway Mighty filters](/guides/coway-mighty-filter-replacement). Not sure which Core 300 you own? Read [Levoit Core 300 vs 300S vs 300-P](/guides/levoit-core-300-models). Still choosing a size? Read [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      },
+    ],
+  },
+  {
     slug: "air-purifier-vs-humidifier-vs-dehumidifier",
     title: "Air purifier vs humidifier vs dehumidifier: which one fixes your problem",
     description:
@@ -296,7 +417,7 @@ export const guides: Guide[] = [
           "[Coway Airmega 400](/products/coway-airmega-400): two washable pre-filters; the two Max2 filters are replaced.",
           "[Winix 5530](/products/winix-5530): washable pre-filter; the carbon and True HEPA are replaced together. See [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement).",
           "[Blueair Blue Pure 211i Max](/products/blueair-blue-pure-211i-max): the fabric sleeve can be vacuumed or washed; the main filter is replaced.",
-          "[Levoit Core 300-P](/products/levoit-core-300-p) and [Core 200S](/products/levoit-core-200s): the pre-filter is part of the cylinder cartridge. Brush or vacuum the outside gently; do not wash the cartridge.",
+          "[Levoit Core 300-P](/products/levoit-core-300-p) and [Core 200S](/products/levoit-core-200s): the pre-filter is part of the cylinder cartridge. Brush or vacuum the outside gently; do not wash the cartridge. See [Levoit Core 300 filter replacement](/guides/levoit-core-300-filter-replacement).",
         ],
       },
       {
@@ -1192,7 +1313,7 @@ export const guides: Guide[] = [
       { type: "h2", text: "6. Count the filters as part of the price" },
       {
         type: "p",
-        text: "The purchase price is only the start. Main filters on our shelf are rated at about 6 to 12 months, and some machines take two at once. Smoke and pets shorten that. Check the replacement filter's price on the same day you buy the purifier, and buy the filter that names your exact model. Our filter guides cover the [Winix 5530](/guides/winix-5530-filter-replacement) and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
+        text: "The purchase price is only the start. Main filters on our shelf are rated at about 6 to 12 months, and some machines take two at once. Smoke and pets shorten that. Check the replacement filter's price on the same day you buy the purifier, and buy the filter that names your exact model. Our filter guides cover the [Levoit Core 300](/guides/levoit-core-300-filter-replacement), the [Winix 5530](/guides/winix-5530-filter-replacement), and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
       },
       { type: "h2", text: "7. Smart features: useful or not" },
       {
@@ -1436,7 +1557,7 @@ export const guides: Guide[] = [
       { type: "h2", text: "Filters load fast in smoke" },
       {
         type: "p",
-        text: "A filter that lasts a year in normal air can be spent in weeks of heavy smoke. Buy a spare filter before the season starts, check the pre-filter weekly, and replace the main filter when it darkens or the room stops clearing. Our filter guides cover the [Winix 5530](/guides/winix-5530-filter-replacement) and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
+        text: "A filter that lasts a year in normal air can be spent in weeks of heavy smoke. Buy a spare filter before the season starts, check the pre-filter weekly, and replace the main filter when it darkens or the room stops clearing. Our filter guides cover the [Levoit Core 300](/guides/levoit-core-300-filter-replacement), the [Winix 5530](/guides/winix-5530-filter-replacement), and the [Coway Mighty](/guides/coway-mighty-filter-replacement).",
       },
       {
         type: "p",
@@ -2366,7 +2487,7 @@ export const guides: Guide[] = [
       { type: "h2", text: "Filters across the family" },
       {
         type: "p",
-        text: "The Core 300 and Core 300S share a filter family, and current replacement filters are labeled for the 300-P and 300S-P. Levoit sells a standard filter and specialty versions for pet allergy, toxins, and smoke. Use Levoit's own filters. A cheap cartridge that does not seal well lets air go around the filter instead of through it.",
+        text: "The Core 300 and Core 300S share a filter family, and current replacement filters are labeled for the 300-P and 300S-P. Levoit sells a standard filter and specialty versions for pet allergy, toxins, and smoke. Use Levoit's own filters. A cheap cartridge that does not seal well lets air go around the filter instead of through it. The schedule, the four versions and the reset steps are in [Levoit Core 300 filter replacement](/guides/levoit-core-300-filter-replacement).",
       },
       { type: "h2", text: "When none of the Core 300s is right" },
       {

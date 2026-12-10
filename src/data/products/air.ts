@@ -144,7 +144,7 @@ export const airProducts: Product[] = [
     why: [
       "The Core 300-P is the machine you buy when the room is a bedroom and the Winix would be doing a job three sizes too big. Levoit's own manual lists CADR at 143 smoke, 153 dust, and 167 pollen, and a room of 222 square feet at the higher air-change rate. The marketing page also prints a figure past 1,000 square feet. That is one air change an hour. Both numbers can be on the same page. Only one of them is the bedroom.",
       "It is a cylinder about 8.7 inches across and 14.2 inches tall, under 8 pounds, drawing 56 watts. Sleep mode is published at 24 dB, and the top of the range is about 54.5 dB. Controls are manual speeds, a timer, a display you can turn off, and a filter indicator. There is no particle sensor and no auto mode. You choose the fan. For a lot of bedrooms that is a virtue: nothing to connect, nothing to argue with.",
-      "The stack is three stages: a pre-filter, a HEPA-grade main filter, and carbon. Levoit sells alternate cartridges for pet allergy, smoke, and stronger odor. Use the maker's filters. A bargain cartridge that doesn't seal is a fan.",
+      "The stack is three stages: a pre-filter, a HEPA-grade main filter, and carbon. Levoit sells alternate cartridges for pet allergy, smoke, and stronger odor. Use the maker's filters. A bargain cartridge that doesn't seal is a fan. The schedule and the four versions are in [Levoit Core 300 filter replacement](/guides/levoit-core-300-filter-replacement).",
       "If the room is the living room, move up to the [Coway Mighty](/products/coway-mighty-ap-1512hh) or the [Winix 5530](/products/winix-5530). The full sizing note is [Match the purifier to the room](/guides/air-purifier-room-size).",
     ],
     bestFor: [
