@@ -2024,9 +2024,9 @@ export const guides: Guide[] = [
   },
   {
     slug: "winix-plasmawave-on-or-off",
-    title: "Winix PlasmaWave: should you leave it on or turn it off?",
+    title: "What is Winix PlasmaWave? The P button, and when to turn it off",
     description:
-      "What PlasmaWave does on the Winix 5530 and 5500-2, what Winix and California's air board say about ozone, and how to run the purifier with it off.",
+      "The P button on a Winix turns PlasmaWave, its ionizer, on or off. The filters clean either way. What it does, the ozone facts, and when to switch it off.",
     dek: "PlasmaWave is Winix's ionizer stage. It is certified under California's ozone limit and it has its own off button. Whether to use it is a judgment call, and the purifier still cleans without it.",
     updated: "2026-12-03",
     minutes: 5,
