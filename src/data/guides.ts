@@ -2,6 +2,128 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "how-often-to-change-air-purifier-filter",
+    title: "How often should you change an air purifier filter? Schedules by model",
+    description:
+      "Most HEPA filters last 6 to 12 months, carbon often less, and pre-filters need a clean every 2 to 4 weeks. The maker schedules for Levoit, Winix, Coway and Blueair, what shortens them, and why the filter light is only a timer.",
+    dek: "Most air purifier filters need replacing every 6 to 12 months, and the pre-filter needs a quick clean every few weeks. The light on the machine is usually a timer, not a sensor, so your room and your nose matter as much as the calendar.",
+    updated: "2026-12-11",
+    minutes: 6,
+    faqs: [
+      {
+        q: "How often should you change an air purifier filter?",
+        a: "For most home purifiers, every 6 to 12 months for the HEPA filter. Carbon filters often need changing sooner, around every 6 months on many models. A washable pre-filter should be vacuumed or rinsed every 2 to 4 weeks. Always check your model's manual, since makers set different schedules.",
+      },
+      {
+        q: "Is the filter light on an air purifier accurate?",
+        a: "Usually it is a timer, not a sensor. Levoit, for example, describes its Check Filter light as timer-based: it turns on after a set number of running hours, whatever the filter actually looks like. Treat it as a reminder to check the filter, not proof that it is full.",
+      },
+      {
+        q: "What happens if you don't change the air purifier filter?",
+        a: "A clogged HEPA filter lets less air through, so the purifier cleans the room more slowly and may get louder. A full carbon filter stops absorbing smells, so odors linger even though the machine is running. Neither is dangerous, but you are paying for electricity and getting less clean air.",
+      },
+      {
+        q: "Can I clean a HEPA filter instead of replacing it?",
+        a: "Not a standard disposable HEPA filter. Water and brushing damage the fine fibers. Only filters the maker labels washable or permanent can be cleaned. The pre-filter in front of it is the part you clean.",
+      },
+      {
+        q: "Do I need to change the filter more often with pets or smoke?",
+        a: "Often, yes. Pet hair loads the pre-filter faster, and smoke, cooking and wildfire events fill both the HEPA and the carbon sooner. Washington State's health department suggests considering a new filter after poor air quality events, such as wildfire smoke.",
+      },
+    ],
+    sources: [
+      { label: "Levoit, Air Purifier Red Light: Causes, Meaning, and Easy Fixes", url: "https://levoit.com/blogs/levoit-blog/levoit-air-purifier-red-light" },
+      { label: "Washington State Department of Health, Using a Portable Air Cleaner", url: "https://doh.wa.gov/pa/node/34393" },
+      { label: "EPA, Guide to Air Cleaners in the Home", url: "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" },
+      { label: "Levoit LV-H128 user manual, Care and Maintenance", url: "https://manualslib.com/manual/2080017/Levoit-Lv-H128.html?page=8" },
+      { label: "Maker filter schedules: Levoit, Winix, Coway, and Blueair product pages and manuals" },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Short answer: change the HEPA filter every 6 to 12 months, the carbon filter on many models about every 6 months, and clean the pre-filter every 2 to 4 weeks. The exact numbers depend on your model, so the table below gives the maker schedules for the purifiers on Guidevale.",
+      },
+      { type: "h2", text: "How often to change an air purifier filter, by model" },
+      {
+        type: "table",
+        caption: "Maker schedules for typical home use. Heavy use shortens them.",
+        headers: ["Purifier", "Main filter", "Carbon", "Pre-filter"],
+        rows: [
+          ["Levoit Core 300 / 300-P", "Every 6 to 8 months (one cartridge)", "Same cartridge", "Brush or vacuum about monthly"],
+          ["Coway Mighty AP-1512HH", "True HEPA about every 12 months", "About every 6 months", "Clean every 2 to 4 weeks"],
+          ["Winix 5530", "True HEPA about every 12 months", "About every 12 months (Filter Q set)", "Clean about every 14 days"],
+          ["Blueair Blue Pure 211i Max", "Every 6 to 9 months (one cylinder)", "Same cylinder", "Wash or vacuum the fabric wrap"],
+          ["Coway Airmega 400", "Two Max2 filters, about every 6 to 12 months", "Built into Max2", "Rinse or vacuum every couple of weeks"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Each model has its own page with the part number and steps: [Levoit Core 300 filters](/guides/levoit-core-300-filter-replacement), [Coway Mighty filters](/guides/coway-mighty-filter-replacement), and [Winix 5530 filters](/guides/winix-5530-filter-replacement).",
+      },
+      { type: "h2", text: "The filter light is usually a timer" },
+      {
+        type: "p",
+        text: "On most purifiers the red or orange filter light does not measure anything. Levoit, for example, describes its Check Filter light as timer-based: it turns on after a set number of running hours, whether the filter is dirty or not, and Levoit calls it a reminder to check the filter rather than a signal to replace it at once. Levoit's manuals also say the reverse can happen: in a room with heavy pollution you may need a new filter even though the light is still off.",
+      },
+      {
+        type: "callout",
+        title: "Reset the light after every change",
+        text: "Because the light counts hours, it keeps counting from the old filter until you reset it. Most models use a button you hold for about 3 seconds. Your manual and our model pages give the exact step.",
+      },
+      { type: "h2", text: "Signs your filter needs changing" },
+      {
+        type: "ul",
+        items: [
+          "Smells linger even on a high fan speed: the carbon is full. Odor is usually the first thing to go.",
+          "The HEPA filter is gray or dark across its whole face, not just at the edges.",
+          "Airflow from the top feels weaker than it used to at the same speed.",
+          "The purifier sounds louder or strained at a speed that used to be quiet.",
+          "Dust settles faster on surfaces in the room than it did with a fresh filter.",
+        ],
+      },
+      { type: "h2", text: "What makes filters wear out faster" },
+      {
+        type: "ul",
+        items: [
+          "Pets: hair and dander load the pre-filter in days, not weeks. Clean it often and the HEPA lasts longer.",
+          "Smoke: cigarette smoke and wildfire smoke fill both HEPA and carbon quickly. Washington State's health department suggests considering a filter change after any poor air quality or wildfire smoke event.",
+          "Cooking: grease and smells load the carbon. A purifier near the kitchen often needs new carbon before the HEPA.",
+          "Running it all day on high: the hours add up faster. Running 24/7 on auto or a low speed is usually the better balance.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your home sees wildfire smoke, keep one spare filter on hand during the season, so you are not waiting for delivery when the air is worst. More on that in [Air purifier for wildfire smoke](/guides/air-purifier-wildfire-smoke).",
+      },
+      { type: "h2", text: "What you can clean and what you must replace" },
+      {
+        type: "table",
+        caption: "General rule. Your manual has the final word.",
+        headers: ["Part", "Clean it?", "Replace it?"],
+        rows: [
+          ["Mesh or fabric pre-filter", "Yes: vacuum or rinse, dry fully", "Rarely, only if torn"],
+          ["Standard HEPA filter", "No: water and brushing damage it", "Yes, on the maker schedule"],
+          ["Activated carbon filter", "No: washing does not restore it", "Yes, often sooner than HEPA"],
+          ["Filter labeled washable or permanent", "Yes, as the maker describes", "Only if damaged"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The details are in [Can you wash a HEPA filter?](/guides/can-you-wash-a-hepa-filter) and [Do you need a carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier).",
+      },
+      { type: "h2", text: "Filters are part of the price" },
+      {
+        type: "p",
+        text: "A replacement set is a yearly cost that lasts as long as you own the purifier, so compare it before you buy. A machine with one cheap cartridge every 6 to 8 months and a machine with a pricier set once a year can cost about the same over three years. Check today's filter price on Amazon for the models you are comparing, and add the electricity from [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost).",
+      },
+      {
+        type: "products",
+        slugs: ["winix-5530", "coway-mighty-ap-1512hh", "levoit-core-300-p"],
+        note: "Purifiers with clear filter schedules and widely sold replacements.",
+      },
+    ],
+  },
+  {
     slug: "levoit-core-300-filter-replacement",
     title: "Levoit Core 300 filter replacement: which filter, how often, and how to reset the light",
     description:
