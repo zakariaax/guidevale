@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { categories } from "@/data/categories";
-import { associateDisclosure } from "@/lib/site";
+import { associateDisclosure, siteSocial } from "@/lib/site";
 
 export function SiteFooter() {
   return (
@@ -11,6 +11,16 @@ export function SiteFooter() {
           <p className="mt-3 max-w-sm text-sm leading-6 text-muted-foreground">
             A short list of products people keep buying, and the reason each
             one earns a click. Today&apos;s price stays on Amazon.
+          </p>
+          <p className="mt-3 text-sm">
+            <a
+              href={siteSocial.x}
+              rel="me noopener"
+              target="_blank"
+              className="font-medium text-signal-deep hover:underline"
+            >
+              Follow Guidevale on X (@Guidevale_com)
+            </a>
           </p>
         </div>
         <div>

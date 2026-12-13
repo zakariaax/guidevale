@@ -59,6 +59,11 @@ export function formatDeskDate(iso: string) {
 
 export const deskUpdated = "2026-11-22";
 
+/** Guidevale's own public profiles. */
+export const siteSocial = {
+  x: "https://x.com/Guidevale_com",
+} as const;
+
 export const associateDisclosure =
   "As an Amazon Associate I earn from qualifying purchases.";
 

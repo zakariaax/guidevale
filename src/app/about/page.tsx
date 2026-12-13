@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
-import { abs, siteAuthor, siteOrigin } from "@/lib/site";
+import { abs, siteAuthor, siteOrigin, siteSocial } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About Guidevale",
@@ -29,6 +29,7 @@ export default function AboutPage() {
               name: "Guidevale",
               url: abs("/"),
               email: "contact@guidevale.com",
+              sameAs: [siteSocial.x],
             },
           },
         }}
