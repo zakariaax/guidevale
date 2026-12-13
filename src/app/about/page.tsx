@@ -23,6 +23,7 @@ export default function AboutPage() {
             "@type": "Person",
             name: siteAuthor.name,
             url: abs(siteAuthor.path),
+            sameAs: siteAuthor.sameAs,
             worksFor: {
               "@type": "Organization",
               name: "Guidevale",
@@ -71,6 +72,16 @@ export default function AboutPage() {
           that helps anyone understand what matters before they buy. Every
           guide, comparison, and product note on the site carries my byline,{" "}
           {siteAuthor.name}, and every page shows the date it was last updated.
+          You can also find me on{" "}
+          <a
+            href="https://x.com/ZakariaaZouitni"
+            rel="me noopener"
+            target="_blank"
+            className="font-medium text-signal-deep underline"
+          >
+            X (@ZakariaaZouitni)
+          </a>
+          .
         </p>
 
         <h2 className="font-heading pt-4 text-3xl tracking-tight">How the desk works</h2>

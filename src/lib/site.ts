@@ -66,4 +66,6 @@ export const associateDisclosure =
 export const siteAuthor = {
   name: "Zakaria Z.",
   path: "/about",
+  /** Public profiles of the author, for readers and for Google's sameAs link. */
+  sameAs: ["https://x.com/ZakariaaZouitni"],
 } as const;
