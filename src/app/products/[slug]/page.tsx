@@ -147,6 +147,25 @@ export default async function ProductPage({ params }: Props) {
         </div>
       </div>
 
+      <div className="mt-12 grid gap-4 md:grid-cols-2">
+        <section className="rounded-3xl bg-[#e7f2ec] p-5">
+          <h2 className="font-heading text-2xl">Buy it if</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
+            {product.bestFor.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+        <section className="rounded-3xl bg-[#f8e6dc] p-5">
+          <h2 className="font-heading text-2xl">Leave it if</h2>
+          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
+            {product.skipIf.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        </section>
+      </div>
+
       <div className="mt-12 grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
         <div className="max-w-2xl space-y-4 text-[1.05rem] leading-8">
           {product.why.map((paragraph) => (
@@ -167,26 +186,15 @@ export default async function ProductPage({ params }: Props) {
               </div>
             ))}
           </dl>
+          <div className="mt-5 border-t border-border pt-4">
+            <AmazonButton
+              query={product.searchQuery}
+              asin={product.asin}
+              product={product.name}
+              placement="glance"
+            />
+          </div>
         </aside>
-      </div>
-
-      <div className="mt-12 grid gap-4 md:grid-cols-2">
-        <section className="rounded-3xl bg-[#e7f2ec] p-5">
-          <h2 className="font-heading text-2xl">Buy it if</h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
-            {product.bestFor.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-        </section>
-        <section className="rounded-3xl bg-[#f8e6dc] p-5">
-          <h2 className="font-heading text-2xl">Leave it if</h2>
-          <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6">
-            {product.skipIf.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
-        </section>
       </div>
 
       <section className="mt-10 max-w-2xl">
@@ -196,6 +204,14 @@ export default async function ProductPage({ params }: Props) {
             <li key={item}>{item}</li>
           ))}
         </ul>
+        <div className="mt-6">
+          <AmazonButton
+            query={product.searchQuery}
+            asin={product.asin}
+            product={product.name}
+            placement="end"
+          />
+        </div>
       </section>
 
       <section className="mt-10 max-w-2xl">

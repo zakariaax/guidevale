@@ -6,12 +6,15 @@ export function AmazonButton({
   asin,
   product,
   label = "See today's price on Amazon",
+  placement = "button",
 }: {
   query: string;
   asin?: string;
   /** Product name, sent with the click event in Google Analytics. */
   product?: string;
   label?: string;
+  /** Where on the page the button sits, sent with the click event in Google Analytics. */
+  placement?: string;
 }) {
   const { href } = amazonProductUrl({ searchQuery: query, asin });
   return (
@@ -22,7 +25,7 @@ export function AmazonButton({
           <a
             href={href}
             data-product={product}
-            data-placement="button"
+            data-placement={placement}
             rel="sponsored noopener noreferrer"
             target="_blank"
           />
