@@ -24,6 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     dated("/disclosure", "2026-11-22"),
     dated("/privacy", "2026-11-30"),
     dated("/tools/air-purifier-size-calculator", "2026-12-05"),
+    dated("/tools/air-purifier-cost-calculator", "2026-12-14"),
     ...categories.map((category) => dated(`/categories/${category.slug}`, "2026-11-22")),
     ...products.map((product) => dated(`/products/${product.slug}`, product.updated)),
     ...guides.map((guide) => dated(`/guides/${guide.slug}`, guide.updated)),

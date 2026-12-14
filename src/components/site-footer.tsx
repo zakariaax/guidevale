@@ -66,6 +66,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/tools/air-purifier-cost-calculator" className="hover:underline">
+                Air purifier running cost calculator
+              </Link>
+            </li>
+            <li>
               <Link href="/about" className="hover:underline">
                 About Guidevale
               </Link>

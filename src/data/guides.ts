@@ -114,7 +114,7 @@ export const guides: Guide[] = [
       { type: "h2", text: "Filters are part of the price" },
       {
         type: "p",
-        text: "A replacement set is a yearly cost that lasts as long as you own the purifier, so compare it before you buy. A machine with one cheap cartridge every 6 to 8 months and a machine with a pricier set once a year can cost about the same over three years. Check today's filter price on Amazon for the models you are comparing, and add the electricity from [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost).",
+        text: "A replacement set is a yearly cost that lasts as long as you own the purifier, so compare it before you buy. A machine with one cheap cartridge every 6 to 8 months and a machine with a pricier set once a year can cost about the same over three years. Check today's filter price on Amazon for the models you are comparing, and add the electricity from [How much electricity does an air purifier use?](/guides/air-purifier-electricity-cost). The [running cost calculator](/tools/air-purifier-cost-calculator) adds both up for you.",
       },
       {
         type: "products",
@@ -711,7 +711,7 @@ export const guides: Guide[] = [
       { type: "h2", text: "Work out your own cost" },
       {
         type: "p",
-        text: "Watts × hours per day ÷ 1,000 = kilowatt-hours per day. Multiply by your price per kilowatt-hour from your bill, then by 30 for a month. Prices vary a lot by state, from under 12 cents to over 40, so your own bill is the number to use.",
+        text: "Watts × hours per day ÷ 1,000 = kilowatt-hours per day. Multiply by your price per kilowatt-hour from your bill, then by 30 for a month. Prices vary a lot by state, from under 12 cents to over 40, so your own bill is the number to use. The [air purifier running cost calculator](/tools/air-purifier-cost-calculator) does the math and adds the filters.",
       },
       { type: "h2", text: "How to spend less" },
       {
