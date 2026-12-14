@@ -15,9 +15,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified,
   });
   return [
-    dated("/", "2026-11-26"),
-    dated("/desk", "2026-11-22"),
-    dated("/guides", "2026-11-22"),
+    dated("/", latest([...products, ...guides, ...comparisons].map((x) => x.updated))),
+    dated("/desk", latest(products.map((x) => x.updated))),
+    dated("/guides", latest(guides.map((x) => x.updated))),
     dated("/about", "2026-11-30"),
     dated("/contact", "2026-11-30"),
     dated("/method", "2026-11-22"),

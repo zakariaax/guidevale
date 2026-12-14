@@ -20,6 +20,10 @@ export const metadata: Metadata = {
   alternates: siteOrigin() ? { canonical: "/" } : undefined,
 };
 
+/** The newest "updated" date anywhere on the site, so the homepage shows when the desk last changed. */
+const siteUpdated =
+  [...products, ...guides, ...comparisons].map((item) => item.updated).sort().at(-1) ?? "2026-11-22";
+
 const tabs: (FeedTab & { test: (p: Product) => boolean })[] = [
   { id: "popular", label: "Most bought", match: "[data-popular]", test: (p) => p.hero || p.spotlight },
   { id: "everyday", label: tierLabel.everyday, match: '[data-tier="everyday"]', test: (p) => p.tier === "everyday" },
@@ -91,7 +95,7 @@ export default function HomePage() {
         <div className="flex min-w-0 flex-col justify-center">
           <p className="text-xs font-semibold tracking-[0.18em] text-signal">
             {products.length} PRODUCTS · {guides.length} GUIDES · UPDATED{" "}
-            {formatDeskDate(hero.updated).toUpperCase()}
+            {formatDeskDate(siteUpdated).toUpperCase()}
           </p>
           <h1 className="font-heading mt-3 max-w-2xl text-4xl leading-[1.05] tracking-tight sm:text-[3.4rem]">
             The short list of products people keep buying.
