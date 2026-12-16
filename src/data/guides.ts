@@ -2,6 +2,118 @@ import type { Guide } from "@/data/types";
 
 export const guides: Guide[] = [
   {
+    slug: "do-air-purifiers-help-with-mold",
+    title: "Do air purifiers help with mold? What they catch and what they can't fix",
+    description:
+      "A HEPA air purifier catches mold spores floating in the air, but it does not stop mold growing. What the EPA says, what to do first, where a purifier helps, and which purifier features to skip.",
+    dek: "A HEPA air purifier can catch mold spores in the air, so it can make a room with a mold problem easier to live in. It cannot dry a damp wall or kill mold on a surface. The EPA's answer to whether air cleaners solve mold problems is a plain no: fix the moisture first.",
+    updated: "2026-12-16",
+    minutes: 6,
+    faqs: [
+      {
+        q: "Do air purifiers help with mold?",
+        a: "Partly. A purifier with a true HEPA filter catches mold spores while they float in the air, which lowers how many you breathe. It does nothing to mold growing on a wall, a window frame or under a sink, and it does not lower humidity, so the mold keeps growing and releasing spores. The EPA says portable air cleaners do not solve mold problems.",
+      },
+      {
+        q: "Does an air purifier kill mold?",
+        a: "A HEPA filter traps spores; it does not kill them. Some models add a UV lamp, but the EPA notes that mold and bacterial spores usually need much more UV exposure than a typical home unit gives. Skip ozone generators sold as air cleaners: the EPA warns that ozone is a lung irritant.",
+      },
+      {
+        q: "Should I use an air purifier or a dehumidifier for mold?",
+        a: "For the cause, a dehumidifier, plus fixing any leak or wet spot. Mold needs moisture, and the EPA advises keeping indoor humidity below 60 percent, ideally 30 to 50. A purifier is the add-on that catches spores already in the air, for example in a basement or during cleanup.",
+      },
+      {
+        q: "Can I run an air purifier while cleaning mold?",
+        a: "Yes, it can help catch spores that cleaning stirs up. Run it on a high setting in the room and keep it going for a while afterwards. Follow the EPA's mold cleanup guidance for the cleaning itself, and for a patch bigger than about 10 square feet, the EPA suggests considering a professional.",
+      },
+      {
+        q: "Do I need to change the filter after a mold problem?",
+        a: "It is a good idea once the source is fixed and cleaned, because the old filter is holding spores you collected. Change it outdoors or straight into a bag, and put the old filter in the trash.",
+      },
+    ],
+    sources: [
+      { label: "EPA, Guide to Air Cleaners in the Home (2nd edition, PDF)", url: "https://www.epa.gov/sites/default/files/2018-07/documents/guide_to_air_cleaners_in_the_home_2nd_edition.pdf" },
+      { label: "EPA, A Brief Guide to Mold, Moisture, and Your Home", url: "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home" },
+      { label: "EPA, Mold Course Chapter 9: humidity targets", url: "https://www.epa.gov/mold/mold-course-chapter-9" },
+      { label: "EPA, Residential Air Cleaners: A Technical Summary (UV and spores)", url: "https://19january2017snapshot.epa.gov/indoor-air-quality-iaq/residential-air-cleaners-second-edition-summary-available-information_.html" },
+      { label: "ENERGY STAR, Dehumidifiers: capacity and sizing", url: "https://www.energystar.gov/products/dehumidifiers" },
+    ],
+    blocks: [
+      {
+        type: "p",
+        text: "Short answer: an air purifier helps with mold spores in the air, not with mold itself. The EPA's own guide to air cleaners asks whether portable air cleaners and furnace filters can solve mold problems, and answers no, because they do not address the cause. The cause is moisture. Fix that first, then a purifier is a useful second step.",
+      },
+      { type: "h2", text: "What an air purifier does and doesn't do for mold" },
+      {
+        type: "table",
+        caption: "A HEPA purifier against a mold problem",
+        headers: ["Job", "Air purifier?", "What does it instead"],
+        rows: [
+          ["Catch spores floating in the air", "Yes, with a true HEPA filter", "-"],
+          ["Lower a musty smell", "A little, with a real carbon filter", "Drying and cleaning the source"],
+          ["Lower humidity", "No", "Dehumidifier, ventilation, air conditioning"],
+          ["Remove mold growing on a surface", "No", "Cleaning, or replacing soaked materials"],
+          ["Stop mold coming back", "No", "Fixing the leak or damp, keeping humidity down"],
+        ],
+      },
+      { type: "h2", text: "Fix the moisture first" },
+      {
+        type: "p",
+        text: "No mold grows without water. That is why the EPA calls moisture control the key to mold control, and why it warns that if you clean mold but leave the water problem, the mold will most likely come back. In practice:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Find the water: a leak under a sink, a damp basement wall, condensation on windows, a bathroom without a working fan.",
+          "Dry wet materials quickly. The EPA says that if damp areas are dried within 24 to 48 hours, mold usually will not grow.",
+          "Keep indoor humidity below 60 percent, ideally 30 to 50 percent, the EPA range. A cheap digital hygrometer tells you where you are.",
+          "Clean small patches of mold off hard surfaces with detergent and water, and dry them. For mold covering more than about 10 square feet, the EPA suggests you may want a professional.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Don't paint over it",
+        text: "The EPA advises against painting or caulking over moldy surfaces. Clean the mold off and dry the surface first; the EPA notes that paint applied over moldy surfaces is likely to peel.",
+      },
+      { type: "h2", text: "Where an air purifier does help" },
+      {
+        type: "ul",
+        items: [
+          "During and after cleanup: scrubbing and removing moldy material throws spores into the air. A purifier on high in that room catches them while they settle.",
+          "In a damp room you are still fixing: a basement waiting for a dehumidifier or a repair. The purifier lowers what you breathe in the meantime.",
+          "For people with mold allergies: fewer spores in the bedroom air can mean fewer symptoms, alongside the moisture fixes. Ask a doctor about the allergy itself.",
+          "Against outdoor mold spores that come in through open windows in damp seasons, just like pollen.",
+        ],
+      },
+      { type: "h2", text: "Purifier or dehumidifier?" },
+      {
+        type: "p",
+        text: "If you can only buy one machine for a damp, musty room, buy the dehumidifier: it works on the cause. ENERGY STAR rates dehumidifiers by how many pints of water they remove in 24 hours, and sizes them by the room's size and how damp it is. Set it to about 45 to 50 percent and let its humidistat do the rest. Add a purifier when you also want spores, dust and dander out of the air. The full comparison is in [Air purifier vs humidifier vs dehumidifier](/guides/air-purifier-vs-humidifier-vs-dehumidifier).",
+      },
+      { type: "h2", text: "What to look for in a purifier for mold" },
+      {
+        type: "ul",
+        items: [
+          "A true HEPA filter, not \"HEPA-type\". The difference is explained in [True HEPA vs HEPA-type](/guides/true-hepa-vs-hepa-type).",
+          "Enough clean air for the room. Mold spores fall in the size range of dust and pollen, so check those two CADR numbers. The [size calculator](/tools/air-purifier-size-calculator) gives a target for your room.",
+          "A carbon layer if the room smells musty. It helps with the smell while you fix the source, nothing more. See [Do you need a carbon filter?](/guides/do-you-need-a-carbon-filter-air-purifier).",
+          "No ozone. The EPA warns that ozone generators sold as air cleaners produce a lung irritant. Ionizers and similar add-ons are optional at best; Winix's PlasmaWave can be switched off, as covered in [Winix PlasmaWave on or off](/guides/winix-plasmawave-on-or-off).",
+          "Skip paying extra for a UV lamp for mold. The EPA notes that killing most mold spores usually takes far more UV than a typical home unit provides.",
+        ],
+      },
+      { type: "h2", text: "Treat the filter as dirty" },
+      {
+        type: "p",
+        text: "A HEPA filter holds the spores it catches; it does not kill them. Once the mold source is fixed and cleaned, a fresh filter is a sensible reset. Change the old one outdoors or straight into a bag, and put it in the trash. Normal schedules are in [How often to change an air purifier filter](/guides/how-often-to-change-air-purifier-filter).",
+      },
+      {
+        type: "products",
+        slugs: ["levoit-core-300-p", "winix-5530", "coway-airmega-400"],
+        note: "True HEPA purifiers with a carbon layer, for a bedroom, a living room, and a large basement or open space.",
+      },
+    ],
+  },
+  {
     slug: "how-often-to-change-air-purifier-filter",
     title: "How often should you change an air purifier filter? Schedules by model",
     description:
@@ -326,7 +438,7 @@ export const guides: Guide[] = [
       {
         type: "callout",
         title: "A purifier cannot fix mold",
-        text: "If you can see or smell mold, an air purifier will catch some spores in the air, but the mold keeps growing where it is. Clean it up, fix the moisture, then use a purifier and a dehumidifier to keep the air clear.",
+        text: "If you can see or smell mold, an air purifier will catch some spores in the air, but the mold keeps growing where it is. Clean it up, fix the moisture, then use a purifier and a dehumidifier to keep the air clear. More in [Do air purifiers help with mold?](/guides/do-air-purifiers-help-with-mold).",
       },
       { type: "h2", text: "When you need two" },
       {

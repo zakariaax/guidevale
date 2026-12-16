@@ -18,10 +18,12 @@ export const productImageSubjects: Record<string, string> = {
   "suri-toothbrush": "a slim sage green electric toothbrush",
   "chi-original-flat-iron": "a black ceramic hair flat iron",
   "waterpik-aquarius": "a white countertop water flosser",
+  "guide-read-a-discount": "a blank kraft price tag beside a magnifying glass",
 };
 
 /** The picture on each guide card: a product it covers, or its own image in images/products. */
 export const guideImage: Record<string, string> = {
+  "do-air-purifiers-help-with-mold": "coway-mighty-ap-1512hh",
   "read-a-discount": "guide-read-a-discount",
   "air-purifier-room-size": "coway-mighty-ap-1512hh",
   "are-air-purifiers-safe-for-cats-and-birds": "levoit-core-300-p",

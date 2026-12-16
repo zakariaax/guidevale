@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { cn } from "cn";
 import { CatalogPicture } from "@/components/product-image";
-import { guideImage } from "@/data/product-images";
+import { guideImage, productImageSubjects } from "@/data/product-images";
 import type { Guide } from "@/data/types";
 
 export function GuideCard({
@@ -15,6 +15,8 @@ export function GuideCard({
   className?: string;
 }) {
   const row = layout === "row";
+  const imageKey = guideImage[guide.slug] ?? "";
+  const subject = productImageSubjects[imageKey];
   return (
     <Link
       href={`/guides/${guide.slug}`}
@@ -25,8 +27,8 @@ export function GuideCard({
       )}
     >
       <CatalogPicture
-        imageKey={guideImage[guide.slug] ?? ""}
-        alt=""
+        imageKey={imageKey}
+        alt={subject ? `Illustration of ${subject}` : ""}
         sizes={row ? "96px" : "(min-width: 1024px) 300px, (min-width: 768px) 45vw, 90vw"}
         className={cn(
           "shrink-0",

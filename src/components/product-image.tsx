@@ -52,22 +52,26 @@ export function CatalogPicture({
 export function ProductImage({
   slug,
   plate,
-  decorative = false,
+  decorative: _decorative = false,
   ...picture
 }: PictureProps & {
   slug: string;
   plate: PlateId;
-  /** The product name is already next to the image, as in a list row. */
+  /**
+   * The product name is already next to the image, as in a list row. The image
+   * still gets a short description, because search engines flag empty alt text.
+   */
   decorative?: boolean;
 }) {
   if (!productImageFiles[slug]) {
     return <ProductPlate id={plate} className={picture.className} />;
   }
   const subject = productImageSubjects[slug];
+  const alt = subject ? `Illustration of ${subject}` : "";
   return (
     <CatalogPicture
       imageKey={slug}
-      alt={decorative || !subject ? "" : `Illustration of ${subject}`}
+      alt={alt}
       {...picture}
     />
   );
