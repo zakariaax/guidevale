@@ -18,17 +18,15 @@ export default function MethodPage() {
       </h1>
       <div className="mt-6 space-y-5 text-[1.05rem] leading-8">
         <p>
-          Guidevale is an editorial desk. A product earns a page when people
+          Guidevale is an editorial desk that covers air purifiers. A product earns a page when people
           keep buying it, when a specific person can be named as the right
           owner, and when we can say who should leave it on the shelf. A
           viral coupon with no job behind it does not earn a page.
         </p>
         <p>
-          We are not a lab. Specs on the air pages come from manufacturer
+          We are not a lab. Specs come from manufacturer
           manuals and AHAM figures as published by the makers and by retailer
-          spec sheets. The robot note attributes cleaning observations to The
-          Verge&apos;s November 20, 2026 review instead of pretending we ran
-          the same test in a hallway. When a sentence is a judgment, it sounds
+          spec sheets. When a sentence is a judgment, it sounds
           like one.
         </p>
         <h2 className="font-heading pt-4 text-3xl tracking-tight">What we leave off</h2>
@@ -43,7 +41,7 @@ export default function MethodPage() {
         </p>
         <p>
           We do not invent star ratings, review counts, or a reviewer who
-          tested forty vacuums. We do not scrape Amazon. We do not dress a
+          tested forty purifiers. We do not scrape Amazon. We do not dress a
           limited-time promotion up as a permanent fact.
         </p>
         <h2 className="font-heading pt-4 text-3xl tracking-tight">How to use a page</h2>

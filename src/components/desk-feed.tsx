@@ -67,7 +67,7 @@ export function DeskFeed({
         </div>
       </div>
 
-      <div className="-mx-4 mt-3 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+      {rooms.length > 1 ? <div className="-mx-4 mt-3 overflow-x-auto px-4 sm:mx-0 sm:px-0">
         <div className="flex w-max gap-2">
           {[{ slug: "all", name: "All rooms" }, ...rooms].map((r) => {
             const n = counts[tab]?.[r.slug] ?? 0;
@@ -92,7 +92,7 @@ export function DeskFeed({
             );
           })}
         </div>
-      </div>
+      </div> : null}
 
       <p className="mt-4 text-sm text-muted-foreground" aria-live="polite">
         {count} {count === 1 ? "product" : "products"}

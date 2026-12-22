@@ -6,7 +6,7 @@ import { abs, siteAuthor, siteOrigin, siteSocial } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About Guidevale",
   description:
-    "Guidevale is a short list of products people keep buying, written by Zakaria Z. How the desk works, where the numbers come from, and how it makes money.",
+    "Guidevale is a plain guide to choosing an air purifier, written by Zakaria Z. How the desk works, where the numbers come from, and how it makes money.",
   alternates: siteOrigin() ? { canonical: "/about" } : undefined,
 };
 
@@ -40,14 +40,14 @@ export default function AboutPage() {
       </h1>
       <div className="mt-6 space-y-5 text-[1.05rem] leading-8">
         <p>
-          Guidevale exists for one moment: you have narrowed it down to two or
-          three products, every listing says it is the best, and you want
+          Guidevale covers air purifiers and nothing else. It exists for one
+          moment: you have narrowed it down to two or three models, every listing says it is the best, and you want
           someone to tell you which one fits your room, your budget, and your
           habits.
         </p>
         <p>
-          The list stays short on purpose. Every product on the desk is one
-          people keep buying, and every note answers the same three questions:
+          The list stays short on purpose. Every purifier on it is one people
+          keep buying, and every note answers the same three questions:
           who it is for, who should skip it, and what to check before you open
           Amazon.
         </p>

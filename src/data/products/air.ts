@@ -19,7 +19,7 @@ export const airProducts: Product[] = [
       "Retail roundups through November 2026 still had the Winix 5530 at the top of air-purifier unit sales over the prior year. That is a buying signal, not a lab result. The machine itself is a known shape: the same AHAM-verified performance Winix has shipped on the 5510 and 5520, in a white housing, with Wi-Fi.",
       "The certified room is 392 square feet at about 4.8 air changes an hour. Published CADR figures are 253 for smoke, 252 for dust, and 247 for pollen. That is a large bedroom or a modest living room. The box also talks about a room near 1,900 square feet. That larger figure is one air change in an hour, which is a slow background refresh, not pollen season and not wildfire smoke.",
       "Filtration is four stages: a washable fine-mesh pre-filter, activated carbon, True HEPA, and PlasmaWave. The carbon and HEPA ship together as Filter Q and are a yearly replacement, which is the real running cost. PlasmaWave is an ionizer stage. People who would rather not run one can turn it off and keep the mechanical filter. The schedule is in [Winix 5530 filter replacement](/guides/winix-5530-filter-replacement), and the ionizer question in [PlasmaWave: on or off?](/guides/winix-plasmawave-on-or-off).",
-      "For a smaller bedroom, the [Levoit Core 300-P](/products/levoit-core-300-p) is the more honest fit. For a sensor that can stop the fan when the air is already clean, read the [Coway Mighty](/products/coway-mighty-ap-1512hh). The room-size lesson, with all three side by side, is in [Match the purifier to the room](/guides/air-purifier-room-size).",
+      "For a smaller bedroom, the [Levoit Core 300-P](/products/levoit-core-300-p) is the more honest fit. For a sensor that can stop the fan when the air is already clean, read the [Coway Mighty](/products/coway-mighty-ap-1512hh). The room-size lesson is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
     ],
     bestFor: [
       "A primary bedroom or a living room around 400 square feet with an 8-foot ceiling",
@@ -76,7 +76,7 @@ export const airProducts: Product[] = [
       "The Mighty has been the default 'buy a serious purifier' answer for years, and it is still on the shelf in late 2026 because the job didn't change. It watches particles and speeds up when the room gets worse. That is the feature the Core 300-P does not have.",
       "Coway's certified room is 361 square feet at 4.8 air changes an hour. CADR figures used by comparison desks are 233 smoke, 246 dust, and 240 pollen. Noise runs roughly from the mid-20s dB on low to the low-50s on high. Power is 77 watts. It is a box, not a cylinder: about 17 by 18 by 10 inches and a little over 12 pounds, so it takes a footprint.",
       "The filter stack is a washable pre-filter, a deodorizing filter Coway suggests replacing on the order of every six months, a HEPA filter on the order of every year, and a bipolar ionizer stage. Read the current manual for the exact interval. Carbon is what handles odor, and it loads up whether or not the HEPA still looks clean. The full schedule is in [Coway Mighty filters](/guides/coway-mighty-filter-replacement).",
-      "Put it in a living room. Put the [Levoit Core 300-P](/products/levoit-core-300-p) in a small bedroom. Put the [Winix 5530](/products/winix-5530) in the larger bedroom that also wants an app. The side-by-side is [Match the purifier to the room](/guides/air-purifier-room-size).",
+      "Put it in a living room. Put the [Levoit Core 300-P](/products/levoit-core-300-p) in a small bedroom. Put the [Winix 5530](/products/winix-5530) in the larger bedroom that also wants an app. The sizing method is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
     ],
     bestFor: [
       "A medium living room that gets cooking, pets, or a window on a busy street",
@@ -145,7 +145,7 @@ export const airProducts: Product[] = [
       "The Core 300-P is the machine you buy when the room is a bedroom and the Winix would be doing a job three sizes too big. Levoit's own manual lists CADR at 143 smoke, 153 dust, and 167 pollen, and a room of 222 square feet at the higher air-change rate. The marketing page also prints a figure past 1,000 square feet. That is one air change an hour. Both numbers can be on the same page. Only one of them is the bedroom.",
       "It is a cylinder about 8.7 inches across and 14.2 inches tall, under 8 pounds, drawing 56 watts. Sleep mode is published at 24 dB, and the top of the range is about 54.5 dB. Controls are manual speeds, a timer, a display you can turn off, and a filter indicator. There is no particle sensor and no auto mode. You choose the fan. For a lot of bedrooms that is a virtue: nothing to connect, nothing to argue with.",
       "The stack is three stages: a pre-filter, a HEPA-grade main filter, and carbon. Levoit sells alternate cartridges for pet allergy, smoke, and stronger odor. Use the maker's filters. A bargain cartridge that doesn't seal is a fan. The schedule and the four versions are in [Levoit Core 300 filter replacement](/guides/levoit-core-300-filter-replacement).",
-      "If the room is the living room, move up to the [Coway Mighty](/products/coway-mighty-ap-1512hh) or the [Winix 5530](/products/winix-5530). The full sizing note is [Match the purifier to the room](/guides/air-purifier-room-size).",
+      "If the room is the living room, move up to the [Coway Mighty](/products/coway-mighty-ap-1512hh) or the [Winix 5530](/products/winix-5530). The full sizing note is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
     ],
     bestFor: [
       "A bedroom around 150 to 220 square feet",
@@ -262,7 +262,7 @@ export const airProducts: Product[] = [
       "The Vital 200S is what Levoit sells to people who outgrew the Core 300. Levoit rates the current Vital 200S-P for 388 square feet at 4.8 air changes an hour, with a CADR of 250 CFM. That puts it in the same room class as the Winix 5530 and the Coway Mighty, at a lower power draw: 50 watts.",
       "It has a particle sensor and an auto mode, so the fan speeds up when the room gets worse. There is also a sleep mode, a pet mode, and the VeSync app for scheduling and air-quality readings. Levoit publishes noise from 23 to 54 dB.",
       "The filter is a single cartridge: a washable pre-filter, a particle filter, and a layer of pelleted activated carbon. Levoit adds a U-shaped air inlet aimed at pet fur. It is a flat box about 15.6 by 8.5 by 19.8 inches, around 13 pounds, so it sits on the floor rather than a nightstand.",
-      "For a bedroom under about 220 square feet, the [Levoit Core 300-P](/products/levoit-core-300-p) is smaller and simpler. For a room past about 400 square feet, look for more CADR. The sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      "For a bedroom under about 220 square feet, the [Levoit Core 300-P](/products/levoit-core-300-p) is smaller and simpler. For a room past about 400 square feet, look for more CADR. The sizing method is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
     ],
     bestFor: [
       "A large bedroom or a living room around 250 to 390 square feet",
@@ -455,7 +455,7 @@ export const airProducts: Product[] = [
       "The Core 200S is the size below the [Levoit Core 300-P](/products/levoit-core-300-p). Levoit lists the current Core 200S-P with a CADR of 90 CFM and rates it for 140 square feet at 4.8 air changes an hour. That is a small bedroom, a nursery, or a home office, not a living room.",
       "It stands about 12.6 inches tall and 8.1 inches across, and weighs 6.6 pounds, so it can sit on a dresser or a shelf. Levoit lists noise from 27 dB in sleep mode up to 48 dB, and a power draw of 37 watts.",
       "It is a smart unit. The VeSync app handles schedules and the timer, and it works with Alexa and Google Assistant. It also has a built-in night light, which is why parents look at it for a nursery. There is no particle sensor, so it does not adjust itself to the air.",
-      "If the room is bigger than about 150 square feet, step up to the Core 300-P. The sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+      "If the room is bigger than about 150 square feet, step up to the Core 300-P. The sizing method is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
     ],
     bestFor: [
       "A nursery, small bedroom, or home office around 100 to 150 square feet",

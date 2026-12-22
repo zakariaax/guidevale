@@ -10,10 +10,9 @@ import { ProductImage } from "@/components/product-image";
 import { categories } from "@/data/categories";
 import { comparisons } from "@/data/comparisons";
 import { guides } from "@/data/guides";
-import { categoryImageProduct } from "@/data/product-images";
 import { products } from "@/data/products";
 import type { Product } from "@/data/types";
-import { deskOrder, getGuide, heroProduct, productsIn } from "@/lib/catalog";
+import { deskOrder, getGuide, heroProduct } from "@/lib/catalog";
 import { abs, formatDeskDate, siteOrigin } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -33,15 +32,19 @@ const tabs: (FeedTab & { test: (p: Product) => boolean })[] = [
 ];
 
 const popularSearches = [
-  { label: "Air purifier", q: "purifier" },
-  { label: "Robot vacuum", q: "robot" },
-  { label: "Noise canceling", q: "noise" },
-  { label: "Air fryer", q: "air fryer" },
-  { label: "Doorbell camera", q: "doorbell" },
-  { label: "Toothbrush", q: "toothbrush" },
+  { label: "Bedroom", q: "bedroom" },
+  { label: "Cats and dogs", q: "cats" },
+  { label: "Smoke", q: "smoke" },
+  { label: "Filter replacement", q: "filter replacement" },
+  { label: "Levoit", q: "levoit" },
+  { label: "Winix", q: "winix" },
 ];
 
-const startHere = ["read-a-discount", "air-purifier-room-size", "headphones-you-keep"];
+const startHere = [
+  "how-to-choose-an-air-purifier",
+  "best-air-purifier-small-bedroom",
+  "are-air-purifiers-safe-for-cats-and-birds",
+];
 
 const howWePick = [
   {
@@ -53,7 +56,7 @@ const howWePick = [
     text: "Every note says who the product is wrong for, not just who it suits.",
   },
   {
-    title: "Sources on every page",
+    title: "Where the numbers come from",
     text: "Specs come from makers and named reviews. We say when we did not test.",
   },
 ];
@@ -81,7 +84,7 @@ export default function HomePage() {
         data={{
           "@context": "https://schema.org",
           "@type": "ItemList",
-          name: "On the Guidevale desk",
+          name: "Air purifiers on Guidevale",
           itemListElement: ordered.map((product, index) => ({
             "@type": "ListItem",
             position: index + 1,
@@ -94,25 +97,25 @@ export default function HomePage() {
       <section className="mt-6 grid grid-cols-1 gap-6 lg:mt-8 lg:grid-cols-[minmax(0,1fr)_22rem] lg:items-stretch">
         <div className="flex min-w-0 flex-col justify-center">
           <p className="text-xs font-semibold tracking-[0.18em] text-signal">
-            {products.length} PRODUCTS · {guides.length} GUIDES · UPDATED{" "}
+            {products.length} AIR PURIFIERS · {guides.length} GUIDES · UPDATED{" "}
             {formatDeskDate(siteUpdated).toUpperCase()}
           </p>
           <h1 className="font-heading mt-3 max-w-2xl text-4xl leading-[1.05] tracking-tight sm:text-[3.4rem]">
-            The short list of products people keep buying.
+            Find the air purifier that fits your room.
           </h1>
           <p className="mt-4 max-w-xl text-lg leading-8 text-muted-foreground">
-            Who each one is for, who should skip it, and the catch. Amazon
-            shows today&apos;s price.
+            Who each model is for, who should skip it, and what the filters
+            and power cost to keep running. Amazon shows today&apos;s price.
           </p>
           <form action="/search" className="mt-6 flex max-w-xl gap-2" role="search">
             <label className="sr-only" htmlFor="home-search">
-              Search products and guides
+              Search purifiers and guides
             </label>
             <input
               id="home-search"
               name="q"
               type="search"
-              placeholder="Try “air purifier” or “headphones”"
+              placeholder="Try “bedroom” or “Winix 5530”"
               className="h-12 min-w-0 flex-1 rounded-full border border-border bg-card px-5 text-base outline-none placeholder:text-ink/40 focus-visible:border-signal focus-visible:ring-3 focus-visible:ring-ring/30"
             />
             <button
@@ -171,40 +174,13 @@ export default function HomePage() {
         </article>
       </section>
 
-      <nav aria-label="Shop by room" className="-mx-4 mt-8 overflow-x-auto px-4 sm:mx-0 sm:px-0">
-        <ul className="flex w-max gap-3 lg:grid lg:w-full lg:grid-cols-6">
-          {categories.map((category) => (
-            <li key={category.slug}>
-              <Link
-                href={`/categories/${category.slug}`}
-                className="flex w-36 items-center gap-3 rounded-2xl border border-border bg-card p-2 pr-3 transition hover:-translate-y-0.5 hover:border-signal/40 lg:w-full"
-              >
-                <ProductImage
-                  slug={categoryImageProduct[category.slug] ?? ""}
-                  plate={category.plate}
-                  sizes="48px"
-                  decorative
-                  className="size-12 shrink-0 rounded-xl"
-                />
-                <span className="min-w-0">
-                  <span className="block text-sm font-semibold">{category.name}</span>
-                  <span className="block text-xs text-muted-foreground">
-                    {productsIn(category.slug).length} picks
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
-
       <div className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
         <section aria-labelledby="desk-heading" className="min-w-0">
           <div className="mb-4 flex items-end justify-between gap-4">
             <h2 id="desk-heading" className="font-heading text-3xl tracking-tight sm:text-4xl">
-              On the desk
+              Air purifiers
             </h2>
-            <Link href="/desk" className="text-sm font-medium text-signal-deep hover:underline">
+            <Link href="/categories/air" className="text-sm font-medium text-signal-deep hover:underline">
               Full shelf
             </Link>
           </div>
@@ -303,8 +279,8 @@ export default function HomePage() {
               Read before you click
             </h2>
             <p className="mt-2 max-w-2xl text-muted-foreground">
-              The part a deal badge skips: room size, fit, counter space, and
-              the second price.
+              The part a deal badge skips: room size, noise, filters, and the
+              running cost.
             </p>
           </div>
           <Link href="/guides" className="hidden text-sm font-medium text-signal-deep hover:underline sm:inline">

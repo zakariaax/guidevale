@@ -6,7 +6,7 @@ import { siteOrigin } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Compare",
   description:
-    "Head-to-head comparisons of products people weigh against each other: room size, filters, comfort, upkeep, and who should buy which.",
+    "Head-to-head air purifier comparisons: room size, clean air delivery, filters, noise, running cost, and who should buy which.",
   alternates: siteOrigin() ? { canonical: "/compare" } : undefined,
 };
 

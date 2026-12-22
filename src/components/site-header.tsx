@@ -1,18 +1,15 @@
 import Link from "next/link";
-import { categories } from "@/data/categories";
 import { MobileNav } from "@/components/mobile-nav";
 import { Input } from "@/components/ui/input";
 import { associateState } from "@/lib/site";
 
 const links = [
-  { href: "/desk", label: "The desk" },
+  { href: "/categories/air", label: "Air purifiers" },
   { href: "/guides", label: "Guides" },
   { href: "/compare", label: "Compare" },
+  { href: "/tools/air-purifier-size-calculator", label: "Size calculator" },
+  { href: "/tools/air-purifier-cost-calculator", label: "Cost calculator" },
   { href: "/method", label: "Method" },
-  ...categories.map((category) => ({
-    href: `/categories/${category.slug}`,
-    label: category.name,
-  })),
   { href: "/disclosure", label: "Disclosure" },
 ];
 
@@ -31,18 +28,18 @@ export function SiteHeader() {
           </Link>
           <form action="/search" className="ml-auto hidden w-full max-w-xs md:block">
             <label className="sr-only" htmlFor="desk-search">
-              Search the desk
+              Search Guidevale
             </label>
             <Input
               id="desk-search"
               name="q"
-              placeholder="Search the desk"
+              placeholder="Search Guidevale"
               className="h-10 border-white/15 bg-white/10 text-[#f6f1e8] placeholder:text-white/50"
             />
           </form>
           <nav className="ml-2 hidden items-center gap-4 text-sm md:flex">
-            <Link href="/desk" className="hover:underline">
-              The desk
+            <Link href="/categories/air" className="hover:underline">
+              Purifiers
             </Link>
             <Link href="/guides" className="hover:underline">
               Guides
@@ -58,19 +55,6 @@ export function SiteHeader() {
             <MobileNav links={links} />
           </div>
         </div>
-        <div className="hidden border-t border-white/10 md:block">
-          <nav className="mx-auto flex max-w-5xl gap-1 overflow-x-auto px-4 py-2 sm:px-6">
-            {categories.map((category) => (
-              <Link
-                key={category.slug}
-                href={`/categories/${category.slug}`}
-                className="shrink-0 rounded-full px-3 py-1.5 text-sm text-white/80 hover:bg-white/10 hover:text-white"
-              >
-                {category.name}
-              </Link>
-            ))}
-          </nav>
-        </div>
       </div>
       {placeholder ? (
         <p className="border-b border-border bg-[#fff4e8] px-4 py-2 text-center text-sm text-ink">
@@ -80,12 +64,12 @@ export function SiteHeader() {
       ) : null}
       <form action="/search" className="border-b border-border px-4 py-3 md:hidden">
         <label className="sr-only" htmlFor="desk-search-mobile">
-          Search the desk
+          Search Guidevale
         </label>
         <Input
           id="desk-search-mobile"
           name="q"
-          placeholder="Search the desk"
+          placeholder="Search Guidevale"
           className="h-11 bg-card"
         />
       </form>

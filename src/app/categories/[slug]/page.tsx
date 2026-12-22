@@ -64,8 +64,8 @@ export default async function CategoryPage({ params }: Props) {
         ]}
       />
       <p className="text-sm text-muted-foreground">
-        <Link href="/desk" className="hover:underline">
-          The desk
+        <Link href="/" className="hover:underline">
+          Guidevale
         </Link>
         <span aria-hidden> / </span>
         {category.name}

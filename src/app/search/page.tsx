@@ -7,7 +7,7 @@ import { searchDesk } from "@/lib/catalog";
 
 export const metadata: Metadata = {
   title: "Search",
-  description: "Search the Guidevale desk.",
+  description: "Search Guidevale.",
   robots: { index: false, follow: true },
 };
 
@@ -18,12 +18,12 @@ export default function SearchPage({
 }) {
   return (
     <div className="mx-auto max-w-5xl px-4 py-10 sm:px-6">
-      <h1 className="font-heading text-4xl tracking-tight">Search the desk</h1>
+      <h1 className="font-heading text-4xl tracking-tight">Search Guidevale</h1>
       <form action="/search" className="mt-6 flex max-w-xl gap-2">
         <label className="sr-only" htmlFor="q">
           Search
         </label>
-        <Input id="q" name="q" placeholder="Purifier, skillet, doorbell" className="h-11 bg-card" />
+        <Input id="q" name="q" placeholder="Bedroom, cats, Winix 5530" className="h-11 bg-card" />
       </form>
       <Suspense fallback={<p className="mt-8 text-muted-foreground">Looking through the shelf…</p>}>
         <Results searchParams={searchParams} />
@@ -42,7 +42,7 @@ async function Results({
   if (!result.q) {
     return (
       <p className="mt-8 max-w-xl text-muted-foreground">
-        Try a job or a brand: bedroom purifier, robot, headphones, Lodge.
+        Try a room, a problem, or a brand: bedroom, smoke, Levoit.
       </p>
     );
   }
@@ -57,9 +57,9 @@ async function Results({
       </p>
       {empty ? (
         <p className="mt-4 max-w-xl">
-          Nothing on the desk matches that. The shelf is short on purpose.{" "}
-          <Link href="/desk" className="font-medium text-signal-deep underline">
-            Browse the full shelf
+          Nothing on Guidevale matches that. The shelf is short on purpose.{" "}
+          <Link href="/categories/air" className="font-medium text-signal-deep underline">
+            Browse the air purifiers
           </Link>
           .
         </p>

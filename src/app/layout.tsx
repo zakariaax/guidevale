@@ -26,24 +26,24 @@ const origin = siteOrigin();
 export const metadata: Metadata = {
   metadataBase: origin ? new URL(origin) : undefined,
   title: {
-    default: "Guidevale — products worth opening",
+    default: "Guidevale — air purifier guides and comparisons",
     template: "%s · Guidevale",
   },
   description:
-    "Guidevale is a short list of products people keep buying. We publish who each one is for. Amazon publishes today's price.",
+    "Plain guides, comparisons, and calculators for choosing an air purifier: room size, filters, noise, pets, smoke, and running cost.",
   applicationName: "Guidevale",
   openGraph: {
     type: "website",
     siteName: "Guidevale",
-    title: "Guidevale — products worth opening",
+    title: "Guidevale — air purifier guides and comparisons",
     description:
-      "A deal desk that names the product and the reason. The live price stays on Amazon.",
+      "Which air purifier fits your room, who should skip it, and what it costs to run.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Guidevale — products worth opening",
+    title: "Guidevale — air purifier guides and comparisons",
     description:
-      "A deal desk that names the product and the reason. The live price stays on Amazon.",
+      "Which air purifier fits your room, who should skip it, and what it costs to run.",
   },
   robots: { index: true, follow: true },
   verification: googleVerification ? { google: googleVerification } : undefined,
@@ -63,7 +63,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             name: "Guidevale",
             url: origin || undefined,
             description:
-              "Editorial product desk for things people keep buying. Prices are shown on Amazon.",
+              "Air purifier guides, comparisons, and calculators. Prices are shown on Amazon.",
             potentialAction: origin
               ? {
                   "@type": "SearchAction",

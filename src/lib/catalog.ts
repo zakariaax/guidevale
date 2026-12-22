@@ -42,17 +42,8 @@ export function deskOrder() {
   return [...products].sort((a, b) => rank(a) - rank(b));
 }
 
-const categoryGuide: Record<string, string> = {
-  air: "air-purifier-room-size",
-  floors: "apartment-robot-vacuum",
-  kitchen: "kitchen-counter-space",
-  sound: "headphones-you-keep",
-  home: "smart-home-subscriptions",
-  care: "read-a-discount",
-};
-
 export function guideForCategory(category: string) {
-  return getGuide(categoryGuide[category] ?? "read-a-discount");
+  return getGuide(category === "air" ? "how-to-choose-an-air-purifier" : "read-a-discount");
 }
 
 export function relatedProducts(slugs: string[]) {

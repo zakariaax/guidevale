@@ -219,8 +219,8 @@ export default function AirPurifierCalculatorPage() {
           Many listings print a coverage figure four or five times larger than the room a purifier can actually keep clean,
           because it assumes the air is changed only once an hour. That is the main reason purifiers end up too small. Our
           longer explanation is{" "}
-          <Link href="/guides/air-purifier-room-size" className="text-signal underline underline-offset-2">
-            Match an air purifier to the room
+          <Link href="/guides/how-to-choose-an-air-purifier" className="text-signal underline underline-offset-2">
+            How to choose an air purifier
           </Link>
           .
         </p>

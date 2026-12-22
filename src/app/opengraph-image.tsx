@@ -38,7 +38,7 @@ export default function OpenGraphImage() {
         </div>
         <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
           <div style={{ fontSize: 68, lineHeight: 1.02, letterSpacing: -2, maxWidth: 900 }}>
-            Products worth opening.
+            Air purifiers, explained plainly.
           </div>
           <div style={{ fontSize: 28, color: "#5c5348" }}>
             Today&apos;s price stays on Amazon.

@@ -47,7 +47,7 @@ export const comparisons: Comparison[] = [
       },
       {
         type: "p",
-        text: "If your room is under about 400 square feet, neither is the right buy. The [Winix 5530](/products/winix-5530) or the [Coway Mighty](/products/coway-mighty-ap-1512hh) covers it for less money and less floor space. The method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+        text: "If your room is under about 400 square feet, neither is the right buy. The [Winix 5530](/products/winix-5530) or the [Coway Mighty](/products/coway-mighty-ap-1512hh) covers it for less money and less floor space. The method is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
       { type: "h2", text: "Air moved, noise, and power" },
       {
@@ -95,7 +95,7 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, noise, power, dimensions, and filter life are Blueair's and Coway's published figures, as summarized on each Guidevale product note. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
+    guide: "how-to-choose-an-air-purifier",
   },
   {
     slug: "levoit-core-200s-vs-core-300-p",
@@ -186,7 +186,7 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, noise, power, dimensions, and features are Levoit's published figures for the Core 200S-P and the Core 300-P user manual, as summarized on each Guidevale product note. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
+    guide: "how-to-choose-an-air-purifier",
   },
   {
     slug: "winix-5530-vs-winix-5500-2",
@@ -274,7 +274,7 @@ export const comparisons: Comparison[] = [
       },
       {
         type: "p",
-        text: "For the room-size method behind these picks, read [Match an air purifier to the room](/guides/air-purifier-room-size).",
+        text: "For the room-size method behind these picks, read [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
     faqs: [
@@ -297,7 +297,7 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, filtration, and lowest noise come from Winix's published figures for each model. Dimensions and weight are from retailer spec sheets. Independent noise measurements for the 5500-2 are from RTINGS. Availability reflects retailer listings in November 2026. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
+    guide: "how-to-choose-an-air-purifier",
   },
   {
     slug: "winix-5530-vs-coway-mighty",
@@ -385,7 +385,7 @@ export const comparisons: Comparison[] = [
       },
       {
         type: "p",
-        text: "The longer version of the room-size lesson, with all three purifiers side by side, is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+        text: "The longer version of the room-size lesson is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
     faqs: [
@@ -408,226 +408,7 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, power, dimensions, and filter details come from Winix's published figures for the 5530 and Coway's published ratings for the AP-1512HH, as summarized on each Guidevale product note. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
-  },
-  {
-    slug: "bose-quietcomfort-vs-sony-wh-1000xm6",
-    title: "Bose QuietComfort vs Sony WH-1000XM6: comfort or control?",
-    description:
-      "Bose QuietComfort Headphones or Sony WH-1000XM6? Comfort, sound, app and EQ, glasses, generations, and who should buy which noise-canceling pair.",
-    dek: "Two of the noise-canceling pairs everyone compares. Bose sells comfort at hour five. Sony sells control. Your ears and your habits decide.",
-    updated: "2026-11-26",
-    minutes: 6,
-    products: ["bose-quietcomfort", "sony-wh-1000xm6"],
-    pickIf: [
-      [
-        "You wear headphones for long stretches: flights, open offices, a day of calls",
-        "Your last pair hurt your ears or pressed your glasses",
-        "You want calm sound and silence more than a bass showcase",
-        "You will never open an EQ app",
-        "You want to spend a rung less than a flagship",
-      ],
-      [
-        "Headphones are your office: calls, focus, travel, then music you care about",
-        "You will use the app and push the sound around with an EQ",
-        "You want the pair other headphones get measured against",
-        "You have already priced the previous Sony XM5 and still want the current model",
-        "Clamp force has never been a problem for you",
-      ],
-    ],
-    bottomLine:
-      "Comfort or control. The Bose is the pair people forget they are wearing, with polite sound and a gentle clamp. The Sony is the reference flagship, with an app and EQ for people who like to tune. If neither sounds like you, the Beats Studio Pro is the simpler, cheaper pair.",
-    table: [
-      ["Guidevale tier", "Step-up", "Splurge"],
-      ["Point of the buy", "Clamp and cushion over a long day", "All-day noise canceling and tunable sound"],
-      ["Sound out of the box", "Calm. Not a bass showcase.", "Tunable. Built for people who use the EQ."],
-      ["App and EQ", "App behavior changes by generation", "A real EQ is the Sony habit"],
-      ["With glasses", "The line's reputation: more comfortable than a hard clamp", "Comfort is not a spec Sony wins by default"],
-      ["Name trap", "QuietComfort, QC Ultra, and QC Headphones (2nd Gen) are different listings", "XM6 and the previous XM5 sit side by side; the older one is often the deal"],
-      ["Battery and multipoint", "Read the listing for the exact generation", "Read the listing; Guidevale does not restate Sony's figure"],
-      ["Wear part to expect", "Ear cushions, sold as replacements", "Hinges, usually from stuffing cans in a bag"],
-    ],
-    blocks: [
-      { type: "h2", text: "Comfort or control" },
-      {
-        type: "p",
-        text: "These two pairs answer different questions. The [Bose QuietComfort Headphones](/products/bose-quietcomfort) answer 'how do they feel at hour five?' Bose has spent years being the headphone people forget they are wearing: plush cushions, a clamp frequent flyers recommend to each other, and noise canceling tuned for cabins and offices.",
-      },
-      {
-        type: "p",
-        text: "The [Sony WH-1000XM6](/products/sony-wh-1000xm6) answers 'what can these do?' Sony's WH-1000X line is the reference pair in the category, the one reviewers compare everything else to. You buy it when headphones are how you work: calls, focus, flights, and then a record you actually want to hear.",
-      },
-      { type: "h2", text: "Sound you leave alone, or sound you tune" },
-      {
-        type: "p",
-        text: "Out of the box, the Bose sounds polite next to a pair that has been tuned for fun. That is a compliment if you listen to podcasts and land in new cities, and a miss if you wanted theater on a train. The Sony is built around its app and a real EQ. If you like a sound signature you can push around, that is its strongest argument. If you will never open the app, you are paying for a hobby you do not have.",
-      },
-      { type: "h2", text: "Fit beats specs" },
-      {
-        type: "p",
-        text: "A headphone that hurts at minute forty is a return, however good its silence is. Bose's reputation is comfort, including for people who wear glasses: the arms of the glasses break the seal less than they do on a hard clamp. Sony's comfort is good for many heads and not guaranteed for yours. If clamp force has bothered you on every flagship, try the Bose first.",
-      },
-      {
-        type: "callout",
-        title: "Use the return window as the test",
-        text: "Wear the pair for a full workday or a long flight inside the return window, with your own glasses if you wear them. That tells you more than any reviewer's adjectives, including ours.",
-      },
-      { type: "h2", text: "Names and generations will trip you" },
-      {
-        type: "p",
-        text: "Bose sells QuietComfort, QuietComfort Ultra, and QuietComfort Headphones (2nd Gen) as separate listings with different prices. The 2nd Gen over-ear is the one this comparison is about. Read the model line under the photo before you buy.",
-      },
-      {
-        type: "p",
-        text: "With Sony, the trap is the previous generation. The XM5 often stays on sale next to the XM6, and a year into a new model, the older one is frequently the smarter spend. Open both listings. If the gap is large and you cannot name what the XM6 adds for you, buy the XM5.",
-      },
-      { type: "h2", text: "What we will not tell you" },
-      {
-        type: "p",
-        text: "We are not going to print battery hours or a noise-canceling score. Those numbers change between generations, and the older listing usually stays up. Read battery, multipoint, and codec support on the exact listing you are buying. Guidevale did not measure either pair.",
-      },
-      {
-        type: "products",
-        slugs: ["beats-studio-pro"],
-        note: "If you want a simpler pair and the difference in your pocket:",
-      },
-      {
-        type: "p",
-        text: "More on choosing a pair you will still like in a year is in [Headphones you'll still want next year](/guides/headphones-you-keep).",
-      },
-    ],
-    faqs: [
-      {
-        q: "Which has better noise canceling, Bose QuietComfort or Sony WH-1000XM6?",
-        a: "Both lines are known for strong noise canceling, and Sony's WH-1000X series is the reference many reviews measure against. Bose tunes for cabins and offices and wins on comfort. The seal decides real-world silence, so the pair that fits your head and glasses best will usually sound quieter to you.",
-      },
-      {
-        q: "Which is better with glasses?",
-        a: "The Bose QuietComfort line has the reputation for it, because its clamp is gentler than most flagships. Glasses still break the seal a little on any over-ear pair. Try them with your own glasses inside the return window.",
-      },
-      {
-        q: "Should I buy the Sony XM5 instead of the XM6?",
-        a: "Often, yes. When a new generation arrives, the previous one tends to drop while the new one holds its price. If the gap is large and you cannot name a change in the XM6 that matters to you, the XM5 is the better spend for most people.",
-      },
-      {
-        q: "Is the Bose QuietComfort Ultra worth it over the QuietComfort Headphones?",
-        a: "Ultra is the step above, with its own price and immersive modes. If you have not missed those modes, the QuietComfort Headphones are the pair people wear all day. A small price gap makes Ultra tempting; a large one makes the non-Ultra the sensible choice.",
-      },
-    ],
-    sources:
-      "Comfort, tuning, and naming notes come from Bose's long-published QuietComfort design and November 2026 retail coverage of the 2nd Gen model. Sony notes describe the current WH-1000X generation as covered in November 2026 retail reporting. Guidevale did not measure either pair, and does not restate battery figures that change by generation.",
-    guide: "headphones-you-keep",
-  },
-  {
-    slug: "robot-vs-upright-vacuum",
-    title: "Robot vacuum vs upright vacuum: eufy Omni C28 or Shark Navigator?",
-    description:
-      "Robot vacuum or upright? The eufy Omni C28 and Shark Navigator Lift-Away compared on floors, stairs, mopping, obstacles, upkeep, and who should own one or both.",
-    dek: "One maintains a floor while you are out. The other does the stairs, the car, and the day the robot gets stuck. Many homes end up with both, and that is not a failure.",
-    updated: "2026-11-26",
-    minutes: 6,
-    products: ["eufy-omni-c28", "shark-navigator-lift-away"],
-    pickIf: [
-      [
-        "You live in an apartment or a smaller home with mostly hard floors",
-        "You want a daily pass and mop without doing it yourself",
-        "The household will keep socks, cables, and toys off the floor",
-        "You have measured a spot for the dock",
-        "You prefer a robot without a camera",
-      ],
-      [
-        "You have stairs, a car, or upholstery to clean",
-        "Rugs and carpet are a big part of the home",
-        "You want one tool that handles the deep clean",
-        "You are fine with a cord, a dust cup, and some noise",
-        "You want the lower of the two price tiers",
-      ],
-    ],
-    bottomLine:
-      "A robot maintains a floor you already picked up. An upright does the jobs a robot refuses. In a small, mostly hard-floor home, the robot changes your week. With stairs, rugs, or a car, the upright is the one you cannot skip. If the budget allows, a robot for weekdays and an upright for the stairs is a normal setup.",
-    table: [
-      ["Job", "Daily vacuum and mop while you are away", "Deep clean, stairs, car, and edges by hand"],
-      ["Who does the work", "The robot, after you clear the floor", "You"],
-      ["Best floors", "Hard floors in a smaller home", "Carpet, rugs, stairs, and hard floors"],
-      ["Stairs and car", "No", "Yes: the canister lifts off the base"],
-      ["Mopping", "Yes. The dock washes the mop with hot water and dries it with hot air", "No"],
-      ["Obstacles", "Mediocre. Cables and socks still go first", "You steer"],
-      ["Camera", "None", "Not applicable"],
-      ["Upkeep", "Mop pads and dock solution; confirm whether the dock empties the bin", "Empty the cup, clean the filter, cut hair off the brush"],
-      ["Noise", "Quiet next to an upright", "Loud, like any upright"],
-      ["Space needed", "A spot for the dock: measure the dock, not the robot", "A closet corner"],
-      ["Guidevale tier", "Step-up", "Everyday pick"],
-    ],
-    blocks: [
-      { type: "h2", text: "They do not do the same job" },
-      {
-        type: "p",
-        text: "The question 'robot or upright?' sounds like a choice between two vacuums. It is closer to a choice between a dishwasher and a sponge. The [eufy Omni C28](/products/eufy-omni-c28) keeps a floor clean day to day while you are out. The [Shark Navigator Lift-Away](/products/shark-navigator-lift-away) is the tool you push when something needs real cleaning, or when the floor goes up a flight of stairs.",
-      },
-      { type: "h2", text: "When the robot wins" },
-      {
-        type: "p",
-        text: "Through November 2026 the Omni C28 was the best-selling robot vacuum in twelve-month roundups. The Verge's smart-home editor tested 16 robot mops and named it a top pick for apartments and smaller homes: it navigates well, it is narrow enough for tight rooms, its mop handled dried oatmeal on hardwood, and the dock washes the mop roller with hot water and dries it with hot air.",
-      },
-      {
-        type: "p",
-        text: "That makes it the right buy for a smaller home with mostly hard floors, where the goal is a floor that stays clean without anyone thinking about it. It also has no camera, which matters if a robot with a lens in your home bothers you.",
-      },
-      {
-        type: "callout",
-        title: "The robot's honest weakness",
-        text: "Obstacle avoidance is mediocre, by the same review's account. Cables, socks, and pet toys need to be off the floor before a run. A robot that eats a phone cord is an expensive mop.",
-      },
-      { type: "h2", text: "When the upright wins" },
-      {
-        type: "p",
-        text: "The Navigator's whole idea is that the canister lifts off the base. You can carry it up the stairs, into the car, or along a baseboard with the hose. Those are exactly the jobs robots skip. It also handles rugs and carpet without wondering whether to lift a mop pad.",
-      },
-      {
-        type: "p",
-        text: "The tradeoffs are ordinary: it is loud, it is bagless so the cup needs emptying, and the filter needs cleaning or it will 'suddenly' lose suction. Model names within the Lift-Away family differ in hose and pet tools, so read the exact model on the listing.",
-      },
-      { type: "h2", text: "Why many homes end up with both" },
-      {
-        type: "p",
-        text: "A robot handles weekday dust and mopping. An upright handles stairs, the car, the crumb line under the cabinets, and the day the robot gets stuck on a sock. If the problem is stains on carpet or upholstery rather than dust, neither one is the tool: that is the [Bissell Little Green](/products/bissell-little-green).",
-      },
-      { type: "h2", text: "Before you buy either" },
-      {
-        type: "ul",
-        items: [
-          "Robot: measure the space for the dock, not the robot. A station that does not fit ends up in the hallway.",
-          "Robot: check the current listing for whether the dock empties the dust bin or only washes and dries the mop. Those are different chores.",
-          "Upright: read the exact model name and tool list. A cheaper listing is sometimes cheaper because the hose or pet brush is missing.",
-          "Both: a percent-off badge is not the decision. [How to read an Amazon discount](/guides/read-a-discount) takes eight minutes.",
-        ],
-      },
-      {
-        type: "p",
-        text: "Thinking about a robot for a small space? [A robot vacuum in an apartment](/guides/apartment-robot-vacuum) covers dock space, rugs, and the household habits that make or break one.",
-      },
-    ],
-    faqs: [
-      {
-        q: "Can a robot vacuum replace an upright vacuum?",
-        a: "Not entirely. A robot maintains open floor you have already cleared. It cannot do stairs, a car, upholstery, or a neglected rug. In a small apartment with mostly hard floors, some people manage with a robot and a handheld. With stairs or lots of carpet, keep an upright.",
-      },
-      {
-        q: "Is a robot vacuum worth it for pet hair?",
-        a: "For hair on hard floors that are otherwise clear, yes: a daily run keeps it from building up. It will not clean pet hair off stairs or a sofa, and it may try to eat toys. Long hair and tassels belong in the pick-up pile.",
-      },
-      {
-        q: "Which is better for a small apartment?",
-        a: "If the floors are mostly hard and you have a spot for the dock, the robot changes your week more. If the apartment is mostly carpet or you have no room for a station, an upright is the simpler buy.",
-      },
-      {
-        q: "Does the eufy Omni C28 have a camera?",
-        a: "No. That is a privacy plus, and it is also why its obstacle avoidance is weaker than camera-based robots. Plan to pick up cables and socks before each run.",
-      },
-    ],
-    sources:
-      "Omni C28 sales position comes from public bestseller roundups as of November 22, 2026; cleaning, navigation, dock, camera, and obstacle notes are summarized from The Verge's November 20, 2026 review. Shark notes describe the Lift-Away design sold across several model numbers. Guidevale did not test either vacuum.",
-    guide: "apartment-robot-vacuum",
+    guide: "how-to-choose-an-air-purifier",
   },
   {
     slug: "levoit-core-300-p-vs-coway-mighty",
@@ -717,7 +498,7 @@ export const comparisons: Comparison[] = [
       },
       {
         type: "p",
-        text: "The sizing lesson behind all of this is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+        text: "The sizing lesson behind all of this is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
     faqs: [
@@ -740,7 +521,7 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, noise, power, dimensions, and filter details come from Levoit's Core 300-P user manual and Coway's published ratings for the AP-1512HH, as summarized on each Guidevale product note. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
+    guide: "how-to-choose-an-air-purifier",
   },
   {
     slug: "levoit-core-300-p-vs-winix-5530",
@@ -822,7 +603,7 @@ export const comparisons: Comparison[] = [
       },
       {
         type: "p",
-        text: "If noise is your main worry, read [whether the Core 300-P is quiet enough to sleep with](/guides/levoit-core-300-p-noise). The full sizing method is in [Match an air purifier to the room](/guides/air-purifier-room-size).",
+        text: "If noise is your main worry, read [whether the Core 300-P is quiet enough to sleep with](/guides/levoit-core-300-p-noise). The full sizing method is in [How to choose an air purifier](/guides/how-to-choose-an-air-purifier).",
       },
     ],
     faqs: [
@@ -845,6 +626,6 @@ export const comparisons: Comparison[] = [
     ],
     sources:
       "Room ratings, CADR, noise, power, dimensions, and filter details come from Levoit's Core 300-P user manual and Winix's published figures for the 5530, as summarized on each Guidevale product note. Guidevale did not test either unit.",
-    guide: "air-purifier-room-size",
+    guide: "how-to-choose-an-air-purifier",
   },
 ];
